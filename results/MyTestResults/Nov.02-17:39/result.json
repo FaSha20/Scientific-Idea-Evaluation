@@ -1,0 +1,137 @@
+{
+  "idea": "Using reinforcement learning for optimizing neural network architectures.",
+  "papers": [
+    {
+      "corpusId": "268692053",
+      "paperId": "2826f270ac114fdfe328684f5a2d7dfdf8a4b8c2",
+      "title": "Evolution and Efficiency in Neural Architecture Search: Bridging the Gap Between Expert Design and Automated Optimization",
+      "abstract": "The paper provides a comprehensive overview of Neural Architecture Search (NAS), emphasizing its evolution from manual design to automated, computationally driven approaches. It covers the inception and growth of NAS, highlighting its application across various domains, including medical imaging and natural language processing. The document details the shift from expert-driven design to algorithm-driven processes, exploring initial methodologies like reinforcement learning and evolutionary algorithms. It also discusses the challenges of computational demands and the emergence of efficient NAS methodologies, such as Differentiable Architecture Search and hardware-aware NAS. The paper further elaborates on NAS's application in computer vision, NLP, and beyond, demonstrating its versatility and potential for optimizing neural network architectures across different tasks. Future directions and challenges, including computational efficiency and the integration with emerging AI domains, are addressed, showcasing NAS's dynamic nature and its continued evolution towards more sophisticated and efficient architecture search methods.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.33140/jmtcm.03.03.01",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "257687376",
+      "paperId": "e860aa41247873978efdd213107c4d1e7aa39999",
+      "title": "RLOR: A Flexible Framework of Deep Reinforcement Learning for Operation Research",
+      "abstract": "Reinforcement learning has been applied in operation research and has shown promise in solving large combinatorial optimization problems. However, existing works focus on developing neural network architectures for certain problems. These works lack the flexibility to incorporate recent advances in reinforcement learning, as well as the flexibility of customizing model architectures for operation research problems. In this work, we analyze the end-to-end autoregressive models for vehicle routing problems and show that these models can benefit from the recent advances in reinforcement learning with a careful re-implementation of the model architecture. In particular, we re-implemented the Attention Model and trained it with Proximal Policy Optimization (PPO) in CleanRL, showing at least 8 times speed up in training time. We hereby introduce RLOR, a flexible framework for Deep Reinforcement Learning for Operation Research. We believe that a flexible framework is key to developing deep reinforcement learning models for operation research problems. The code of our work is publicly available at https://github.com/cpwan/RLOR.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2303.13117",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.13117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "146120824",
+      "paperId": "9c919f435d6a27706e1c55ca180b96ee7c122609",
+      "title": "A Survey on Neural Architecture Search",
+      "abstract": "The growing interest in both the automation of machine learning and deep learning has inevitably led to the development of a wide variety of automated methods for neural architecture search. The choice of the network architecture has proven to be critical, and many advances in deep learning spring from its immediate improvements. However, deep learning techniques are computationally intensive and their application requires a high level of domain knowledge. Therefore, even partial automation of this process helps to make deep learning more accessible to both researchers and practitioners. With this survey, we provide a formalism which unifies and categorizes the landscape of existing methods along with a detailed analysis that compares and contrasts the different approaches. We achieve this via a comprehensive discussion of the commonly adopted architecture search spaces and architecture optimization algorithms based on principles of reinforcement learning and evolutionary algorithms along with approaches that incorporate surrogate and one-shot models. Additionally, we address the new research directions which include constrained and multi-objective architecture search as well as automated data augmentation, optimizer and activation function search.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.01392, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "279410187",
+      "paperId": "cefb8b72dc03e534d7011913e0efdf02ebc755b2",
+      "title": "MARCO: Hardware-Aware Neural Architecture Search for Edge Devices with Multi-Agent Reinforcement Learning and Conformal Prediction Filtering",
+      "abstract": "This paper introduces MARCO (Multi-Agent Reinforcement learning with Conformal Optimization), a novel hardware-aware framework for efficient neural architecture search (NAS) targeting resource-constrained edge devices. By significantly reducing search time and maintaining accuracy under strict hardware constraints, MARCO bridges the gap between automated DNN design and CAD for edge AI deployment. MARCO's core technical contribution lies in its unique combination of multi-agent reinforcement learning (MARL) with Conformal Prediction (CP) to accelerate the hardware/software co-design process for deploying deep neural networks. Unlike conventional once-for-all (OFA) supernet approaches that require extensive pretraining, MARCO decomposes the NAS task into a hardware configuration agent (HCA) and a Quantization Agent (QA). The HCA optimizes high-level design parameters, while the QA determines per-layer bit-widths under strict memory and latency budgets using a shared reward signal within a centralized-critic, decentralized-execution (CTDE) paradigm. A key innovation is the integration of a calibrated CP surrogate model that provides statistical guarantees (with a user-defined miscoverage rate) to prune unpromising candidate architectures before incurring the high costs of partial training or hardware simulation. This early filtering drastically reduces the search space while ensuring that high-quality designs are retained with a high probability. Extensive experiments on MNIST, CIFAR-10, and CIFAR-100 demonstrate that MARCO achieves a 3-4x reduction in total search time compared to an OFA baseline while maintaining near-baseline accuracy (within 0.3%). Furthermore, MARCO also reduces inference latency. Validation on a MAX78000 evaluation board confirms that simulator trends hold in practice, with simulator estimates deviating from measured values by less than 5%.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.13755, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "257720397",
+      "paperId": "94560de6c3090354b8172430e68badc1184c0225",
+      "title": "Recent Trends in Neural Architecture Search Systems",
+      "abstract": "Explosive research has been done on Neural Architecture Search (NAS) to automatically create high- performing neural architectures. The majority of the architectures in use today have been created manually, by human specialists, which is a labor-intensive and fault-prone procedure. This has sparked a rise in interest among researchers in automated neural architecture search methods, which has unavoidably led to the development of a wide variety of automated neural architecture search methods. Choosing the right architecture design has been found to be crucial, and many deep learning advancements result from its direct benefits. On the basis of various search strategies employed in NAS, we offer an insight into the literature on the subject and divide the current NAS works into three primary categories with an emphasis on recent trends in each category. The performance comparison of these categories is performed. Challenges and some future research directions in neural architecture search are outlined.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICMLA55696.2022.00272?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICMLA55696.2022.00272, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "260888317",
+      "paperId": "6f3c8da343377abe40496d1424d971c8d2a76d9d",
+      "title": "Quantum Reinforcement Learning for Quantum Architecture Search",
+      "abstract": "This paper presents a quantum architecture search (QAS) framework using quantum reinforcement learning (QRL) to generate quantum gate sequences for multi-qubit GHZ states. The proposed framework employs the asynchronous advantage actor-critic (A3C) algorithm to optimize the QRL agent, which has access to Pauli-X, Y, Z expectation values and a predefined set of quantum operations. Our approach does not require any prior knowledge of quantum physics. The framework can be used with other QRL architectures or optimization methods to explore gate synthesis and compilation for various quantum states.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3588983.3596692?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3588983.3596692, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "202537574",
+      "paperId": "84c44248f924310322260d427f31a4b67b368b62",
+      "title": "Resource Constrained Neural Network Architecture Search: Will a Submodularity Assumption Help?",
+      "abstract": "The design of neural network architectures is frequently either based on human expertise using trial/error and empirical feedback or tackled via large scale reinforcement learning strategies performed over distinct discrete architecture choices. In the latter case, the optimization is often non-differentiable and also not very amenable to derivative-free optimization methods. Most methods in use today require sizable computational resources. And if we want networks that additionally satisfy resource constraints, the above challenges are exacerbated because the search must now balance accuracy with certain budget constraints on resources. We formulate this problem as the optimization of a set function -- we find that the empirical behavior of this set function often (but not always) satisfies marginal gain and monotonicity principles -- properties central to the idea of submodularity. Based on this observation, we adapt algorithms within discrete optimization to obtain heuristic schemes for neural network architecture search, where we have resource constraints on the architecture. This simple scheme when applied on CIFAR-100 and ImageNet, identifies resource-constrained architectures with quantifiably better performance than current state-of-the-art models designed for mobile devices. Specifically, we find high-performing architectures with fewer parameters and computations by a search method that is much faster.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/1904.03786",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1904.03786, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "255942448",
+      "paperId": "3a2ce70ff9854a354006b5ea63aaa28b8a553dcb",
+      "title": "DQNAS: Neural Architecture Search using Reinforcement Learning",
+      "abstract": "\u2014 Convolutional Neural Networks have been used in a variety of image related applications after their rise in popularity due to ImageNet competition. Convolutional Neural Networks have shown remarkable results in applications including face recognition, moving target detection and tracking, classification of food based on the calorie content and many more. Designing of Convolutional Neural Networks requires experts having a cross domain knowledge and it is laborious, which requires a lot of time for testing different values for different hyperparameter along with the consideration of different configurations of existing architectures. Neural Architecture Search is an automated way of generating Neural Network architectures which saves researchers from all the brute-force testing trouble, but with the drawback of consuming a lot of computational resources for a prolonged period. In this paper, we propose an automated Neural Architecture Search framework DQNAS, guided by the principles of Reinforcement Learning along with One-shot Training which aims to generate neural network architectures that show superior performance and have minimum scalability problem.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2301.06687",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.06687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "12713052",
+      "paperId": "67d968c7450878190e45ac7886746de867bf673d",
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "abstract": "Neural networks are powerful and flexible models that work well for many difficult learning tasks in image, speech and natural language understanding. Despite their success, neural networks are still hard to design. In this paper, we use a recurrent network to generate the model descriptions of neural networks and train this RNN with reinforcement learning to maximize the expected accuracy of the generated architectures on a validation set. On the CIFAR-10 dataset, our method, starting from scratch, can design a novel network architecture that rivals the best human-invented architecture in terms of test set accuracy. Our CIFAR-10 model achieves a test error rate of 3.65, which is 0.09 percent better and 1.05x faster than the previous state-of-the-art model that used a similar architectural scheme. On the Penn Treebank dataset, our model can compose a novel recurrent cell that outperforms the widely-used LSTM cell, and other state-of-the-art baselines. Our cell achieves a test set perplexity of 62.4 on the Penn Treebank, which is 3.6 perplexity better than the previous state-of-the-art model. The cell can also be transferred to the character language modeling task on PTB and achieves a state-of-the-art perplexity of 1.214.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1611.01578, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "254591347",
+      "paperId": "4654fc5700c17b98afc4b082a936096e0f41c7d6",
+      "title": "POPNASv3: a Pareto-Optimal Neural Architecture Search Solution for Image and Time Series Classification",
+      "abstract": "The automated machine learning (AutoML) field has become increasingly relevant in recent years. These algorithms can develop models without the need for expert knowledge, facilitating the application of machine learning techniques in the industry. Neural Architecture Search (NAS) exploits deep learning techniques to autonomously produce neural network architectures whose results rival the state-of-the-art models hand-crafted by AI experts. However, this approach requires significant computational resources and hardware investments, making it less appealing for real-usage applications. This article presents the third version of Pareto-Optimal Progressive Neural Architecture Search (POPNASv3), a new sequential model-based optimization NAS algorithm targeting different hardware environments and multiple classification tasks. Our method is able to find competitive architectures within large search spaces, while keeping a flexible structure and data processing pipeline to adapt to different tasks. The algorithm employs Pareto optimality to reduce the number of architectures sampled during the search, drastically improving the time efficiency without loss in accuracy. The experiments performed on images and time series classification datasets provide evidence that POPNASv3 can explore a large set of assorted operators and converge to optimal architectures suited for the type of data provided under different scenarios.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2212.06735",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.06735, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because the use of reinforcement learning (RL) for neural architecture search (NAS) is a well-established and extensively documented approach in the literature. Multiple provided papers explicitly detail this methodology. For instance, [8] is a seminal paper titled \"Neural Architecture Search with Reinforcement Learning,\" and [7] presents \"DQNAS,\" a framework specifically for NAS using RL. Surveys like [2] and [0] also categorize RL as a fundamental optimization algorithm for NAS, confirming that the core concept is a standard, replicated technique in the field."
+}

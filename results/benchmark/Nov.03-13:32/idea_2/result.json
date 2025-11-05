@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a system that uses a **<b style=\"background-color:#FFFACD;\">faceted author representation</b>** of digital learning resource (DLR) creators based on their educational materials and inferred teaching personas. This system would aim **<b style=\"background-color:#F0FFF0;\">to support ubiquitous learning</b>** by helping learners discover novel educators and materials that offer innovative perspectives. **<b style=\"background-color:#E6E6FA;\">Usability testing of learning resources</b>** would be conducted to ensure the system enhances the learning experience by balancing relevance and novelty, thus boosting the accessibility and discoverability of diverse educational content.",
+  "papers": [
+    {
+      "corpusId": "146807669",
+      "paperId": "d69a129e2e3b1b93ec2ff4d013d9855a916119e8",
+      "title": "Nature inspired clustering and indexing of learning objects based on learners cognitive skills",
+      "abstract": "In the present scenario of educational technology inter-networking have provided a platform to access and share learning materials spread across various educational institutions. E-learning platforms provide an interface for accessing and sharing of heterogeneous educational resources (Learning Materials) to the various types of learners and content providers. These materials are created as the smallest digital imprints called as learning objects for the better usability. However, due to the variation in learner\u2019s competence, providing a right content to the learner has become a cumbersome task. Consequently, a lot of personalization towards the creation and storage of the learning objects has become obligatory. Strategies involving learning style detections have provided a source of solution for the personalization. Yet, these methods are carried out with a limited number of learning styles and learning objects. And, most of these methods fail to upgrade the competency level of the learners as it provides less concentration to the learner\u2019s capability. In order to personalize the system in consideration of the learner\u2019s capability demands, there is a demand to understand the individual learner\u2019s strength and weakness in the learning process. One of the features that decide the learner\u2019s capability is the cognitive skill of the learners. It is desirable to maintain e-learning materials with respect to cognitive skill of the learners so the learning process becomes enjoyable. This paper focuses on the grouping of the e-materials with respect to the dominant cognitive content of learning objects. Hence, an organized storage mechanism is envisioned to aid the faster search and recovery of learning objects depending on the individual\u2019s capabilities. The process is aimed to classify the materials that could be stored in a dedicated repository maintained in a distributed environment for a good usability.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3233/KES-190398?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3233/KES-190398, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "233303239",
+      "paperId": "305ad488daf73d560a9f5ee95918a377f492bacb",
+      "title": "A Computationally Efficient User Model for Effective Content Adaptation Based on Domain-Wise Learning Style Preferences: A Web-Based Approach",
+      "abstract": "In the educational hypermedia domain, adaptive systems try to adapt educational materials according to the required properties of a user. The adaptability of these systems becomes more effective once the system has the knowledge about how a student can learn better. Studies suggest that, for effective personalization, one of the important features is to know precisely the learning style of a student. However, learning styles are dynamic and may vary domain-wise. To address such aspects of learning styles, we have proposed a computationally efficient solution that considers the dynamic and nondeterministic nature of learning styles, effect of the subject domain, and nonstationary aspect during the learning process. The proposed model is novel, robust, and flexible to optimize students\u2019 domain-wise learning style preferences for better content adaptation. We have developed a web-based experimental prototype for assessment and validation. The proposed model is compared with the existing available learning style-based model, and the experimental results show that personalization based on incorporating discipline-wise learning style variations becomes more effective.",
+      "openAccessPdf": {
+        "url": "https://downloads.hindawi.com/journals/complexity/2021/6634328.pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1155/2021/6634328?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1155/2021/6634328, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "62525913",
+      "paperId": "0c00c41dba9f3461284ebe6e48396471b005797f",
+      "title": "Le tecnologie digitali per la progettazione didattica",
+      "abstract": "Digital Technologies for Learning Design The paper aims to analyze how educational technologies are changing the process of instructional design and the processes of personalization and inclusion. The contribution starts by examining the state of the art of instructional design today and how teachers perform their design tasks according to the approach based on \u00abteachers\u2019 thinking\u00bb. The artefacts used in the design process and in the digital author software to support the design itself will be then explored. Starting from the existing scenario, future opportunities are assessed according to the needs created by the complexity of the current context and by the potentialities of today\u2019s technologies. The hypothesis is the possibility of creating an artefact for design which can merge two moments that occur before class, the design and preparation of materials. The artefact is meant as a bridge crossing three moments of didactic activity, that is, designing, in-class interaction and documentation. The PROPIT project (\u00abDesigning for personalization and inclusion with technologies\u00bb), which implies the use of such an artefact, will be briefly described.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.7358/ecps-2014-010-ross",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.7358/ECPS-2014-010-ROSS?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7358/ECPS-2014-010-ROSS, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "65337411",
+      "paperId": "2f4e6dabde13412127bb2394c12f58b009eec999",
+      "title": "Enforcing Customization in e-Learning Systems: an ontology and product line-based approach",
+      "abstract": "In the era of e-Learning, educational materials are considered a crucial point for all the stakeholders. On the one hand, instructors aim at creating learning materials that meet the needs and expectations of learners easily and effec-tively; On the other hand, learners want to acquire knowledge in a way that suits their characteristics and preferences. Consequently, the provision and customization of educational materials to meet the needs of learners is a constant challenge and is currently synonymous with technological devel-opment. Promoting the personalization of learning materials, especially dur-ing their development, will help to produce customized learning materials for specific learners' needs. The main objective of this thesis is to reinforce and strengthen Reuse, Cus-tomization and Ease of Production issues in e-Learning materials during the development process. The thesis deals with the design of a framework based on ontologies and product lines to develop customized Learning Objects (LOs). With this framework, the development of learning materials has the following advantages: (i) large-scale production, (ii) faster development time, (iii) greater (re) use of resources. The proposed framework is the main contribution of this thesis, and is char-acterized by the combination of three models: the Content Model, which addresses important points related to the structure of learning materials, their granularity and levels of aggregation; the Customization Model, which con-siders specific learner characteristics and preferences to customize the learn-ing materials; and the LO Product Line (LOPL) model, which handles the subject of variability and creates matter-them in an easy and flexible way. With these models, instructors can not only develop learning materials, but also reuse and customize them during development. An additional contribution is the Customization Model, which is based on the Learning Style Model (LSM) concept. Based on the study of seven of them, a Global Learning Style Model Ontology (GLSMO) has been con-structed to help instructors with information on the apprentice's characteris-tics and to recommend appropriate LOs for customization. The results of our work have been reflected in the design of an authoring tool for learning materials called LOAT. They have described their require-ments, the elements of their architecture, and some details of their user inter-face. As an example of its use, it includes a case study that shows how its use in the development of some learning components.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.4995/thesis/10251/90515",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4995/THESIS/10251/90515?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4995/THESIS/10251/90515, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "226268726",
+      "paperId": "cf06f904e5b5065976f09d376c180682a2f940f4",
+      "title": "Personalized learning opportunity in 3D VR",
+      "abstract": "Result of modern digital age, the concept of Personal Learning Environments (PLEs) are becoming more relevant in today's academic world. Personalization is needed to make a product or service or an educational environment more endearing to the target audience, and this is especially true for VR Learning. The paper examines the learning effectiveness connecting to the personalized learning content with the participation of 90 students. The personalized VR education was based on an examination of students' learning type and attribute. In the experiment, the same curricula is compared when executed using audio, visual or reading type of learning content. To determine the learning style of students, the Kolb's learning test were applied. Tests show that the users were able to complete the tests with at least 20% effectiveness, if the learning materials fits their learning type.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CogInfoCom50765.2020.9237895?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CogInfoCom50765.2020.9237895, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "233880945",
+      "paperId": "f6e79ec20f6cb7fcbcc8bad1b4253c90faec8703",
+      "title": "Ecosystem Functions of Individual Style in a Digital Educational Environment",
+      "abstract": "The relevance of the study is due to the development of digital technology and modeling of the ecosystem of digital education. The purpose of the article is to reveal the ecosystem functions of an individual style, as an integral phenomenon of personalization and the pedagogical conditions of its formation in a digital educational environment. Based on a questionnaire survey of 310 teachers of secondary vocational education institutions, the authors come to the conclusion that the personalization of the learning process is inextricably linked with the formation of an individual style (of activity, learning, communication, etc.). It was found that 45.1% of all the surveyed create digital materials by themselves, and do not stimulate students\u2019 self-learning activities. For 33.2% of teachers, students\u2019 activity in the online learning environment was only the subject of observation and analysis. Only a minimal group of respondents (6.5%) actively took part in students\u2019 online activities.",
+      "openAccessPdf": {
+        "url": "http://www.temjournal.com/content/101/TEMJournalFebruary2021_405_413.pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18421/TEM101-51?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18421/TEM101-51, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "56943345",
+      "paperId": "d9a052902d9c65b8795004212a629e71dfd82e2c",
+      "title": "A development of ubiquitous learning support system based on an enhanced inquiry-based learning approach",
+      "abstract": "With the popularisation of broadband and wireless Internet technologies, researchers have attempted to develop mobile device-based learning systems to enable students to seamlessly learning in anywhere and anytime through internet network connections. However, it is difficult for teachers to provide the manner for asking students to share explanations with peers. To cope with this issue, this study proposes an enhanced inquiry-based learning approach for eliciting and sharing knowledge from students' investigation of a problem or task. Based on the proposed approach, a ubiquitous learning support system has been implemented in a web-programming course; moreover, an experiment was conducted on university students to evaluate the performance of our approach. By analysing the results from the two groups of students participating in the different systems, it was found that the proposed approach effectively enhanced the students' learning achievement and promoted positive perception toward the system. Furthermore, the proposed approach benefited both male and female students in the terms of learning achievement and perceptions.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1504/IJMLO.2019.10017842?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1504/IJMLO.2019.10017842, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "218571246",
+      "paperId": "ffd835713fc933782a29c60fffdf937a7bf72cff",
+      "title": "Choose Your Own Question: Encouraging Self-Personalization in Learning Path Construction",
+      "abstract": "Learning Path Recommendation is the heart of adaptive learning, the educational paradigm of an Interactive Educational System (IES) providing a personalized learning experience based on the student's history of learning activities. In typical existing IESs, the student must fully consume a recommended learning item to be provided a new recommendation. This workflow comes with several limitations. For example, there is no opportunity for the student to give feedback on the choice of learning items made by the IES. Furthermore, the mechanism by which the choice is made is opaque to the student, limiting the student's ability to track their learning. To this end, we introduce Rocket, a Tinder-like User Interface for a general class of IESs. Rocket provides a visual representation of Artificial Intelligence (AI)-extracted features of learning materials, allowing the student to quickly decide whether the material meets their needs. The student can choose between engaging with the material and receiving a new recommendation by swiping or tapping. Rocket offers the following potential improvements for IES User Interfaces: First, Rocket enhances the explainability of IES recommendations by showing students a visual summary of the meaningful AI-extracted features used in the decision-making process. Second, Rocket enables self-personalization of the learning experience by leveraging the students' knowledge of their own abilities and needs. Finally, Rocket provides students with fine-grained information on their learning path, giving them an avenue to assess their own skills and track their learning progress. We present the source code of Rocket, in which we emphasize the independence and extensibility of each component, and make it publicly available for all purposes.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2005.03818, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "244958503",
+      "paperId": "15c79a65b769ebeb201df9d8bb6ce1f013839672",
+      "title": "Modeling of the Adaptive System of Individualization and Personalization of Future Specialists' Professional Training in the Conditions of Blended Learning",
+      "abstract": "The model of adaptive system of individualization and personalization of future specialists\u2019 professional training in the conditions of blended learning is offered. It includes the contextual, pedagogical and instrumental subsystems. In the system, the adaptability is planned to be implemented through the adaptation of educational materials, monitoring, devices, face-to-face classes; individualization involves the study of students\u2019 individual features, support and assistance of student\u2019s individual syllabus, individualization of the learning process, development of student\u2019s individual features and formation of new characteristics according to student\u2019s educational needs, monitoring of student\u2019s individual progress; personalization involves the organization of the educational environment, including the electronic one.",
+      "openAccessPdf": {
+        "url": "https://journal.kdpu.edu.ua/ped/article/download/4721/4387",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.31812/educdim.4721?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.31812/educdim.4721, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "270140042",
+      "paperId": "c8f85fd84888af06468b97bd7027308b6d123e9a",
+      "title": "Ubiquitous Learning Management Using Collaborative Inquiry-based Approach for Programming Course: A Case Study of 3 Universities",
+      "abstract": "Aside from the necessary learning skills of logical thinking, problem-solving, and creativity, undergraduate students in the programming discipline must also be self-motivated because these abilities enable them to overcome obstacles and achieve success. In the digital learning era, a pedagogical approach emphasizing inquiry and collaborative approaches can enhance students' programming skills anywhere and anytime. As a result, this research aims to investigate the effects of collaborative learning on academic achievement and motivation by managing ubiquitous learning in computer courses at three universities in northern Thailand using a collaborative inquiry-based approach. The learning environment allowed students to practice independently using the instructor-provided content and exercises. Then, as part of group learning, students gave advice and shared knowledge until they found the best solution. Following class, the instructor discussed the merits of each group's responses with all students. Students were then asked to repeat the questions to ensure they completely understood the logical reasoning and problem-solving process. According to the findings, ubiquitous learning management based on collaborative inquiry-based approaches could help them learn more effectively, with higher learning achievement and motivation. The study's findings inspire further research into creating a collaborative digital learning environment in computer education, particularly from the standpoint of ubiquitous learning.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3637989.3638002",
+        "status": "HYBRID",
+        "license": "CCBYNCSA",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3637989.3638002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3637989.3638002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while the related papers focus on personalizing learning for students based on their styles or cognitive skills [0, 1, 4], none propose creating a faceted author representation based on teaching personas from their materials. This approach to characterizing and discovering educators is a new concept not present in the literature. Furthermore, although [6] and [9] discuss ubiquitous learning support, they do not combine it with this specific method of usability testing to balance relevance and novelty for resource discoverability. The unique combination of these elements distinguishes the idea from existing work."
+}

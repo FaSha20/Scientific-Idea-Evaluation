@@ -10,13 +10,12 @@ import json
 import math
 
 
-async def get_review_helper(evaluation_papers):
-
+async def get_review_helper(idea, evaluation_papers):
     evaluation_papers = evaluation_papers.drop(columns=["embedding"], axis=1)
     # print("evaluation_papers:", evaluation_papers.shape)
     category, review, output_text = await get_review(idea, evaluation_papers)
     return category, review, output_text
-
+    
 
 async def run_ideanoveltychecker(
     idea, use_retrieval=True, input_papers_ids=[], input_papers=None, ablation=False
@@ -28,6 +27,8 @@ async def run_ideanoveltychecker(
     ablation: computes novelty with different components (original, without RankGPT, without embeddings, snippet only, keyword only). For BaseRankGPT, we have to change
     """
 
+    print("[1/5] Extracting keywords...")
+    
     seed_papers = {}
     retrieval_trace = {
         "idea_keywords": [],
@@ -61,7 +62,7 @@ async def run_ideanoveltychecker(
 
     if use_retrieval == True:
         retrieval_trace = await get_most_relevant_papers(
-            idea, input_papers, max_papers_specter=100
+            idea, input_papers, max_papers_specter=20
         )
 
     retrieval_trace["input_most_relevant_papers"] = input_papers
@@ -135,7 +136,7 @@ async def run_ideanoveltychecker(
             ]
 
     for experiment_type, evaluation_papers in tqdm(
-        experiments, total=len(experiments), desc="running_experiments..."
+        experiments, total=len(experiments), desc="running_experiments...", disable=True
     ):
 
         if len(evaluation_papers) == 0:

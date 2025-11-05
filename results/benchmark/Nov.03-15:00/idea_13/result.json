@@ -1,0 +1,137 @@
+{
+  "idea": "Design a gamified crowdsourcing application that leverages hybrid game elements to engage adolescents in public health data collection and analysis. The application will use game mechanics to incentivize participation and ensure data accuracy, contributing to real-time public health monitoring.",
+  "papers": [
+    {
+      "corpusId": "267325061",
+      "paperId": "fefed03997e47b7fc872bb48f7dd2c0de9d78633",
+      "title": "Promoting Physical and Mental Health among Children and Adolescents via Gamification\u2014A Conceptual Systematic Review",
+      "abstract": "The rapid growth in digital technology usage among children and adolescents has highlighted the need for novel approaches to promote their physical and mental health. This paper investigates the viability of gamification\u2014the application of game mechanics to non-gaming contexts\u2014as a potent instrument for health promotion and mental health support. This conceptual systematic review seeks to examine the various published articles promoting children and adolescents\u2019 physical and mental health through gamified techniques. These interventions can provide an interactive and engaging platform for encouraging physical activity, promoting healthy nutrition, enhancing emotional regulation, and promoting mental health. The significance of this topic stems from the pervasive use of electronic games, beginning at a young age, which makes them popular educational tools. For the review to be systematic and reproducible, the PsycINFO, Scopus, PubMed, and Elsevier databases were searched and the PRISMA method was utilized for the analysis. After analyzing the research data, empirical studies assessing the use of gamification in promoting adolescents\u2019 physical and mental health are discussed. In conclusion, gamification has demonstrated promise for promoting children\u2019s and adolescents\u2019 physical and mental health. It improves motivation, commitment, and adherence to healthy behaviors. However, additional research is required to evaluate gamification interventions\u2019 long-term effectiveness and sustainability in promoting health behaviors among this population.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2076-328X/14/2/102/pdf?version=1706530592",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10886329, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "272215837",
+      "paperId": "1478f6877308f88f992cfac8e0b5bf64b7bb1f06",
+      "title": "Evaluating the Effectiveness of Gamification to Increase Cybersecurity Awareness among Students",
+      "abstract": "Cybersecurity is a field that is in constant motion due to the nature of cyberthreats which are always finding ways to abuse vulnerable victims. The victims are not discriminated which means that even youths are being targeted \u2013 to take advantage of their lack of awareness in cybersecurity. To counter this, there are some efforts to increase awareness through gamification. This is because games are fun, interactive, and appealing to the youths, which can help motivate them to put in effort to learn. Therefore, this paper aims to create a solution that can evaluate the effectiveness of this gamification process. There will be target users that will be sampled with the proper method to choose the right respondents to get data from them through a data collection method. In the end, with this paper \u2013 the potential of gamification to meet educational objectives can be uncovered.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.69511/ijdsaa.v4i0.157?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.69511/ijdsaa.v4i0.157, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "233755858",
+      "paperId": "7001d986aab9f62494af6bef0f4a8ffb906a8116",
+      "title": "Playing to Adapt: Crowdsourcing Historical Climate Data with Gamification to Improve Farmer's Risk Management Instruments",
+      "abstract": "Ground-truthed community-based information over time and space can improve the design of climate risk instruments, reducing the mismatch between farmers\u2019 reported events and remote sensing datasets. However, increasing constraints on direct interaction and a lack of incentives for rural communities\u2019 participation can compromise crowdsourced verification. To address these issues, we designed a game, KON, that uses \u201cgamified\u201d incentives and behavioral elements to gather accurate historical climate data by priming memory through the pairwise comparisons of years and incentivizing accuracy through a points-reward matching system. Our preliminary results suggest that pairwise comparison can facilitate historical bad years recalling, and there is a high correspondence between farmers reporting and satellite sources. Moreover, farmers\u2019 reporting clarifies the story when satellite sources disagree. In addition, the number of responses to the online prototype of the game and the level of participant engagement demonstrated that our game can be easily adapted to different types of weather events and facilitate the collection of a large amount of data in a short amount of time. To adapt and generalize the impact of gamification in diverse agricultural settings, future stages in this project include improve and expand game versions and interphases (i.e., smartphone, SMS), and perform an RCT evaluation for additional hypothesis testing.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.3639580?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.3639580, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "278491926",
+      "paperId": "63ec0abab03e7f07f8e9a0067f62a3c4ffe5c457",
+      "title": "Cross-Platform Mobile Based Crowdsourcing Application for Sentiment Labeling Using Gamification Method",
+      "abstract": "Sentiment analysis is the application of natural language processing which aims to identify the sentiment of texts. To carry out sentiment analysis, data which has been labeled sentiment is needed to be included in the training model. Crowdsourcing is considered as the most optimal method to label data because it has a high level of accuracy at a relatively low cost. However, the use of crowdsourcing platforms has its own challenge, which is to increase user interest and motivation. A solution which can be applied is to design and build a crowdsourcing platform or application using the gamification method. The definition of gamification is an effort to increase one's intrinsic motivation for an activity by applying game elements to it. Therefore, a cross-platform mobile based crowdsourcing application for sentiment labeling using gamification method was carried out. The gamification design process was done based on the 6D framework and the application was developed using the Ionic-React framework. Application was examined through black box testing and the result showed that the application was functioning properly and according to the design requirements. There was also an evaluation carried out by distributing Intrinsic Motivation Inventory questionnaires to users who had used the application for 2 weeks. From a total of 40 respondents, the result showed that the level of user motivation and interest in using the application was high with a percentage of 83.10%.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.31937/ijnmt.v11i2.3935?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.31937/ijnmt.v11i2.3935, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "229189995",
+      "paperId": "60cbbaa3c9dbbfcf4a9e678caf29d717dd5612cf",
+      "title": "A Multi-Leader Multi-Follower Game-Based Analysis for Incentive Mechanisms in Socially-Aware Mobile Crowdsensing",
+      "abstract": "The mobile crowdsensing paradigm facilitates a broad range of emerging sensing applications by leveraging ubiquitous mobile users to cooperatively perform certain sensing tasks with their smart devices. As this paradigm involves data collection from users, the issue of designing rewards to incentivize users is fundamentally important to ensure participation in crowdsensing. In this paper, we revisit this issue in the context of socially-aware crowdsensing which integrates crowdsensing into social networks. For example, in healthcare-based crowdsensing services, the fun of tracking daily nutrition information for a certain user can be promoted by comparing her nutritional information with that contributed and shared by her socially-connected friends. To be more general and practical, we study the incentive mechanisms in presence of multiple crowdsensing service providers and multiple users. Understanding the behaviors of users and service providers in socially-aware crowdsensing is of paramount importance for incentive mechanisms. With this focus, we propose a multi-leader and multi-follower Stackelberg game approach to model the strategic interactions among service providers and users, where the social influence of users and the strategic interconnections of service providers are jointly and formally integrated into the game modeling. Through backward induction methods, we theoretically prove the existence and uniqueness of the Stackelberg equilibrium. We conduct extensive simulations to investigate game equilibrium properties, and the real-world dataset is applied to evaluate and demonstrate the performance effectiveness of the proposed game model.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1109/twc.2020.3033822",
+        "status": "HYBRID",
+        "license": "publisher-specific, author manuscript",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/TWC.2020.3033822?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/TWC.2020.3033822, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "11141101",
+      "paperId": "c0c0a98a66253d1eca7e15d43d6cd6e35a47c30f",
+      "title": "Game-based learning and gamification in initial teacher training in the social sciences: an experiment with MinecraftEdu",
+      "abstract": "This study analyzes the application of game-based learning and gamification using MinecraftEdu, which allows for an exploration of the possibilities regarding immersive learning environments. We analyze the contributions of second-year university students who are pursuing a degree in Primary Education and are enrolled in a subject entitled Social Sciences II: History and Teaching at Castilla-La Mancha University. On four scales, we detail descriptive data and statistical inference through a quasi-experimental design using a Wilcoxon test and a sign test. The instruments provide content and construct validation based on data triangulation as a strategy. Despite the fact that participants consider video games as non-essential tools in an educational context, they value the fact that game-based learning through immersive environments allows for learning that involves a higher level of activity and engagement of the students. Interest level, educational innovation and motivation are valued positively and show statistically significant improvements.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1186/s41239-016-0003-4",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1186/s41239-016-0003-4?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1186/s41239-016-0003-4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "246200336",
+      "paperId": "86c90413f9e3558ef1afc9eb82de0762925309f5",
+      "title": "Raising Ecological Awareness and Digital Literacy in Primary School Children through Gamification",
+      "abstract": "Environmental education, at least in northwest Spain, is often overlooked in the education system from infant schooling onwards and interventions are needed to raise the profile of this subject. The aim of this study was to examine the impact of a learning program designed for primary school students to broaden their ecological awareness and improve digital literacy using gamification tools. The research was developed using a qualitative approach, with data obtained from 156 subjects, including teachers, students and families. The results show that the children assimilated new habits on the better usage of water and electricity and recycling paper and plastic. Moreover, they acquired more efficient strategies for finding information online, by using apps and developing content with digital tools. Gaming dynamics and resources were the key to students\u2019 learning, with the tablet proving an essential tool for boosting motivation, interaction and problem solving.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/1660-4601/19/3/1149/pdf?version=1642680880",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8834460, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "229724217",
+      "paperId": "f2c2a339d010398ad054e0bfc80b86a950bf5f1d",
+      "title": "Effectiveness of Gamification in Flipped Learning",
+      "abstract": "The success of the flipped learning approach is directly related to the preparation process through the online learning environment. It is clear that the desired level of academic achievement cannot be reached if the students come to class without completing their assignments. In this study, we investigated the effect of the use of gamification in the online environment of flipped learning to determine whether it will increase interaction data, participation, and achievement. We used a mixed-methods sequential explanatory design, which implies collecting and analyzing quantitative and then qualitative data. In the online learning environment of the experimental group, we used the gamification. However, participants in the control group could not access the game components. According to the findings, the experimental group had higher scores in terms of interaction data, participation, and achievement compared with the control group. Students with low participation can be encouraged to do online activities with gamification techniques.",
+      "openAccessPdf": {
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/2158244020979837",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/2158244020979837?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/2158244020979837, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "249036973",
+      "paperId": "31661cf1c942236550f39c5e3f70d48a0276728a",
+      "title": "User interface design of Be-Health application for children's learning with a gamification approach",
+      "abstract": "Introduction: Indonesia has the fourth-largest child population globally, estimated at 80 million children by the Central Statistics Agency (BPS). The application of Clean and Healthy Living Behavior (PHBS) in early childhood can reduce the number of early childhood health complaints in Indonesia. In addition, the role of positive parenting is also needed to keep the child's environment clean and healthy. This study aimed to determine the attractiveness, clarity, efficiency, accuracy, and novelty of the Be-Health application as a target for parents to help implement PHPBS for early childhood.\nMethods: The data was taken from the Statistics Agency in 2018. The Be-Health application's implementation stage used the application development method Extreme Programming (XP). XP was chosen because it is a simple, effective, and efficient application development method. There are five stages in developing the Be-Health application, including five stages, including planning, design, coding, testing, software increment.\nResults: Be-Health app is an Android-based application that provides a means to help parents apply PHBS to early childhood. Children can play and learn using the Be-Health application that applies the concept of gamification. It allows children to play and learn to complete learning missions about the application of PHBS through the Be-Health application.\u00a0\nConclusion: Based on the results of the prototype design of The Be-Health application using the User Experience Questionnaire (UEQ), it can be concluded that the Be-Health application prototype has above average value for the attributes of attractiveness, clarity, efficiency, stimulation and novelty.",
+      "openAccessPdf": {
+        "url": "https://balimedicaljournal.org/index.php/bmj/article/download/3111/2037",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.15562/bmj.v11i1.3111?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.15562/bmj.v11i1.3111, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "59541101",
+      "paperId": "75c44d61c1e0b45d5af2082a37a8b4c971412084",
+      "title": "Use of Gamification Applications in Science Education",
+      "abstract": "In this research, the impact of gamification applications in science education on the science learning motivation of students has been determined and the opinions of students and parents on applications have been discussed. A total of 16 students and their parents partic-ipated in the study. The research was conducted on 4th grade primary students and em-ployed a mixed method consisting of both qualitative and quantitative elements. The moti-vation of students for learning science was obtained through quantitative data, whereas the opinions of students and parents on the usage of gamification applications were gathered through qualitative data. In the study, it was found that applications in science education created a positive impact on the learning motivation of students for science. Additionally, the research results also displayed that students and parents have positive opinions on the usage of gamification in science education.",
+      "openAccessPdf": {
+        "url": "https://online-journals.org/index.php/i-jet/article/download/8894/5411",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3991/IJET.V14I01.8894?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3991/IJET.V14I01.8894, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while [0] and [8] discuss gamification for adolescent health and [2] and [3] apply gamification to crowdsourcing for climate and sentiment data, no provided paper combines these elements for public health data collection and analysis by adolescents. The specific application of hybrid game mechanics to engage this demographic in real-time public health monitoring, with a focus on ensuring data accuracy, represents a unique synthesis of concepts not found in the existing literature."
+}

@@ -1,0 +1,111 @@
+{
+  "idea": "Develop a system that uses **<b style=\"background-color:#FFFACD;\">natural language processing with linked data</b>** to create enriched, interconnected profiles of scientists based on their publications and inferred research themes. This system would aim **<b style=\"background-color:#F0FFF0;\">to boost scientific innovation</b>** by making it easier to identify and access diverse, high-quality scientific contributions across different languages and domains. **<b style=\"background-color:#E6E6FA;\">Performance evaluation of annotation approach</b>** would be conducted to ensure the system effectively enhances the discoverability and accessibility of novel research work, fostering cross-disciplinary innovation and collaboration.",
+  "papers": [
+    {
+      "corpusId": "57380154",
+      "paperId": "6076717b9b287d01f0223b5b9dc4587eaeab03f2",
+      "title": "Configurable web-services for biomedical document annotation",
+      "abstract": "The need to efficiently find and extract information from the continuously growing biomedical literature has led to the development of various annotation tools aimed at identifying mentions of entities and relations. Many of these tools have been integrated in user-friendly applications facilitating their use by non-expert text miners and database curators. In this paper we describe the latest version of Neji, a web-services ready text processing and annotation framework. The modular and flexible architecture facilitates adaptation to different annotation requirements, while the built-in web services allow its integration in external tools and text mining pipelines. The evaluation of the web annotation server on the technical interoperability and performance of annotation servers track of BioCreative V.5 further illustrates the flexibility and applicability of this framework.",
+      "openAccessPdf": {
+        "url": "https://jcheminf.biomedcentral.com/track/pdf/10.1186/s13321-018-0317-4",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6755557, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "252412382",
+      "paperId": "8aba309b98b842b8437dc3dceaa27ea294aeee67",
+      "title": "Editorial of the Special Issue on Latest Advancements in Linguistic Linked Data",
+      "abstract": "Since the inception of the Open Linguistics Working Group in 2010, there have been numerous efforts in transforming language resources into Linked Data. The research field of Linguistic Linked Data (LLD) has gained in importance, visibility and impact, with the Linguistic Linked Open Data (LLOD) cloud gathering nowadays over 200 resources. With this increasing growth, new challenges have emerged concerning particular domain and task applications, quality dimensions, and linguistic features to take into account. This special issue aims to review and summarize the progress and status of LLD research in recent years, as well as to offer an understanding of the challenges ahead of the field for the years to come. The papers in this issue indicate that there are still aspects to address for a wider community adoption of LLD, as well as a lack of resources for specific tasks and (interdisciplinary) domains. Likewise, the integration of LLD resources into Natural Language Processing (NLP) architectures and the search for long-term infrastructure solutions to host LLD resources continue to be essential points to which to attend in the foreseeable future of the research line.",
+      "openAccessPdf": {
+        "url": "https://content.iospress.com:443/download/semantic-web/sw223251?id=semantic-web%2Fsw223251",
+        "status": "HYBRID",
+        "license": "unspecified-oa",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3233/sw-223251?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3233/sw-223251, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "251971527",
+      "paperId": "d4fb84e7ae4fc4ceb8368e068387ea0742e9f838",
+      "title": "Paving the way for enriched metadata of linguistic linked data",
+      "abstract": "The need for reusable, interoperable, and interlinked linguistic resources in Natural Language Processing downstream tasks has been proved by the increasing efforts to develop standards and metadata suitable to represent several layers of information. Nevertheless, despite these efforts, the achievement of full compatibility for metadata in linguistic resource production is still far from being reached. Access to resources observing these standards is hindered either by (i)\u00a0lack of or incomplete information, (ii)\u00a0inconsistent ways of coding their metadata, and (iii)\u00a0lack of maintenance. In this paper, we offer a quantitative and qualitative analysis of descriptive metadata and resources availability of two main metadata repositories: LOD Cloud and Annohub. Furthermore, we introduce a metadata enrichment, which aims at improving resource information, and a metadata alignment to META-SHARE ontology, suitable for easing the accessibility and interoperability of such resources.",
+      "openAccessPdf": {
+        "url": "https://content.iospress.com:443/download/semantic-web/sw222994?id=semantic-web%2Fsw222994",
+        "status": "HYBRID",
+        "license": "unspecified-oa",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3233/sw-222994?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3233/sw-222994, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "277977015",
+      "paperId": "6b6ad0dc4d6d31f696c926c0c5382836647a03ec",
+      "title": "Abstract 3690: Biomarker Navigator - empowering the augmented scientist in biomarker discovery",
+      "abstract": "\n The advent of large language models (LLMs) is poised to revolutionize every domain of the pharmaceutical industry, from early-stage drug development to clinical trial design. By harnessing both public datasets and scientific literature, LLMs offer unparalleled access to critical knowledge for researchers, while proprietary datasets provide a unique competitive edge, enabling organizations to derive exclusive insights and drive innovation. To excel in biomarker development within large organizations, two critical goals must be prioritized: maximizing the extraction of insights from proprietary datasets and ensuring the seamless dissemination of knowledge across the organization. Large Language Models (LLMs) facilitate these goals by connecting expertise across diverse scientific domains and delivering knowledge in natural language. This enables the creation of an \u201caugmented scientist\u201d empowered to make data-driven decisions and generate hypotheses through the integration of cross-disciplinary knowledge. The Biomarker Navigator program exemplifies AstraZeneca\u2019s commitment to this augmented scientist vision through three core components: 1) an automated analysis framework for biomarker identification. 2) a comprehensive repository of standardized, detailed biomarkers insights. 3) an intuitive interface for fast, seamless knowledge access.\n AstraZeneca is expanding the Biomarker Navigator by integrating public datasets to make it accessible to the broader scientific community, with an initial focus on renal cell carcinoma (RCC) and melanoma. This dataset expansion includes whole exome sequencing (WES), copy number alterations (CNA), RNA sequencing (RNA-seq), and clinical metadata. The resulting system empowers researchers to seamlessly transition from a high-level overview of the biomarker landscape\u2014within or across datasets\u2014to detailed insights about a single biomarker, ensuring no information is lost. By combining an intuitive user interface with LLM-driven insights, this platform showcases the transformative potential of AI in biomarker discovery, paving the way for a robust, open-source framework for the scientific community in the near future.\n \n \n Ioannis Kagiampakis, Mishka Gidwani, Iaroslav Korkodinov, Georgiy Ponomarev, Sun Gerald, Etai Jacob, Damian Bikiel. Biomarker Navigator - empowering the augmented scientist in biomarker discovery [abstract]. In: Proceedings of the American Association for Cancer Research Annual Meeting 2025; Part 1 (Regular Abstracts); 2025 Apr 25-30; Chicago, IL. Philadelphia (PA): AACR; Cancer Res 2025;85(8_Suppl_1):Abstract nr 3690.\n",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1158/1538-7445.am2025-3690?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1158/1538-7445.am2025-3690, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "243911693",
+      "paperId": "1d8d9cf9e6b5cf5cc917ee5796a029d71a38c807",
+      "title": "Covid-on-the-Web: Exploring the COVID-19 scientific literature through visualization of linked data from entity and argument mining",
+      "abstract": "Abstract The unprecedented mobilization of scientists caused by the COVID-19 pandemic has generated an enormous number of scholarly articles that are impossible for a human being to keep track of and explore without appropriate tool support. In this context, we created the Covid-on-the-Web project, which aims to assist the accessing, querying, and sense-making of COVID-19-related literature by combining efforts from the semantic web, natural language processing, and visualization fields. In particular, in this paper we present an RDF data set (a linked version of the \u201cCOVID-19 Open Research Dataset\u201d (CORD-19), enriched via entity linking and argument mining) and the \u201cLinked Data Visualizer\u201d (LDViz), which assists the querying and visual exploration of the referred data set. The LDViz tool assists in the exploration of different views of the data by combining a querying management interface, which enables the definition of meaningful subsets of data through SPARQL queries, and a visualization interface based on a set of six visualization techniques integrated in a chained visualization concept, which also supports the tracking of provenance information. We demonstrate the potential of our approach to assist biomedical researchers in solving domain-related tasks, as well as to perform exploratory analyses through use case scenarios.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1162/qss_a_00164",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1162/qss_a_00164?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1162/qss_a_00164, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "278910800",
+      "paperId": "234d5dc1fe156c8d79beb373525d4b1bc177db9d",
+      "title": "CHIMERA: A Knowledge Base of Scientific Idea Recombinations for Research Analysis and Ideation",
+      "abstract": "A hallmark of human innovation is recombination -- the creation of novel ideas by integrating elements from existing concepts and mechanisms. In this work, we introduce CHIMERA, a large-scale Knowledge Base (KB) of over 28K recombination examples automatically mined from the scientific literature. CHIMERA enables large-scale empirical analysis of how scientists recombine concepts and draw inspiration from different areas, and enables training models that propose novel, cross-disciplinary research directions. To construct this KB, we define a new information extraction task: identifying recombination instances in scientific abstracts. We curate a high-quality, expert-annotated dataset and use it to fine-tune a large language model, which we apply to a broad corpus of AI papers. We showcase the utility of CHIMERA through two applications. First, we analyze patterns of recombination across AI subfields. Second, we train a scientific hypothesis generation model using the KB, showing that it can propose novel research directions that researchers rate as inspiring. We release our data and code at https://github.com/noy-sternlicht/CHIMERA-KB.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.20779, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "162183582",
+      "paperId": "f17ec78f0e97318c8d0fa834c0a7dfb24e8ecb7f",
+      "title": "Opening up cultural content in non-standard language data through cross-disciplinary collaboration: insights on methods, process and learnings on the example of exploreAT!",
+      "abstract": "\nUnderstanding collaboration between researchers of different disciplines requires an ability to embrace multiple views and perspectives, and communicative efforts. This paper thus provides insights on methods, processes and results of a cooperation in Humanities research supported by semantic technologies with the aim of accessing and opening up cultural knowledge contained in a non-standard language resource. The collaborative undertaking is carried out within a Digital Humanities project and an Open Innovation framework. Meta-disciplinary learnings offer insights on factors fostering mutual understanding, knowledge translation and mutual benefits. \n",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5617/dhnbpub.11134?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5617/dhnbpub.11134, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "237154598",
+      "paperId": "2845332654055e0fbaf3775d23dfc6e48267bf6b",
+      "title": "Exploring annotations for musical pattern discovery gathered with digital annotation tools",
+      "abstract": "The study of inter-annotator agreement in musical pattern annotations has gained increased attention over the past few years. While expert annotations are often taken as the reference for evaluating pattern discovery algorithms, relying on just one reference is not usually sufficient to capture the complex musical relations between patterns. In this paper, we address the potential of digital annotation tools to enable large-scale annotations of musical patterns, by comparing datasets gathered with two recently developed digital tools. We investigate the influence of the tools and different annotator backgrounds on the annotation process by performing inter-annotator agreement analysis and feature-based analysis on the annotated patterns. We discuss implications for further adaptation of annotation tools, and the potential for deriving reference data from such rich annotation datasets for the evaluation of automatic pattern discovery algorithms in the future.",
+      "openAccessPdf": {
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/17459737.2021.1943026?needAccess=true",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/17459737.2021.1943026?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/17459737.2021.1943026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [1] and [2] discuss the integration of NLP with Linked Data for enriching linguistic resources, and [5] (CHIMERA) creates a knowledge base for scientific idea recombination, the proposed system uniquely combines these concepts to create interconnected scientist profiles with the explicit, evaluated goal of boosting scientific innovation and cross-disciplinary collaboration. This specific application\u2014profiling scientists to enhance research discoverability and accessibility\u2014is not directly addressed in the provided papers, which focus on document annotation, data visualization, or domain-specific discovery platforms like [3] and [4]."
+}

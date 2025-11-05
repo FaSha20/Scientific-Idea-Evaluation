@@ -215,6 +215,7 @@ async def permutation_pipeline(
     model_name="gpt-4o",
     idea_match_type="base",
     idea_priority_facets=[],
+    print_output=True,
 ):
     messages = []
     messages = await create_permutation_instruction(
@@ -227,6 +228,11 @@ async def permutation_pipeline(
     )
 
     permutation = await run_llm(messages, model_name=model_name)
+    
+    # Print full RankGPT output if flag is True
+    if print_output:
+        output_str = str(permutation)
+        print(f"  RankGPT output:\n{output_str}\n")
 
     item = await receive_permutation(
         item, permutation, rank_start=rank_start, rank_end=rank_end
@@ -249,7 +255,8 @@ async def sliding_windows(
     start_pos = rank_end - window_size
 
     tasks = []
-
+    window_count = 0
+    
     while start_pos >= rank_start:
         start_pos = max(start_pos, rank_start)
 
@@ -261,11 +268,13 @@ async def sliding_windows(
                 model_name=model_name,
                 idea_match_type=idea_match_type,
                 idea_priority_facets=idea_priority_facets,
+                print_output=(window_count == 0),  # Only print first window
             )
         )
 
         end_pos = end_pos - step
         start_pos = start_pos - step
+        window_count += 1
 
     results = await asyncio.gather(*tasks)
 

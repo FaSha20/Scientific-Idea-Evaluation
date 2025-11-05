@@ -1,0 +1,567 @@
+{
+  "idea": "Using reinforcement learning for optimizing neural network architectures.",
+  "paperIds": "",
+  "output": {
+    "idea-novelty-checker": {
+      "default": {
+        "evaluation_papers": [
+          {
+            "corpusId": "258586134",
+            "similarity_score": 0.6766413180458171,
+            "paperId": "4e6f6caa21c82f6317d480cbf6ab5944f7309955",
+            "url": "https://www.semanticscholar.org/paper/4e6f6caa21c82f6317d480cbf6ab5944f7309955",
+            "title": "Learning Policies for Neural Network Architecture Optimization Using Reinforcement Learning",
+            "venue": "The Florida AI Research Society",
+            "year": 2023,
+            "citationCount": 0,
+            "openAccessPdf": {
+              "url": "https://journals.flvc.org/FLAIRS/article/download/133380/137553",
+              "status": "HYBRID",
+              "license": "CCBYNC",
+              "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.32473/flairs.36.133380?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.32473/flairs.36.133380, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2216697460",
+                "name": "Raghav Vadhera"
+              },
+              {
+                "authorId": "145469964",
+                "name": "M. Huber"
+              }
+            ],
+            "abstract": "Deep learning systems tend to be very sensitive to the specific network architecture both in terms of learning ability and performance of the learned solution. This, together with the difficulty of tuning neural network architectures leads to a need for automatic network optimization. Previous work largely optimizes a network for one specific problem using architecture search, requiring significant amounts of time training different architectures during optimization. To address this and to open up the potential for transfer across tasks, this paper presents a novel approach that uses Reinforcement Learning to learn a policy for network optimization in a derived architecture embedding space that incrementally optimizes the network for the given problem. By utilizing policy learning and an abstract problem embedding, this approach brings the promise of transfer of the policy across problems and thus the potential optimization of networks for new problems without the need for excessive additional training. For an initial evaluation of the base capabilities, experiments for a standard classification problem are performed in this paper, showing the ability of the approach to optimize the architecture for a specific problem within a given rang of fully connected networks, and indicating its potential for learning effective policies to automatically improve network architectures.",
+            "source": "keyword+title",
+            "content": "Title: Learning Policies for Neural Network Architecture Optimization Using Reinforcement Learning. Content: Deep learning systems tend to be very sensitive to the specific network architecture both in terms of learning ability and performance of the learned solution. This, together with the difficulty of tuning neural network architectures leads to a need for automatic network optimization. Previous work largely optimizes a network for one specific problem using architecture search, requiring significant amounts of time training different architectures during optimization. To address this and to open up the potential for transfer across tasks, this paper presents a novel approach that uses Reinforcement Learning to learn a policy for network optimization in a derived architecture embedding space that incrementally optimizes the network for the given problem. By utilizing policy learning and an abstract problem embedding, this approach brings the promise of transfer of the policy across problems and thus the potential optimization of networks for new problems without the need for excessive additional training. For an initial evaluation of the base capabilities, experiments for a standard classification problem are performed in this paper, showing the ability of the approach to optimize the architecture for a specific problem within a given rang of fully connected networks, and indicating its potential for learning effective policies to automatically improve network architectures.",
+            "rankGPT_priority": 0
+          },
+          {
+            "corpusId": "235186982",
+            "similarity_score": 0.6058466375041477,
+            "paperId": "1480b2674d1dd69c269f378bafad390844c40b66",
+            "url": "https://www.semanticscholar.org/paper/1480b2674d1dd69c269f378bafad390844c40b66",
+            "title": "FNAS: Uncertainty-Aware Fast Neural Architecture Search",
+            "venue": "arXiv.org",
+            "year": 2021,
+            "citationCount": 7,
+            "openAccessPdf": {
+              "url": "",
+              "status": null,
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.11694, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2337079",
+                "name": "Jihao Liu"
+              },
+              {
+                "authorId": "2118541421",
+                "name": "Ming Zhang"
+              },
+              {
+                "authorId": "2151882988",
+                "name": "Yangting Sun"
+              },
+              {
+                "authorId": "152847208",
+                "name": "B. Liu"
+              },
+              {
+                "authorId": "12920342",
+                "name": "Guanglu Song"
+              },
+              {
+                "authorId": "2146400394",
+                "name": "Yu Liu"
+              },
+              {
+                "authorId": "47893312",
+                "name": "Hongsheng Li"
+              }
+            ],
+            "abstract": "Reinforcement learning (RL)-based neural architecture search (NAS) generally guarantees better convergence yet suffers from the requirement of huge computational resources compared with gradient-based approaches, due to the rollout bottleneck -- exhaustive training for each sampled generation on proxy tasks. In this paper, we propose a general pipeline to accelerate the convergence of the rollout process as well as the RL process in NAS. It is motivated by the interesting observation that both the architecture and the parameter knowledge can be transferred between different experiments and even different tasks. We first introduce an uncertainty-aware critic (value function) in Proximal Policy Optimization (PPO) to utilize the architecture knowledge in previous experiments, which stabilizes the training process and reduces the searching time by 4 times. Further, an architecture knowledge pool together with a block similarity function is proposed to utilize parameter knowledge and reduces the searching time by 2 times. It is the first to introduce block-level weight sharing in RLbased NAS. The block similarity function guarantees a 100% hitting ratio with strict fairness. Besides, we show that a simply designed off-policy correction factor used in\"replay buffer\"in RL optimization can further reduce half of the searching time. Experiments on the Mobile Neural Architecture Search (MNAS) search space show the proposed Fast Neural Architecture Search (FNAS) accelerates standard RL-based NAS process by ~10x (e.g. ~256 2x2 TPUv2 x days / 20,000 GPU x hour ->2,000 GPU x hour for MNAS), and guarantees better performance on various vision tasks.",
+            "source": "keyword+title",
+            "content": "Title: FNAS: Uncertainty-Aware Fast Neural Architecture Search. Content: Reinforcement learning (RL)-based neural architecture search (NAS) generally guarantees better convergence yet suffers from the requirement of huge computational resources compared with gradient-based approaches, due to the rollout bottleneck -- exhaustive training for each sampled generation on proxy tasks. In this paper, we propose a general pipeline to accelerate the convergence of the rollout process as well as the RL process in NAS. It is motivated by the interesting observation that both the architecture and the parameter knowledge can be transferred between different experiments and even different tasks. We first introduce an uncertainty-aware critic (value function) in Proximal Policy Optimization (PPO) to utilize the architecture knowledge in previous experiments, which stabilizes the training process and reduces the searching time by 4 times. Further, an architecture knowledge pool together with a block similarity function is proposed to utilize parameter knowledge and reduces the searching time by 2 times. It is the first to introduce block-level weight sharing in RLbased NAS. The block similarity function guarantees a 100% hitting ratio with strict fairness. Besides, we show that a simply designed off-policy correction factor used in\"replay buffer\"in RL optimization can further reduce half of the searching time. Experiments on the Mobile Neural Architecture Search (MNAS) search space show the proposed Fast Neural Architecture Search (FNAS) accelerates standard RL-based NAS process by ~10x (e.g. ~256 2x2 TPUv2 x days / 20,000 GPU x hour ->2,000 GPU x hour for MNAS), and guarantees better performance on various vision tasks.",
+            "rankGPT_priority": 1
+          },
+          {
+            "corpusId": "232132905",
+            "similarity_score": 0.6027733452913634,
+            "paperId": "5d09332dc4b314a077ce0c2787a53834b703e675",
+            "url": "https://www.semanticscholar.org/paper/5d09332dc4b314a077ce0c2787a53834b703e675",
+            "title": "Genesis Net: Fine Tuned Dense Net Configuration using Reinforcement Learning",
+            "venue": "International Conference on Artificial Intelligence and Virtual Reality",
+            "year": 2020,
+            "citationCount": 1,
+            "openAccessPdf": {
+              "url": "",
+              "status": null,
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3439133.3439139?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3439133.3439139, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2140105323",
+                "name": "Praveen Thachappully Adithya"
+              },
+              {
+                "authorId": "40809266",
+                "name": "Raja Muthalagu"
+              },
+              {
+                "authorId": "2052012780",
+                "name": "Sapna Sadhwani"
+              }
+            ],
+            "abstract": "Designing neural networks even in the case of relatively simpler fully connected neural networks / dense networks is a time-consuming process since the architecture design is done manually based on intuition and manual tweaking. In this paper, we present “Genesis Net”, a dense net that starts off with a very basic configuration (“seed configuration”), and subsequently tweaks itself via reinforcement learning (RL) to arrive at an optimal configuration for the task at hand. Genesis Net attained a test error within 0.59% of a similar but bigger documented baseline model. Furthermore, our model was able to achieve this using merely 10.11% of trainable weights that the baseline model used. This significantly smaller network was found using Q-Learning combined with a dynamic action space that allowed for fine tuning the network configuration.",
+            "source": "keyword+title",
+            "content": "Title: Genesis Net: Fine Tuned Dense Net Configuration using Reinforcement Learning. Content: Designing neural networks even in the case of relatively simpler fully connected neural networks / dense networks is a time-consuming process since the architecture design is done manually based on intuition and manual tweaking. In this paper, we present “Genesis Net”, a dense net that starts off with a very basic configuration (“seed configuration”), and subsequently tweaks itself via reinforcement learning (RL) to arrive at an optimal configuration for the task at hand. Genesis Net attained a test error within 0.59% of a similar but bigger documented baseline model. Furthermore, our model was able to achieve this using merely 10.11% of trainable weights that the baseline model used. This significantly smaller network was found using Q-Learning combined with a dynamic action space that allowed for fine tuning the network configuration.",
+            "rankGPT_priority": 2
+          },
+          {
+            "corpusId": "249151749",
+            "similarity_score": 0.5988370724469703,
+            "paperId": "b89a72891dabb7a4a0ea0afe815a271b39886155",
+            "url": "https://www.semanticscholar.org/paper/b89a72891dabb7a4a0ea0afe815a271b39886155",
+            "title": "TabNAS: Rejection Sampling for Neural Architecture Search on Tabular Datasets",
+            "venue": "Neural Information Processing Systems",
+            "year": 2022,
+            "citationCount": 8,
+            "openAccessPdf": {
+              "url": "",
+              "status": null,
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2204.07615, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science",
+              "Mathematics"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Mathematics",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "51166040",
+                "name": "Chengrun Yang"
+              },
+              {
+                "authorId": "2065121524",
+                "name": "Gabriel Bender"
+              },
+              {
+                "authorId": "2391802",
+                "name": "Hanxiao Liu"
+              },
+              {
+                "authorId": "2113697",
+                "name": "Pieter-Jan Kindermans"
+              },
+              {
+                "authorId": "2384128",
+                "name": "Madeleine Udell"
+              },
+              {
+                "authorId": "2141538599",
+                "name": "Yifeng Lu"
+              },
+              {
+                "authorId": "1397917613",
+                "name": "Quoc V. Le"
+              },
+              {
+                "authorId": "2110408964",
+                "name": "Da Huang"
+              }
+            ],
+            "abstract": "The best neural architecture for a given machine learning problem depends on many factors: not only the complexity and structure of the dataset, but also on resource constraints including latency, compute, energy consumption, etc. Neural architecture search (NAS) for tabular datasets is an important but under-explored problem. Previous NAS algorithms designed for image search spaces incorporate resource constraints directly into the reinforcement learning (RL) rewards. However, for NAS on tabular datasets, this protocol often discovers suboptimal architectures. This paper develops TabNAS, a new and more effective approach to handle resource constraints in tabular NAS using an RL controller motivated by the idea of rejection sampling. TabNAS immediately discards any architecture that violates the resource constraints without training or learning from that architecture. TabNAS uses a Monte-Carlo-based correction to the RL policy gradient update to account for this extra filtering step. Results on several tabular datasets demonstrate the superiority of TabNAS over previous reward-shaping methods: it finds better models that obey the constraints.",
+            "source": "keyword+title",
+            "content": "Title: TabNAS: Rejection Sampling for Neural Architecture Search on Tabular Datasets. Content: The best neural architecture for a given machine learning problem depends on many factors: not only the complexity and structure of the dataset, but also on resource constraints including latency, compute, energy consumption, etc. Neural architecture search (NAS) for tabular datasets is an important but under-explored problem. Previous NAS algorithms designed for image search spaces incorporate resource constraints directly into the reinforcement learning (RL) rewards. However, for NAS on tabular datasets, this protocol often discovers suboptimal architectures. This paper develops TabNAS, a new and more effective approach to handle resource constraints in tabular NAS using an RL controller motivated by the idea of rejection sampling. TabNAS immediately discards any architecture that violates the resource constraints without training or learning from that architecture. TabNAS uses a Monte-Carlo-based correction to the RL policy gradient update to account for this extra filtering step. Results on several tabular datasets demonstrate the superiority of TabNAS over previous reward-shaping methods: it finds better models that obey the constraints.",
+            "rankGPT_priority": 3
+          },
+          {
+            "corpusId": "270927095",
+            "similarity_score": 0.5961813968728905,
+            "paperId": "01538b452098e310443d2e153605b373f7cee85b",
+            "url": "https://www.semanticscholar.org/paper/01538b452098e310443d2e153605b373f7cee85b",
+            "title": "MuNAS: TinyML Network Architecture Search Using Goal Attainment and Reinforcement Learning",
+            "venue": "Mediterranean Conference on Embedded Computing",
+            "year": 2024,
+            "citationCount": 1,
+            "openAccessPdf": {
+              "url": "",
+              "status": "CLOSED",
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MECO62516.2024.10577909?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MECO62516.2024.10577909, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              },
+              {
+                "category": "Engineering",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2309504401",
+                "name": "Alexander Hoffman"
+              },
+              {
+                "authorId": "2285726270",
+                "name": "Ulf Schlichtmann"
+              },
+              {
+                "authorId": "1397424763",
+                "name": "Daniel Mueller-Gritschneder"
+              }
+            ],
+            "abstract": "Embedded Machine Learning (ML) is increasingly pivotal in contemporary data-driven applications, mainly when operating on tiny, resource-constrained devices where model size and computational efficiency are critical. The traditional approach to crafting efficient Neural Networks (NNs) has predominantly been the purview of domain experts, entailing a substantial degree of specialised knowledge and iterative experimentation. Consequently, the automation of the neural architecture design process has emerged as a significant field of interest within the ML community over the past decade, especially for Evolutionary Computation (EC) based NAS (ENAS) applications. This interest is fueled mainly by the rapidity with which Tiny Machine Learning (TinyML) models can be developed and trained.This paper introduces MuNAS, a novel NAS framework that integrates Evolutionary Algorithms (EAs) with a Goal Attainment (GA) fitness function and Reinforcement Learning (RL) for enhanced mutation guidance. MuNAS is designed to expedite the optimisation of pre-existing models and to facilitate the generation of constrained yet highly optimised TinyML models from the ground up. Through the introduction of a novel building block mechanism, which infuses domain-specific knowledge into the NN construction process, we demonstrate the capability of MuNAS to modify and improve upon popular models from the MLPerf Tiny benchmark suite as part of an evolutionary algorithmic process.",
+            "source": "keyword+title",
+            "content": "Title: MuNAS: TinyML Network Architecture Search Using Goal Attainment and Reinforcement Learning. Content: Embedded Machine Learning (ML) is increasingly pivotal in contemporary data-driven applications, mainly when operating on tiny, resource-constrained devices where model size and computational efficiency are critical. The traditional approach to crafting efficient Neural Networks (NNs) has predominantly been the purview of domain experts, entailing a substantial degree of specialised knowledge and iterative experimentation. Consequently, the automation of the neural architecture design process has emerged as a significant field of interest within the ML community over the past decade, especially for Evolutionary Computation (EC) based NAS (ENAS) applications. This interest is fueled mainly by the rapidity with which Tiny Machine Learning (TinyML) models can be developed and trained.This paper introduces MuNAS, a novel NAS framework that integrates Evolutionary Algorithms (EAs) with a Goal Attainment (GA) fitness function and Reinforcement Learning (RL) for enhanced mutation guidance. MuNAS is designed to expedite the optimisation of pre-existing models and to facilitate the generation of constrained yet highly optimised TinyML models from the ground up. Through the introduction of a novel building block mechanism, which infuses domain-specific knowledge into the NN construction process, we demonstrate the capability of MuNAS to modify and improve upon popular models from the MLPerf Tiny benchmark suite as part of an evolutionary algorithmic process.",
+            "rankGPT_priority": 4
+          },
+          {
+            "corpusId": "237940393",
+            "similarity_score": 0.5915002329298005,
+            "paperId": "8749dd0a7b8df3ef07ac3b52cd7408c60018e399",
+            "url": "https://www.semanticscholar.org/paper/8749dd0a7b8df3ef07ac3b52cd7408c60018e399",
+            "title": "L2NAS: Learning to Optimize Neural Architectures via Continuous-Action Reinforcement Learning",
+            "venue": "International Conference on Information and Knowledge Management",
+            "year": 2021,
+            "citationCount": 12,
+            "openAccessPdf": {
+              "url": "https://arxiv.org/pdf/2109.12425",
+              "status": "GREEN",
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2109.12425, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2066263931",
+                "name": "Keith G. Mills"
+              },
+              {
+                "authorId": "7643432",
+                "name": "Fred X. Han"
+              },
+              {
+                "authorId": "2141580589",
+                "name": "Mohammad Salameh"
+              },
+              {
+                "authorId": "2175888",
+                "name": "Seyed Saeed Changiz Rezaei"
+              },
+              {
+                "authorId": "2515229",
+                "name": "Linglong Kong"
+              },
+              {
+                "authorId": "143844110",
+                "name": "Wei Lu"
+              },
+              {
+                "authorId": "2099583196",
+                "name": "Shuo Lian"
+              },
+              {
+                "authorId": "114581743",
+                "name": "Shangling Jui"
+              },
+              {
+                "authorId": "1714907",
+                "name": "Di Niu"
+              }
+            ],
+            "abstract": "Neural architecture search (NAS) has achieved remarkable results in deep neural network design. Differentiable architecture search converts the search over discrete architectures into a hyperparameter optimization problem which can be solved by gradient descent. However, questions have been raised regarding the effectiveness and generalizability of gradient methods for solving non-convex architecture hyperparameter optimization problems. In this paper, we propose L2NAS, which learns to intelligently optimize and update architecture hyperparameters via an actor neural network based on the distribution of high-performing architectures in the search history. We introduce a quantile-driven training procedure which efficiently trains L2NAS in an actor-critic framework via continuous-action reinforcement learning. Experiments show that L2NAS achieves state-of-the-art results on NAS-Bench-201 benchmark as well as DARTS search space and Once-for-All MobileNetV3 search space. We also show that search policies generated by L2NAS are generalizable and transferable across different training datasets with minimal fine-tuning.",
+            "source": "keyword+title",
+            "content": "Title: L2NAS: Learning to Optimize Neural Architectures via Continuous-Action Reinforcement Learning. Content: Neural architecture search (NAS) has achieved remarkable results in deep neural network design. Differentiable architecture search converts the search over discrete architectures into a hyperparameter optimization problem which can be solved by gradient descent. However, questions have been raised regarding the effectiveness and generalizability of gradient methods for solving non-convex architecture hyperparameter optimization problems. In this paper, we propose L2NAS, which learns to intelligently optimize and update architecture hyperparameters via an actor neural network based on the distribution of high-performing architectures in the search history. We introduce a quantile-driven training procedure which efficiently trains L2NAS in an actor-critic framework via continuous-action reinforcement learning. Experiments show that L2NAS achieves state-of-the-art results on NAS-Bench-201 benchmark as well as DARTS search space and Once-for-All MobileNetV3 search space. We also show that search policies generated by L2NAS are generalizable and transferable across different training datasets with minimal fine-tuning.",
+            "rankGPT_priority": 5
+          },
+          {
+            "corpusId": "268692053",
+            "similarity_score": 0.5955705878971863,
+            "paperId": "2826f270ac114fdfe328684f5a2d7dfdf8a4b8c2",
+            "url": "https://www.semanticscholar.org/paper/2826f270ac114fdfe328684f5a2d7dfdf8a4b8c2",
+            "title": "Evolution and Efficiency in Neural Architecture Search: Bridging the Gap Between Expert Design and Automated Optimization",
+            "venue": "Journal of Mathematical Techniques and Computational Mathematics",
+            "year": 2024,
+            "citationCount": 1,
+            "openAccessPdf": {
+              "url": "https://doi.org/10.33140/jmtcm.03.03.01",
+              "status": "BRONZE",
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              },
+              {
+                "category": "Engineering",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2274272556",
+                "name": "Fanfei Meng"
+              },
+              {
+                "authorId": "2274305627",
+                "name": "Chen-Ao Wang"
+              },
+              {
+                "authorId": "2295294970",
+                "name": "Alexander Brown"
+              }
+            ],
+            "abstract": "The paper provides a comprehensive overview of Neural Architecture Search (NAS), emphasizing its evolution from manual design to automated, computationally driven approaches. It covers the inception and growth of NAS, highlighting its application across various domains, including medical imaging and natural language processing. The document details the shift from expert-driven design to algorithm-driven processes, exploring initial methodologies like reinforcement learning and evolutionary algorithms. It also discusses the challenges of computational demands and the emergence of efficient NAS methodologies, such as Differentiable Architecture Search and hardware-aware NAS. The paper further elaborates on NAS's application in computer vision, NLP, and beyond, demonstrating its versatility and potential for optimizing neural network architectures across different tasks. Future directions and challenges, including computational efficiency and the integration with emerging AI domains, are addressed, showcasing NAS's dynamic nature and its continued evolution towards more sophisticated and efficient architecture search methods.",
+            "source": "keyword+title",
+            "content": "Title: Evolution and Efficiency in Neural Architecture Search: Bridging the Gap Between Expert Design and Automated Optimization. Content: The paper provides a comprehensive overview of Neural Architecture Search (NAS), emphasizing its evolution from manual design to automated, computationally driven approaches. It covers the inception and growth of NAS, highlighting its application across various domains, including medical imaging and natural language processing. The document details the shift from expert-driven design to algorithm-driven processes, exploring initial methodologies like reinforcement learning and evolutionary algorithms. It also discusses the challenges of computational demands and the emergence of efficient NAS methodologies, such as Differentiable Architecture Search and hardware-aware NAS. The paper further elaborates on NAS's application in computer vision, NLP, and beyond, demonstrating its versatility and potential for optimizing neural network architectures across different tasks. Future directions and challenges, including computational efficiency and the integration with emerging AI domains, are addressed, showcasing NAS's dynamic nature and its continued evolution towards more sophisticated and efficient architecture search methods.",
+            "rankGPT_priority": 6
+          },
+          {
+            "corpusId": "255942448",
+            "similarity_score": 0.5525682457722838,
+            "paperId": "3a2ce70ff9854a354006b5ea63aaa28b8a553dcb",
+            "url": "https://www.semanticscholar.org/paper/3a2ce70ff9854a354006b5ea63aaa28b8a553dcb",
+            "title": "DQNAS: Neural Architecture Search using Reinforcement Learning",
+            "venue": "arXiv.org",
+            "year": 2023,
+            "citationCount": 5,
+            "openAccessPdf": {
+              "url": "http://arxiv.org/pdf/2301.06687",
+              "status": "CLOSED",
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.06687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2137634995",
+                "name": "Anshumaan Chauhan"
+              },
+              {
+                "authorId": "4766090",
+                "name": "S. Bhattacharyya"
+              },
+              {
+                "authorId": "2105764906",
+                "name": "S. Vadivel"
+              }
+            ],
+            "abstract": "— Convolutional Neural Networks have been used in a variety of image related applications after their rise in popularity due to ImageNet competition. Convolutional Neural Networks have shown remarkable results in applications including face recognition, moving target detection and tracking, classification of food based on the calorie content and many more. Designing of Convolutional Neural Networks requires experts having a cross domain knowledge and it is laborious, which requires a lot of time for testing different values for different hyperparameter along with the consideration of different configurations of existing architectures. Neural Architecture Search is an automated way of generating Neural Network architectures which saves researchers from all the brute-force testing trouble, but with the drawback of consuming a lot of computational resources for a prolonged period. In this paper, we propose an automated Neural Architecture Search framework DQNAS, guided by the principles of Reinforcement Learning along with One-shot Training which aims to generate neural network architectures that show superior performance and have minimum scalability problem.",
+            "source": "keyword+title",
+            "content": "Title: DQNAS: Neural Architecture Search using Reinforcement Learning. Content: — Convolutional Neural Networks have been used in a variety of image related applications after their rise in popularity due to ImageNet competition. Convolutional Neural Networks have shown remarkable results in applications including face recognition, moving target detection and tracking, classification of food based on the calorie content and many more. Designing of Convolutional Neural Networks requires experts having a cross domain knowledge and it is laborious, which requires a lot of time for testing different values for different hyperparameter along with the consideration of different configurations of existing architectures. Neural Architecture Search is an automated way of generating Neural Network architectures which saves researchers from all the brute-force testing trouble, but with the drawback of consuming a lot of computational resources for a prolonged period. In this paper, we propose an automated Neural Architecture Search framework DQNAS, guided by the principles of Reinforcement Learning along with One-shot Training which aims to generate neural network architectures that show superior performance and have minimum scalability problem.",
+            "rankGPT_priority": 7
+          },
+          {
+            "corpusId": "279261231",
+            "similarity_score": 0.581085263044492,
+            "paperId": "4143970982d13ccad7886cc1ca773630b9300a86",
+            "url": "https://www.semanticscholar.org/paper/4143970982d13ccad7886cc1ca773630b9300a86",
+            "title": "Robust Evolutionary Multi-Objective Network Architecture Search for Reinforcement Learning (EMNAS-RL)",
+            "venue": "arXiv.org",
+            "year": 2025,
+            "citationCount": 0,
+            "openAccessPdf": {
+              "url": "",
+              "status": null,
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.08533, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science",
+              "Mathematics"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Mathematics",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              },
+              {
+                "category": "Engineering",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2025089428",
+                "name": "Nihal Acharya Adde"
+              },
+              {
+                "authorId": "2355756171",
+                "name": "Alexandra Gianzina"
+              },
+              {
+                "authorId": "2253818358",
+                "name": "Hanno Gottschalk"
+              },
+              {
+                "authorId": "2312201630",
+                "name": "Andreas Ebert"
+              }
+            ],
+            "abstract": "This paper introduces Evolutionary Multi-Objective Network Architecture Search (EMNAS) for the first time to optimize neural network architectures in large-scale Reinforcement Learning (RL) for Autonomous Driving (AD). EMNAS uses genetic algorithms to automate network design, tailored to enhance rewards and reduce model size without compromising performance. Additionally, parallelization techniques are employed to accelerate the search, and teacher-student methodologies are implemented to ensure scalable optimization. This research underscores the potential of transfer learning as a robust framework for optimizing performance across iterative learning processes by effectively leveraging knowledge from earlier generations to enhance learning efficiency and stability in subsequent generations. Experimental results demonstrate that tailored EMNAS outperforms manually designed models, achieving higher rewards with fewer parameters. The findings of these strategies contribute positively to EMNAS for RL in autonomous driving, advancing the field toward better-performing networks suitable for real-world scenarios.",
+            "source": "keyword+title",
+            "content": "Title: Robust Evolutionary Multi-Objective Network Architecture Search for Reinforcement Learning (EMNAS-RL). Content: This paper introduces Evolutionary Multi-Objective Network Architecture Search (EMNAS) for the first time to optimize neural network architectures in large-scale Reinforcement Learning (RL) for Autonomous Driving (AD). EMNAS uses genetic algorithms to automate network design, tailored to enhance rewards and reduce model size without compromising performance. Additionally, parallelization techniques are employed to accelerate the search, and teacher-student methodologies are implemented to ensure scalable optimization. This research underscores the potential of transfer learning as a robust framework for optimizing performance across iterative learning processes by effectively leveraging knowledge from earlier generations to enhance learning efficiency and stability in subsequent generations. Experimental results demonstrate that tailored EMNAS outperforms manually designed models, achieving higher rewards with fewer parameters. The findings of these strategies contribute positively to EMNAS for RL in autonomous driving, advancing the field toward better-performing networks suitable for real-world scenarios.",
+            "rankGPT_priority": 8
+          },
+          {
+            "corpusId": "248842521",
+            "similarity_score": 0.5681058209126145,
+            "paperId": "9031c7b0bbc89cebfd293cdf69f7cbcdf821cf4b",
+            "url": "https://www.semanticscholar.org/paper/9031c7b0bbc89cebfd293cdf69f7cbcdf821cf4b",
+            "title": "Reinforcement Learning based Efficient Mapping of DNN Models onto Accelerators",
+            "venue": "International Symposium on Low-Power and High-Speed Chips",
+            "year": 2022,
+            "citationCount": 2,
+            "openAccessPdf": {
+              "url": "",
+              "status": null,
+              "license": null,
+              "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/coolchips54332.2022.9772673?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/coolchips54332.2022.9772673, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+            },
+            "fieldsOfStudy": [
+              "Computer Science"
+            ],
+            "s2FieldsOfStudy": [
+              {
+                "category": "Computer Science",
+                "source": "external"
+              },
+              {
+                "category": "Computer Science",
+                "source": "s2-fos-model"
+              },
+              {
+                "category": "Engineering",
+                "source": "s2-fos-model"
+              }
+            ],
+            "authors": [
+              {
+                "authorId": "2165507805",
+                "name": "Shine Parekkadan Sunny"
+              },
+              {
+                "authorId": "1753194903",
+                "name": "Satyajit Das"
+              }
+            ],
+            "abstract": "The input tensors in each layer of Deep Neural Network (DNN) models are often partitioned/tiled to get accommodated in the limited on-chip memory of accelerators. Studies show that efficient tiling schedules (commonly referred to as mapping) for a given accelerator and DNN model reduce the data movement between the accelerator and different levels of the memory hierarchy improving the performance. However, finding layer-wise optimum mapping for a target architecture with a given energy and latency envelope is an open problem due to the huge search space in the mappings. In this paper, we propose a Reinforcement Learning (RL) based automated mapping approach to find optimum schedules of DNN layers for a given architecture model without violating the specified energy and latency constraints. The learned policies easily adapt to a wide range of DNN models with different hardware configurations, facilitating transfer learning improving the training time. Experiments show that the proposed work improves latency and energy consumption by an average of 21.5% and 15.6% respectively compared to the state-of-the-art genetic algorithm-based GAMMA approach for a wide range of DNN models running on NVIDIA Deep Learning Accelerator (NVDLA). The training time of RL-based transfer learning is 15× faster than that of GAMMA.",
+            "source": "keyword+title",
+            "content": "Title: Reinforcement Learning based Efficient Mapping of DNN Models onto Accelerators. Content: The input tensors in each layer of Deep Neural Network (DNN) models are often partitioned/tiled to get accommodated in the limited on-chip memory of accelerators. Studies show that efficient tiling schedules (commonly referred to as mapping) for a given accelerator and DNN model reduce the data movement between the accelerator and different levels of the memory hierarchy improving the performance. However, finding layer-wise optimum mapping for a target architecture with a given energy and latency envelope is an open problem due to the huge search space in the mappings. In this paper, we propose a Reinforcement Learning (RL) based automated mapping approach to find optimum schedules of DNN layers for a given architecture model without violating the specified energy and latency constraints. The learned policies easily adapt to a wide range of DNN models with different hardware configurations, facilitating transfer learning improving the training time. Experiments show that the proposed work improves latency and energy consumption by an average of 21.5% and 15.6% respectively compared to the state-of-the-art genetic algorithm-based GAMMA approach for a wide range of DNN models running on NVIDIA Deep Learning Accelerator (NVDLA). The training time of RL-based transfer learning is 15× faster than that of GAMMA.",
+            "rankGPT_priority": 9
+          }
+        ],
+        "category": "not novel",
+        "review": "The idea is not novel because numerous works have already leveraged reinforcement learning for neural network architecture optimization. For instance, [0] directly targets learning policies for network optimization using RL, and similar approaches are demonstrated in [1], [2], [5], and [7]. These works cover not only policy learning but also advanced methods like continuous-action RL and efficient search strategies, indicating that using RL for architecture optimization is already well-explored in the literature.",
+        "output_novelty_text": "Class: not novel\nReview: The idea is not novel because numerous works have already leveraged reinforcement learning for neural network architecture optimization. For instance, [0] directly targets learning policies for network optimization using RL, and similar approaches are demonstrated in [1], [2], [5], and [7]. These works cover not only policy learning but also advanced methods like continuous-action RL and efficient search strategies, indicating that using RL for architecture optimization is already well-explored in the literature."
+      }
+    }
+  }
+}

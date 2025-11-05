@@ -1,0 +1,248 @@
+{
+  "timestamp": "2025-11-03T16:08:06.543383",
+  "total": 32,
+  "correct": 21,
+  "accuracy": 0.65625,
+  "confusion_matrix": {
+    "novel_tp": 17,
+    "novel_fp": 9,
+    "not_novel_tp": 4,
+    "not_novel_fn": 2
+  },
+  "per_class_metrics": {
+    "novel": {
+      "precision": 0.6538461538461539,
+      "recall": 1.0
+    },
+    "not_novel": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0
+    }
+  },
+  "detailed_results": [
+    {
+      "idea_num": 1,
+      "ground_truth": "not novel",
+      "predicted": "not novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 2,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 3,
+      "ground_truth": "not novel",
+      "predicted": "not novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 4,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 5,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 6,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 7,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 8,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 9,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 10,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 11,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 12,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 13,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 14,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 15,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 16,
+      "ground_truth": "not novel",
+      "predicted": "not novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 17,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 18,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 19,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 20,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 21,
+      "ground_truth": "not novel",
+      "predicted": "not novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 22,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 23,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 24,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 25,
+      "ground_truth": "novel",
+      "predicted": "not novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 26,
+      "ground_truth": "novel",
+      "predicted": "not novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 27,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 28,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 29,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 30,
+      "ground_truth": "novel",
+      "predicted": "novel",
+      "correct": true,
+      "status": "\u2713"
+    },
+    {
+      "idea_num": 31,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    },
+    {
+      "idea_num": 32,
+      "ground_truth": "not novel",
+      "predicted": "novel",
+      "correct": false,
+      "status": "\u2717"
+    }
+  ]
+}

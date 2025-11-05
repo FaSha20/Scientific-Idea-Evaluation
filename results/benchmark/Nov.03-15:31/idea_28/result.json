@@ -1,0 +1,137 @@
+{
+  "idea": "Implement **alternative assessment techniques** to **boost scientific innovation** by creating a gamified platform where researchers can earn points and badges for exploring novel research areas and collaborating with diverse scholars. This platform would use alternative metrics such as peer evaluations, impact scores from interdisciplinary initiatives, and innovative practice implementations to measure success. **User studies with researchers** would be conducted to assess the platform's effectiveness in encouraging researchers to step out of their comfort zones and engage in interdisciplinary and innovative projects.",
+  "papers": [
+    {
+      "corpusId": "275148224",
+      "paperId": "22a6a2998736ef7d4a70900268d1c341883950ed",
+      "title": "Gamification elements and their impacts on education: A review",
+      "abstract": "Gamification, the integration of game design elements in non-gaming contexts, has emerged as a popular strategy across various disciplines, particularly in education. This meta-analysis evaluates the impact of gamification on student engagement, motivation, and academic performance from 2021 to 2024. A systematic review was conducted following PRISMA principles, analysing studies sourced from major academic databases, including ScienceDirect, Google Scholar, and Scopus. Peer-reviewed publications focusing on gamification elements such as badges, leaderboards, and points were prioritized. Findings indicate that gamification significantly enhances student motivation, active participation, and academic success. Specific features like badges and leaderboards foster competitiveness and recognition, which are essential for promoting self-regulation and active learning. Points systems, on the other hand, provide immediate feedback and measurable goals, enabling learners to track progress effectively. Collectively, these elements create dynamic, interactive, and enjoyable learning environments that facilitate deeper engagement and comprehension. This review also highlights the diversity of gamified approaches tailored to educational settings, demonstrating their adaptability to various subjects and age groups. The implementation of gamification has been shown to bridge gaps in traditional pedagogical methods by introducing novel ways of capturing student interest and sustaining long-term involvement. However, the effectiveness of gamification is contingent on careful design and alignment with instructional objectives. Overall, the findings underscore the transformative potential of gamification in education. By integrating game mechanics into learning processes, educators can cultivate intrinsically motivated learners and foster improved academic outcomes. The study concludes with recommendations for future research to explore the longitudinal effects of gamification and its applicability across diverse educational contexts.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.31893/multirev.2025155?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.31893/multirev.2025155, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "279724757",
+      "paperId": "eaf5d15cab92f3ecd2e17f5c1492d107b8e2c7ec",
+      "title": "Gamification Tools for Enhancing Academic Performance: A Systematic Review of Classroom Applications",
+      "abstract": "This PRISMA-based systematic review examines the effectiveness of gamification tools in enhancing academic performance, student engagement, and motivation across educational levels. Drawing on 37 peer-reviewed empirical studies published between 2019 and 2024, this review explores the application of gamified strategies in primary, secondary, and higher education. Using the PICOS framework, the selected studies included interventions featuring digital platforms, mobile applications, and teacher-designed gamified activities compared against traditional instructional methods. Results indicate that gamification consistently improves learning outcomes, with notable gains in test performance, participation, and student satisfaction. Key gamification elements such as real-time feedback, point systems, and adaptive challenges were found to positively influence cognitive and affective domains of learning.\n\nDespite these promising outcomes, the review also highlights several limitations, including technological disparities, superficial implementations, and overreliance on extrinsic rewards. Challenges related to teacher preparedness and student accessibility further underscore the need for equitable and context-sensitive design. The discussion emphasizes the importance of standardized evaluation metrics, teacher professional development, integration of emerging technologies (e.g., AI, VR), and student-centered design in future gamification research. Ultimately, this review affirms that while gamification is not a one-size-fits-all solution, it holds significant potential to transform educational practice when grounded in sound pedagogy and inclusive implementation strategies.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.47772/ijriss.2025.903sedu0303?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.47772/ijriss.2025.903sedu0303, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "273982957",
+      "paperId": "ac7526b899c7386999c34dfb042bec40d5fa7f8e",
+      "title": "Integrating a Comprehensive Gamification Model in a Peer Assessment Platform",
+      "abstract": "Gamification can be an important driver for motivating students to attend peer assessment activities. As existing literature shows, the research in this area is quite limited and in the few available papers the gamified actions are usually submitting assignment solutions and evaluating peers\u2019 work. In this paper, we propose an extensive gamification model designed to encourage students to perform all types of peer assessment related activities. The model makes use of well-known gamification elements, such as experience points, levels, badges, and leaderboard, but also employs additional elements, more rarely available in other models, such as progress bars, timers, increasing difficulty, virtual identity, or notifications. The proposed model follows a circular workflow made of four main stages. Initially, the student performs peer assessment activities. Next, upon completing specific activities, the learner gains various badges. Subsequently, each badge awards the learner with a certain amount of experience points, allowing different levels of expertise to be reached: novice, intermediate, advanced, and expert. Finally, the experience points also enable the student to acquire a higher rank in the leaderboard compared to other learners who engage less in peer assessment activities. Noteworthy, aiming at a higher rank promotes competition which can be a driver for students to be more actively involved with the peer assessment activities, leading to a virtuous circle process.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSTCC62912.2024.10744765?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSTCC62912.2024.10744765, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "259155042",
+      "paperId": "d85c173d471a95cf3104f86cb75a7cd93ee61366",
+      "title": "Playing the game: The educational role of gamified peer\u2010led assessment",
+      "abstract": "\u2018Assessment drives learning\u2019 is an often-repeated phrase highlighting the educational benefits that can be achieved through assessment activities. Although typically mentioned in relation to formative and summative examinations, recent research has highlighted the importance of implementing broader curricular assessment interventions to enhance learner engagement and promote mastery-level competency. One such approach draws upon the well-recognised educational benefits of peer-assisted learning that can be further enhanced using gamification to motivate learners to both design and review assessment activities for their peers and answer those created by others. This toolbox article describes the educational principles that underpin gamified peer-led assessment (PLA) and offers practical recommendations for clinical teachers considering implementing such schemes in their own institutions. We draw upon our collective expertise in both designing and evaluating a formal dedicated online PLA platform (BH and JW) and providing informal PLA opportunities within an undergraduate curriculum (HT and BH).",
+      "openAccessPdf": {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/tct.13594",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1111/tct.13594?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/tct.13594, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "281203178",
+      "paperId": "c9014c2e53627e0b95d96c302f76bbd0ace28097",
+      "title": "The impact of gamification on learning outcomes: experiences from a Biomedical Engineering course",
+      "abstract": "This study examines the integration of digital tools in project-based learning within a Biomedical Engineering course to enhance collaboration, transparency, and assessment fairness. Building on prior pilot experiences, we implemented a structured learning environment that combined experiment tracking, real-time collaboration, and peer-assessment practices. The intervention was deployed across two consecutive academic years, involving master's-level students in Biomedical Image Processing. Data were collected through project outcomes, peer-assessment rubrics, and student surveys. Results show that the integration of digital platforms supported accountability, improved the quality of collaborative work, and fostered greater equity in the evaluation process. Students highlighted increased engagement, enhanced teamwork, and clearer criteria for performance assessment. Faculty reported more efficient monitoring of progress and improved feedback practices. Despite challenges such as technical adoption and the need for instructor guidance, the study demonstrates the potential of structured tool integration to support active and transparent learning environments. Findings contribute to the broader discourse on digital pedagogy, offering a replicable model for higher education contexts in science and technology.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.06126, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "277595877",
+      "paperId": "0faecf76dc98451b5869d71e89abc033167723f5",
+      "title": "Level Up Peer Review in Education: Investigating genAI-driven Gamification system and its influence on Peer Feedback Effectiveness",
+      "abstract": "In software engineering (SE), the ability to review code and critique designs is essential for professional practice. However, these skills are rarely emphasized in formal education, and peer feedback quality and engagement can vary significantly among students. This paper introduces Socratique, a gamified peer-assessment platform integrated with Generative AI (GenAI) assistance, designed to develop students' peer-review skills in a functional programming course. By incorporating game elements, Socratique aims to motivate students to provide more feedback, while the GenAI assistant offers real-time support in crafting high quality, constructive comments. To evaluate the impact of this approach, we conducted a randomized controlled experiment with master's students comparing a treatment group with a gamified, GenAI-driven setup against a control group with minimal gamification. Results show that students in the treatment group provided significantly more voluntary feedback, with higher scores on clarity, relevance, and specificity - all key aspects of effective code and design reviews. This study provides evidence for the effectiveness of combining gamification and AI to improve peer review processes, with implications for fostering review-related competencies in software engineering curricula.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.02962, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "150811213",
+      "paperId": "7df0c8e660bb3de489acf549d4a8d4cd82a870de",
+      "title": "Peer assessment and gamification: a university teaching experience in a course of Media Education",
+      "abstract": "Attention towards university teaching is growing, also as a result of the evaluation procedures aimed at the Italian university system. In this context, the experience of the course of Media Education and digital literacy activated during the degree course in Communication Sciences at the University of Molise is presented. Given the need to acquire not only knowledge but digital literacy, students were asked to create digital products using a dual methodological approach: gamification and peer evaluation. The gamification has allowed to conceive the activities of the course as a series of challenges to which to give a timely response, as documented by the blog of the course https://ilblogcialafebbre.blogspot.com/. \u00a0The peer assessment allowed to increase the interactions among the students, pushing to forms of analysis and comparison that have had positive repercussions on the realized digital products. In evaluating the overall experience, despite the difficulty in interpreting the available data, the perspective of \u00a0linking the gamification processes to the creation of assessment rubrics is affirmed",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3280/ess2-2018oa6896?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3280/ess2-2018oa6896, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "280817503",
+      "paperId": "e316b62588c02b00eb6842c91d96a73d6bd1d31b",
+      "title": "Gamification in Education: Its Impact on Engagement, Motivation, and Learning Outcomes",
+      "abstract": "Gamification, integrating game design elements into educational contexts, has emerged as a promising strategy to enhance student engagement, motivation, and learning outcomes. This systematic review synthesizes findings from 41 peer-reviewed studies published between 2012 and 2023, offering a comprehensive overview of the current state of gamification in education. Following PRISMA guidelines, the review evaluates the effectiveness of gamification elements such as points, badges, and leaderboards. Key Findings indicate that while gamification can foster positive learning attitudes and competition, its effectiveness depends on the context. The impact of game elements on engagement and motivation varies based on the learning environment and student characteristics. The review also highlights notable gaps in the literature, particularly around the long-term effects of gamification and the theoretical frameworks guiding its use. The implications of this research are twofold: first, it highlights effective practices for educators seeking to implement gamification strategies; second, it underscores the need for further investigation into the challenges associated with gamification, including potential drawbacks such as diminished intrinsic motivation and issues of fairness. Overall, this review contributes valuable insights for educators, policymakers, and researchers aiming to optimize gamified learning environments and enhance educational outcomes.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18785/jetde.1803.03?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18785/jetde.1803.03, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "266748272",
+      "paperId": "0655435124ea632f5229e4abe40ec07e778b7535",
+      "title": "Digital Gamification Tools to Enhance Vaccine Uptake: Scoping Review",
+      "abstract": "Background Gamification has been used successfully to promote various desired health behaviors. Previous studies have used gamification to achieve desired health behaviors or facilitate their learning about health. Objective In this scoping review, we aimed to describe digital gamified tools that have been implemented or evaluated across various populations to encourage vaccination, as well as any reported effects of identified tools. Methods We searched Medline, Embase, CINAHL, the Web of Science Core Collection, the Cochrane Database of Systematic Reviews, the Cochrane Central Register of Controlled Trials, Academic Search Premier, PsycInfo, Global Health, and ERIC for peer-reviewed papers describing digital gamified tools with or without evaluations. We also conducted web searches with Google to identify digital gamified tools lacking associated publications. We consulted 12 experts in the field of gamification and health behavior to identify any papers or tools we might have missed. We extracted data about the target population of the tools, the interventions themselves (eg, type of digital gamified tool platform, type of disease/vaccine, type and design of study), and any effects of evaluated tools, and we synthesized data narratively. Results Of 1402 records, we included 28 (2%) peer-reviewed papers and 10 digital gamified tools lacking associated publications. The experts added 1 digital gamified tool that met the inclusion criteria. Our final data set therefore included 28 peer-reviewed papers and 11 digital gamified tools. Of the 28 peer-reviewed papers, 7 (25%) explained the development of the tool, 16 (57%) described evaluation, and 2 (7%) reported both development and evaluation of the tool. The 28 peer-reviewed papers reported on 25 different tools. Of these 25 digital gamified tools, 11 (44%) were web-based tools, 8 (32%) mobile (native mobile or mobile-enabled web) apps, and 6 (24%) virtual reality tools. Overall, tools that were evaluated showed increases in knowledge and intentions to receive vaccines, mixed effects on attitudes, and positive effects on beliefs. We did not observe discernible advantages of one type of digital gamified tool (web based, mobile, virtual reality) over the others. However, a few studies were randomized controlled trials, and publication bias may have led to such positive effects having a higher likelihood of appearing in the peer-reviewed literature. Conclusions Digital gamified tools appear to have potential for improving vaccine uptake by fostering positive beliefs and increasing vaccine-related knowledge and intentions. Encouraging comparative studies of different features or different types of digital gamified tools could advance the field by identifying features or types of tools that yield more positive effects across populations and contexts. Further work in this area should seek to inform the implementation of gamification for vaccine acceptance and promote effective health communication, thus yielding meaningful health and social impacts.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.2196/47257",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10906656, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "274108292",
+      "paperId": "851f43cae5037700dabfefbfcf2c3c2bd80377e1",
+      "title": "Advancements in technology-enhanced assessment in tertiary education",
+      "abstract": "The field of assessment in tertiary education is currently experiencing a significant shift mostly due to the technological advancements. Technology is, in fact, both threatening assessment practices and empowering them when integrated in the assessment process. This special issue discusses the evolution of technology-enhanced assessment in tertiary education focusing on the use of digital resources such as gamification and artificial intelligence to improve learning and evaluation methods. Research findings showcased in this issue delve on the ability of technology-enhanced assessments to promote effective personalised learning experiences while also addressing the ethical dilemmas these innovations bring. The blend of conversations about assessment with AI driven evaluations, immersive simulations and gamified platforms explores the benefits and challenges for teachers and learners alike, not forgetting the importance of sound methodological approaches for both summative and formative assessment. This editorial summarises contributors\u2019 perspectives on how these innovations are changing assessment methods and emphasises the importance of integrating them thoughtfully. At the same time, questions are raised about the evolving role of educators in a technology-driven educational landscape.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.14742/ajet.10122",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.14742/ajet.10122?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.14742/ajet.10122, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while the related papers extensively document the use of gamification for student engagement and peer assessment in educational settings [0, 1, 2, 3, 5, 6], the proposed application targets a distinct domain fostering scientific innovation among professional researchers. It uniquely combines gamified elements (points, badges) with alternative metrics like interdisciplinary impact scores and innovative practice implementations, a specific combination not found in the provided literature. Furthermore, the explicit focus on encouraging researchers to explore novel areas and collaborate diversely, validated through user studies, represents a new application of this approach beyond the educational contexts described in the papers."
+}

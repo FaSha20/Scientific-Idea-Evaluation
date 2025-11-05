@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a literature review tool that uses **personalized visual augmentations** to highlight and suggest relevant but obscure citations specifically to **assist with difficult queries**. By analyzing the user's reading history and citation patterns, the tool can identify and emphasize lesser-known works that are highly pertinent to the researcher's current focus. This would make the discovery process less cumbersome for challenging topics. **Large-scale experiments** would be conducted to assess the tool's effectiveness in improving the comprehensiveness and efficiency of literature reviews.",
+  "papers": [
+    {
+      "corpusId": "256868353",
+      "paperId": "81f7eb73883a559e39a5ab7754c77371488c4c7e",
+      "title": "CiteSee: Augmenting Citations in Scientific Papers with Persistent and Personalized Historical Context",
+      "abstract": "When reading a scholarly article, inline citations help researchers contextualize the current article and discover relevant prior work. However, it can be challenging to prioritize and make sense of the hundreds of citations encountered during literature reviews. This paper introduces CiteSee, a paper reading tool that leverages a user\u2019s publishing, reading, and saving activities to provide personalized visual augmentations and context around citations. First, CiteSee connects the current paper to familiar contexts by surfacing known citations a user had cited or opened. Second, CiteSee helps users prioritize their exploration by highlighting relevant but unknown citations based on saving and reading history. We conducted a lab study that suggests CiteSee is significantly more effective for paper discovery than three baselines. A field deployment study shows CiteSee helps participants keep track of their explorations and leads to better situational awareness and increased paper discovery via inline citation when conducting real-world literature reviews.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2302.07302",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.07302, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "259088686",
+      "paperId": "2c17c9bfed8984188172ef94fdf6c7d78b053a89",
+      "title": "SciLit: A Platform for Joint Scientific Literature Discovery, Summarization and Citation Generation",
+      "abstract": "Scientific writing involves retrieving, summarizing, and citing relevant papers, which can be time-consuming processes. Although in many workflows these processes are serially linked, there are opportunities for natural language processing (NLP) to provide end-to-end assistive tools. We propose SciLit, a pipeline that automatically recommends relevant papers, extracts highlights, and suggests a reference sentence as a citation of a paper, taking into consideration the user-provided context and keywords. SciLit efficiently recommends papers from large databases of hundreds of millions of papers using a two-stage pre-fetching and re-ranking literature search system that flexibly deals with addition and removal of a paper database. We provide a convenient user interface that displays the recommended papers as extractive summaries and that offers abstractively-generated citing sentences which are aligned with the provided context and which mention the chosen keyword(s). Our assistive tool for literature discovery and scientific writing is available at https://scilit.vercel.app",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2306.03535",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.03535, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "260998449",
+      "paperId": "fad08bab9387c3efb91c384c42dd812bd6856223",
+      "title": "Exploring Research Idea Growth with Litmap",
+      "abstract": "This study presents a method for tracking the growth of research studies in a particular field or topic using a graphical representation of literature review with the help of Libmap. The step-by-step method involves selecting an article or a set of articles that represent the topic of interest and using Libmap to analyze and visualize the relationships between different concepts and ideas. The study starts with the article entitled \"The role of mobile learning on the learning environment shifting at high school in Indonesia\" written by Sulisworo et al. Libmap serves as a valuable tool for researchers during the process of writing scientific articles, as it allows for visual mapping and tracking of the development of research articles, identification of key articles or authors, exploration of citation patterns and influences, and contextualization of research within the existing literature. The visual representation provided by Libmap can also aid in identifying significant citations, highlighting influential articles, and identifying potential areas for further research. Overall, Libmap can enhance the literature review process, improve the quality of scientific articles, and contribute to the advancement of knowledge in various fields.",
+      "openAccessPdf": {
+        "url": "https://journal.iistr.org/index.php/BST/article/download/323/256",
+        "status": "HYBRID",
+        "license": "CCBYSA",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.56741/bst.v2i02.323?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.56741/bst.v2i02.323, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "279854701",
+      "paperId": "fb0cda3a9c393981c2c1207dbdb7ff51c7b8aab8",
+      "title": "AI-driven literature tools for enhanced medical education and\n research",
+      "abstract": "Objective: To enhance medical education and research by developing and\n evaluating AI-powered tools that improve literature search efficiency,\n facilitate comprehensive reviews, and increase engagement with current\n literature among clinicians and trainees. Hypothesis: Integrating generative\n AI into literature search and review processes can significantly enhance the\n accessibility, efficiency, and engagement with medical literature for\n educators, clinicians, and trainees. Methods: We developed an integrated\n suite of AI-driven tools: 1. Initial Literature Search Tool: Utilizes\n generative AI to construct and iteratively refine PubMed queries, ensuring\n retrieval of comprehensive and relevant articles. The tool automates\n downloading abstracts and permissible full-text PDFs, providing assured-real\n citations directly from PubMed to prevent AI-generated errors. 2. Scoping\n Review Assistant: Guides users through scoping reviews with AI-powered\n suggestions and automation at each step, including search iteration, article\n categorization, summarization, drafting assistance, and bibliography\n generation. 3. Automated Monthly Literature Digest: Generates monthly\n summaries of new publications in anesthesiology subspecialties using AI to\n compile, categorize, and summarize recent articles, delivered via an\n interactive web interface. 3. AI-Generated Podcast Tool: Converts research\n articles into customized audio summaries tailored to different audience\n levels, allowing users to specify target topics, focus areas, and length\n preferences. 4. All tools are built on a common backend with web interfaces,\n emphasizing user interaction and compliance with copyright regulations.\n Data: Engagement metrics for the literature digest were tracked over four\n months, capturing anonymous click rates across anesthesiology\n subspecialties. Preliminary user feedback was collected for the podcast\n tool, focusing on usability and educational value. No human subject research\n was conducted; feedback reflects authors' experiences. Results: The\n literature digest tool demonstrated high engagement, indicating strong\n interest among clinicians in subspecialties like pain management,\n perioperative medicine, cardiac, obstetric, regional, general, and critical\n care anesthesia. Users appreciated the efficient delivery of relevant\n information. The podcast tool received positive feedback for enhancing\n accessibility; users found it beneficial for supplementing learning during\n commutes and appreciated customization options. The scoping review assistant\n and initial search tool effectively streamlined literature search and review\n processes, reducing manual workload and improving comprehensiveness.\n Conclusions: AI-driven literature tools significantly enhance medical\n education and research by improving access to and engagement with current\n literature. These tools support clinicians and trainees in staying updated,\n integrating evidence-based practices, and facilitating knowledge synthesis.\n Future developments will focus on refining AI models for greater\n specificity, assessing long-term educational outcomes, and exploring\n integration with clinical information systems to further support medical\n education and practice.\n This abstract was presented at the American Physiology Summit 2025 and\n is only available in HTML format. There is no downloadable file or PDF\n version. The Physiology editorial board was not involved in the peer review\n process.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1152/physiol.2025.40.s1.1646?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1152/physiol.2025.40.s1.1646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "1268767",
+      "paperId": "15bfe3b5cbfa99bc52d80fb5d9235e0416731086",
+      "title": "Mendeley readership as a filtering tool to identify highly cited publications",
+      "abstract": "This study presents a large\u2010scale analysis of the distribution and presence of Mendeley readership scores over time and across disciplines. We study whether Mendeley readership scores (RS) can identify highly cited publications more effectively than journal citation scores (JCS). Web of Science (WoS) publications with digital object identifiers (DOIs) published during the period 2004\u20132013 and across five major scientific fields were analyzed. The main result of this study shows that RS are more effective (in terms of precision/recall values) than JCS to identify highly cited publications across all fields of science and publication years. The findings also show that 86.5% of all the publications are covered by Mendeley and have at least one reader. Also, the share of publications with Mendeley RS is increasing from 84% in 2004 to 89% in 2009, and decreasing from 88% in 2010 to 82% in 2013. However, it is noted that publications from 2010 onwards exhibit on average a higher density of readership versus citation scores. This indicates that compared to citation scores, RS are more prevalent for recent publications and hence they could work as an early indicator of research impact. These findings highlight the potential and value of Mendeley as a tool for scientometric purposes and particularly as a relevant tool to identify highly cited publications.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/1703.07104",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1703.07104, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "274378974",
+      "paperId": "2a0b9c5939db363d6ca7fecda7896adf5a0c46ad",
+      "title": "Analyzing the academic discourse on RPA in banking: A bibliometric approach",
+      "abstract": "Robotic Process Automation (RPA) in the banking sector has gained significant attention for its potential to improve operational efficiency, accuracy, and customer service by automating repetitive tasks such as transaction processing, compliance checks, and customer inquiries. This bibliometric analysis provides a comprehensive overview of the research landscape on RPA in banking, utilizing data extracted from Scopus. The study follows PRISMA guidelines for document inclusion and exclusion to ensure a robust methodology. Various bibliometric tools, including Biblioshiny, VOSviewer, and Citespace, were employed to conduct a detailed analysis of the field. Key findings highlight trends in annual scientific production, allowing for the identification of the most prolific authors, sources, and documents in the domain. The study also conducts a citation analysis to pinpoint globally influential documents. Furthermore, visualizations such as thematic maps, trend topic analysis, and bibliographic coupling offer insights into the evolving research themes and their interconnectedness. Co-occurrence of keywords, historiography, and coauthorship networks shed light on the collaborative and intellectual structure of the field, while cocitation analysis reveals relationships among leading authors and their influence on the development of RPA in banking. The analysis also uncovers several research gaps, particularly in the underexplored areas of sales and enterprise resource planning. Practical implications for banking institutions include strategies for leveraging RPA to enhance efficiency and competitiveness. In conclusion, this study underscores the growing importance of RPA in banking and offers a blueprint for future research directions, emphasizing the need for interdisciplinary collaboration and further exploration of managerial and technological aspects. In addition to identifying key trends and influential works, the study emphasizes the need for further research into the integration of RPA with emerging technologies such as artificial intelligence and blockchain to optimize banking operations.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.31893/multirev.2025064?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.31893/multirev.2025064, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "269009815",
+      "paperId": "090d53b15850b2a83500451f82f156eb137719cc",
+      "title": "SurveyAgent: A Conversational System for Personalized and Efficient Research Survey",
+      "abstract": "In the rapidly advancing research fields such as AI, managing and staying abreast of the latest scientific literature has become a significant challenge for researchers. Although previous efforts have leveraged AI to assist with literature searches, paper recommendations, and question-answering, a comprehensive support system that addresses the holistic needs of researchers has been lacking. This paper introduces SurveyAgent, a novel conversational system designed to provide personalized and efficient research survey assistance to researchers. SurveyAgent integrates three key modules: Knowledge Management for organizing papers, Recommendation for discovering relevant literature, and Query Answering for engaging with content on a deeper level. This system stands out by offering a unified platform that supports researchers through various stages of their literature review process, facilitated by a conversational interface that prioritizes user interaction and personalization. Our evaluation demonstrates SurveyAgent's effectiveness in streamlining research activities, showcasing its capability to facilitate how researchers interact with scientific literature.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.06364, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "267412038",
+      "paperId": "b56d48b480f3cc1effac7967bc13679da609594d",
+      "title": "[Citation needed] Data usage and citation practices in medical imaging conferences",
+      "abstract": "Medical imaging papers often focus on methodology, but the quality of the algorithms and the validity of the conclusions are highly dependent on the datasets used. As creating datasets requires a lot of effort, researchers often use publicly available datasets, there is however no adopted standard for citing the datasets used in scientific papers, leading to difficulty in tracking dataset usage. In this work, we present two open-source tools we created that could help with the detection of dataset usage, a pipeline \\url{https://github.com/TheoSourget/Public_Medical_Datasets_References} using OpenAlex and full-text analysis, and a PDF annotation software \\url{https://github.com/TheoSourget/pdf_annotator} used in our study to manually label the presence of datasets. We applied both tools on a study of the usage of 20 publicly available medical datasets in papers from MICCAI and MIDL. We compute the proportion and the evolution between 2013 and 2023 of 3 types of presence in a paper: cited, mentioned in the full text, cited and mentioned. Our findings demonstrate the concentration of the usage of a limited set of datasets. We also highlight different citing practices, making the automation of tracking difficult.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.03003, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "260944364",
+      "paperId": "fb9c48cd82f88ae2279ebea29d30e35b637a0552",
+      "title": "Exploring Research Trends and Impact: A Bibliometric Analysis of RESTI Journal from 2018 to 2022",
+      "abstract": "This study provides a comprehensive analysis of the RESTI Journal, a prominent publication in the field of systems engineering and information technology. The analysis aims to evaluate the journal's publication output, citation impact, and overall contribution to the field. The study utilizes data from the Dimensions database, focusing on articles published between 2018 and 2022, resulting in a dataset of 594 articles. To analyze the collected data, the study employs bibliometric and network visualization tools such as Bibliometrix and VOSviewer. The analysis reveals a notable increase in the number of publications over time, indicating a growing interest and research activity in the field. Furthermore, the distribution of author productivity deviates from Lotka's law, highlighting variations in author patterns and productivity levels. An examination of institutional affiliations reveals Telkom University as the dominant institution, making a substantial contribution to the journal. Visualizations based on author-provided titles, abstracts, and keywords highlight research trends in image recognition and classification, with a particular emphasis on utilizing Convolutional Neural Networks (CNN) and Support Vector Machines (SVM). Overall, this study provides valuable insights into the performance and trends of the RESTI Journal. The findings contribute to a deeper understanding of the journal's impact and its role in advancing knowledge in systems engineering and information technology. These insights can inform researchers, practitioners, and stakeholders in the field, guiding future research directions and enhancing the scholarly impact of the RESTI Journal.",
+      "openAccessPdf": {
+        "url": "https://jurnal.iaii.or.id/index.php/RESTI/article/download/5101/819",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.29207/resti.v7i4.5101?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.29207/resti.v7i4.5101, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "8296231",
+      "paperId": "a677555577f5f6eccae8e927c8b190a733c3c6ed",
+      "title": "PubstractHelper: A Web-based Text-Mining Tool for Marking Sentences in Abstracts from PubMed Using Multiple User-Defined Keywords",
+      "abstract": "While a huge amount of information about biological literature can be obtained by searching the PubMed database, reading through all the titles and abstracts resulting from such a search for useful information is inefficient. Text mining makes it possible to increase this efficiency. Some websites use text mining to gather information from the PubMed database; however, they are database-oriented, using pre-defined search keywords while lacking a query interface for user-defined search inputs. We present the PubMed Abstract Reading Helper (PubstractHelper) website which combines text mining and reading assistance for an efficient PubMed search. PubstractHelper can accept a maximum of ten groups of keywords, within each group containing up to ten keywords. The principle behind the text-mining function of PubstractHelper is that keywords contained in the same sentence are likely to be related. PubstractHelper highlights sentences with co-occurring keywords in different colors. The user can download the PMID and the abstracts with color markings to be reviewed later. The PubstractHelper website can help users to identify relevant publications based on the presence of related keywords, which should be a handy tool for their research. Availability http://bio.yungyun.com.tw/ATM/PubstractHelper.aspx and http://holab.med.ncku.edu.tw/ATM/PubstractHelper.aspx",
+      "openAccessPdf": {
+        "url": "http://www.bioinformation.net/010/97320630010708.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4261117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because its core functionality\u2014using personalized visual augmentations based on a user's reading and citation history to highlight and suggest relevant papers during literature review\u2014is directly and comprehensively implemented in [0]. The proposed tool's focus on \"difficult queries\" and the use of \"large-scale experiments\" for evaluation do not constitute a fundamental departure from the existing system, which already personalizes suggestions and has been empirically validated for improving paper discovery and situational awareness in real-world literature reviews."
+}

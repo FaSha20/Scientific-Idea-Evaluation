@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a literature review tool that uses **personalized visual augmentations** to highlight and suggest relevant but obscure citations specifically to **assist with difficult queries**. By analyzing the user's reading history and citation patterns, the tool can identify and emphasize lesser-known works that are highly pertinent to the researcher's current focus. This would make the discovery process less cumbersome for challenging topics. **Large-scale experiments** would be conducted to assess the tool's effectiveness in improving the comprehensiveness and efficiency of literature reviews.",
+  "papers": [
+    {
+      "corpusId": "271710489",
+      "paperId": "813fccf0b9f37dfc7bb6df0690502d72468b76c7",
+      "title": "PUREsuggest: Citation-Based Literature Search and Visual Exploration with Keyword-Controlled Rankings",
+      "abstract": "Citations allow quickly identifying related research. If multiple publications are selected as seeds, specific suggestions for related literature can be made based on the number of incoming and outgoing citation links to this selection. Interactively adding recommended publications to the selection refines the next suggestion and incrementally builds a relevant collection of publications. Following this approach, the paper presents a search and foraging approach, PUREsuggest, which combines citation-based suggestions with augmented visualizations of the citation network. The focus and novelty of the approach is, first, the transparency of how the rankings are explained visually and, second, that the process can be steered through user-defined keywords, which reflect topics of interests. The system can be used to build new literature collections, to update and assess existing ones, as well as to use the collected literature for identifying relevant experts in the field. We evaluated the recommendation approach through simulated sessions and performed a user study investigating search strategies and usage patterns supported by the interface.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.02508, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "16417904",
+      "paperId": "25cbbf3e2aa9fd41795a2cba6fb83b25c792fc69",
+      "title": "Highlighting Impact and the Impact of Highlighting: PRB Editors' Suggestions",
+      "abstract": "Associate Editor Manolis Antonoyiannakis discusses the highlighting, as Editors' Suggestions, of a small percentage of the papers published each week. We highlight papers primarily for their importance and impact in their respective fields, or because we find them particularly interesting or elegant. It turns out that the additional layer of scrutiny involved in the selection of papers as Editors' Suggestions is associated with a significantly elevated and sustained citation impact.",
+      "openAccessPdf": {
+        "url": "http://link.aps.org/pdf/10.1103/PhysRevB.92.210001",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1601.01582, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "256627169",
+      "paperId": "d91bd7bdea31775302a8a0b997b6d67bf20ac297",
+      "title": "Can ChatGPT Write a Good Boolean Query for Systematic Review Literature Search?",
+      "abstract": "Systematic reviews are comprehensive literature reviews for a highly focused research question. These reviews are considered the highest form of evidence in medicine. Complex Boolean queries are developed as part of the systematic review creation process to retrieve literature, as they permit reproducibility and understandability. However, it is difficult and time-consuming to develop high-quality Boolean queries, often requiring the expertise of expert searchers like librarians. Recent advances in transformer-based generative models have shown their ability to effectively follow user instructions and generate answers based on these instructions. In this paper, we investigate ChatGPT as a means for automatically formulating and refining complex Boolean queries for systematic review literature search. Overall, our research finds that ChatGPT has the potential to generate effective Boolean queries. The ability of ChatGPT to follow complex instructions and generate highly precise queries makes it a tool of potential value for researchers conducting systematic reviews, particularly for rapid reviews where time is a constraint and where one can trade off higher precision for lower recall. We also identify several caveats in using ChatGPT for this task, highlighting that this technology needs further validation before it is suitable for widespread uptake.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2302.03495",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.03495, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "264487178",
+      "paperId": "65a2218735e1e3691febe9c02b0aa42132ed3637",
+      "title": "Hidden citations obscure true impact in science",
+      "abstract": "Abstract References, the mechanism scientists rely on to signal previous knowledge, lately have turned into widely used and misused measures of scientific impact. Yet, when a discovery becomes common knowledge, citations suffer from obliteration by incorporation. This leads to the concept of hidden citation, representing a clear textual credit to a discovery without a reference to the publication embodying it. Here, we rely on unsupervised interpretable machine learning applied to the full text of each paper to systematically identify hidden citations. We find that for influential discoveries hidden citations outnumber citation counts, emerging regardless of publishing venue and discipline. We show that the prevalence of hidden citations is not driven by citation counts, but rather by the degree of the discourse on the topic within the text of the manuscripts, indicating that the more discussed is a discovery, the less visible it is to standard bibliometric analysis. Hidden citations indicate that bibliometric measures offer a limited perspective on quantifying the true impact of a discovery, raising the need to extract knowledge from the full text of the scientific corpus.",
+      "openAccessPdf": {
+        "url": "https://academic.oup.com/pnasnexus/article-pdf/3/5/pgae155/57416412/pgae155.pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.16181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "279854701",
+      "paperId": "fb0cda3a9c393981c2c1207dbdb7ff51c7b8aab8",
+      "title": "AI-driven literature tools for enhanced medical education and\n research",
+      "abstract": "Objective: To enhance medical education and research by developing and\n evaluating AI-powered tools that improve literature search efficiency,\n facilitate comprehensive reviews, and increase engagement with current\n literature among clinicians and trainees. Hypothesis: Integrating generative\n AI into literature search and review processes can significantly enhance the\n accessibility, efficiency, and engagement with medical literature for\n educators, clinicians, and trainees. Methods: We developed an integrated\n suite of AI-driven tools: 1. Initial Literature Search Tool: Utilizes\n generative AI to construct and iteratively refine PubMed queries, ensuring\n retrieval of comprehensive and relevant articles. The tool automates\n downloading abstracts and permissible full-text PDFs, providing assured-real\n citations directly from PubMed to prevent AI-generated errors. 2. Scoping\n Review Assistant: Guides users through scoping reviews with AI-powered\n suggestions and automation at each step, including search iteration, article\n categorization, summarization, drafting assistance, and bibliography\n generation. 3. Automated Monthly Literature Digest: Generates monthly\n summaries of new publications in anesthesiology subspecialties using AI to\n compile, categorize, and summarize recent articles, delivered via an\n interactive web interface. 3. AI-Generated Podcast Tool: Converts research\n articles into customized audio summaries tailored to different audience\n levels, allowing users to specify target topics, focus areas, and length\n preferences. 4. All tools are built on a common backend with web interfaces,\n emphasizing user interaction and compliance with copyright regulations.\n Data: Engagement metrics for the literature digest were tracked over four\n months, capturing anonymous click rates across anesthesiology\n subspecialties. Preliminary user feedback was collected for the podcast\n tool, focusing on usability and educational value. No human subject research\n was conducted; feedback reflects authors' experiences. Results: The\n literature digest tool demonstrated high engagement, indicating strong\n interest among clinicians in subspecialties like pain management,\n perioperative medicine, cardiac, obstetric, regional, general, and critical\n care anesthesia. Users appreciated the efficient delivery of relevant\n information. The podcast tool received positive feedback for enhancing\n accessibility; users found it beneficial for supplementing learning during\n commutes and appreciated customization options. The scoping review assistant\n and initial search tool effectively streamlined literature search and review\n processes, reducing manual workload and improving comprehensiveness.\n Conclusions: AI-driven literature tools significantly enhance medical\n education and research by improving access to and engagement with current\n literature. These tools support clinicians and trainees in staying updated,\n integrating evidence-based practices, and facilitating knowledge synthesis.\n Future developments will focus on refining AI models for greater\n specificity, assessing long-term educational outcomes, and exploring\n integration with clinical information systems to further support medical\n education and practice.\n This abstract was presented at the American Physiology Summit 2025 and\n is only available in HTML format. There is no downloadable file or PDF\n version. The Physiology editorial board was not involved in the peer review\n process.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1152/physiol.2025.40.s1.1646?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1152/physiol.2025.40.s1.1646, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "269009815",
+      "paperId": "090d53b15850b2a83500451f82f156eb137719cc",
+      "title": "SurveyAgent: A Conversational System for Personalized and Efficient Research Survey",
+      "abstract": "In the rapidly advancing research fields such as AI, managing and staying abreast of the latest scientific literature has become a significant challenge for researchers. Although previous efforts have leveraged AI to assist with literature searches, paper recommendations, and question-answering, a comprehensive support system that addresses the holistic needs of researchers has been lacking. This paper introduces SurveyAgent, a novel conversational system designed to provide personalized and efficient research survey assistance to researchers. SurveyAgent integrates three key modules: Knowledge Management for organizing papers, Recommendation for discovering relevant literature, and Query Answering for engaging with content on a deeper level. This system stands out by offering a unified platform that supports researchers through various stages of their literature review process, facilitated by a conversational interface that prioritizes user interaction and personalization. Our evaluation demonstrates SurveyAgent's effectiveness in streamlining research activities, showcasing its capability to facilitate how researchers interact with scientific literature.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.06364, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "225411169",
+      "paperId": "e9892c83b2ce6044d51879b32c3cef6f9332fbc2",
+      "title": "Factors affecting the frequency of citation of an article",
+      "abstract": "The relevance of citations is clear since they constitute a substantial part of most bibliometric indicators. The aims of the present paper are to identify several factors associated with obtaining citations to explain these and, finally, to offer authors a number of useful suggestions. Those studies that have had the greatest influence on science are also those that are most frequently cited. The essential factor leading to a study being cited is that it should make a significant contribution to the advance of science; that is, the relevance of the research. But other essential dimensions exist: Accessibility; Dissemination; Scientific authority. Other predictive factors allow us to predict the number of citations a document may receive: Prior production by the authors; Structural context of the work; Scientific trends; Validity/Obsolescence (expiry) of results; Quality of formal aspects; Theoretical context of the study; Types of work. Finally, some ways are suggested to improve the citations of their works and thus contribute to a wider dissemination and development of science.",
+      "openAccessPdf": {
+        "url": "https://pub.colnes.org/index.php/ijsmc/article/download/8/6",
+        "status": "HYBRID",
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.47909/ijsmc.08?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.47909/ijsmc.08, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "3860089",
+      "paperId": "879514a71fc6336ca1b254c44fc2fa92cdbe7929",
+      "title": "Avoiding obscure topics and generalising findings produces higher impact research",
+      "abstract": "Much academic research is never cited and may be rarely read, indicating wasted effort from the authors, referees and publishers. One reason that an article could be ignored is that its topic is, or appears to be, too obscure to be of wide interest, even if excellent scholarship produced it. This paper reports a word frequency analysis of 874,411 English article titles from 18 different Scopus natural, formal, life and health sciences categories 2009\u20132015 to assess the likelihood that research on obscure (rarely researched) topics is less cited. In all categories examined, unusual words in article titles associate with below average citation impact research. Thus, researchers considering obscure topics may wish to reconsider, generalise their study, or to choose a title that reflects the wider lessons that can be drawn. Authors should also consider including multiple concepts and purposes within their titles in order to attract a wider audience.",
+      "openAccessPdf": {
+        "url": "https://wlv.openrepository.com/bitstream/2436/620209/1/AvoidingObscureTopicsPreprint.pdf",
+        "status": "GREEN",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11192-016-2159-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11192-016-2159-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "8296231",
+      "paperId": "a677555577f5f6eccae8e927c8b190a733c3c6ed",
+      "title": "PubstractHelper: A Web-based Text-Mining Tool for Marking Sentences in Abstracts from PubMed Using Multiple User-Defined Keywords",
+      "abstract": "While a huge amount of information about biological literature can be obtained by searching the PubMed database, reading through all the titles and abstracts resulting from such a search for useful information is inefficient. Text mining makes it possible to increase this efficiency. Some websites use text mining to gather information from the PubMed database; however, they are database-oriented, using pre-defined search keywords while lacking a query interface for user-defined search inputs. We present the PubMed Abstract Reading Helper (PubstractHelper) website which combines text mining and reading assistance for an efficient PubMed search. PubstractHelper can accept a maximum of ten groups of keywords, within each group containing up to ten keywords. The principle behind the text-mining function of PubstractHelper is that keywords contained in the same sentence are likely to be related. PubstractHelper highlights sentences with co-occurring keywords in different colors. The user can download the PMID and the abstracts with color markings to be reviewed later. The PubstractHelper website can help users to identify relevant publications based on the presence of related keywords, which should be a handy tool for their research. Availability http://bio.yungyun.com.tw/ATM/PubstractHelper.aspx and http://holab.med.ncku.edu.tw/ATM/PubstractHelper.aspx",
+      "openAccessPdf": {
+        "url": "http://www.bioinformation.net/010/97320630010708.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4261117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "24618383",
+      "paperId": "c4aec27d131f1c363667c22604ee81591dc7233d",
+      "title": "Citation-Based Journal Rankings: Key Questions, Metrics, and Data Sources",
+      "abstract": "This guide presents nine key questions that can help researchers make good use of citation-based journal rankings (metrics) in the natural and social sciences. The nine questions address the characteristics that distinguish one metric from another: the source documents, the citation-counting window, the document types counted, the cited-document window, the impact of highly cited documents, the treatment of self-citations, the distinction between size-dependent and size-independent metrics, the use of normalization to account for disciplinary differences in impact, and the use of weighting to account for the impact or centrality of each citing journal. Next, the guide reviews 19 standard citation metrics, including the <inline-formula> <tex-math notation=\"LaTeX\">$h$ </tex-math></inline-formula> index, <inline-formula> <tex-math notation=\"LaTeX\">$g$ </tex-math></inline-formula> index, impact factor, source normalized impact per paper, eigenfactor, article influence score, and SCImago journal rank. Three underlying data sources (Web of Science, Scopus, and Google Scholar) are described, along with six major data download sites: Journal Citation Reports, Eigenfactor, CWTS Journal Indicators, SCImago, Scopus Journal Metrics, Cabell\u2019s International, and Google Scholar Metrics. The paper summarizes the main criticisms of citation metrics and concludes with suggestions for their further development, dissemination, and use.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1109/access.2017.2761400",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2017.2761400?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2017.2761400, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while [0] and [5] also use personalized recommendations and visual augmentations for literature discovery, they do not specifically focus on highlighting obscure citations for difficult queries based on a user's reading history and citation patterns. [4] and [8] offer AI-driven search and text highlighting but lack the targeted emphasis on surfacing lesser-known, highly pertinent works for challenging topics. The proposed combination of personalized visual augmentations for obscure citation suggestion, tailored to difficult queries, represents a unique application not found in the provided papers."
+}

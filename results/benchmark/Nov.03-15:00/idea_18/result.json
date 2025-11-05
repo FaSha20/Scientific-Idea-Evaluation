@@ -1,0 +1,137 @@
+{
+  "idea": "Design and implement a gamified crowdsourcing application to collect data on student learning behaviors in science education, and analyze how Computational Thinking (CT) principles can be applied to improve educational strategies.",
+  "papers": [
+    {
+      "corpusId": "268925926",
+      "paperId": "6e6c30dc967a6f73f8c5774b41c4bd72c7bfdc3f",
+      "title": "Gamification and Computational Thinking in Education: A systematic literature review",
+      "abstract": "The rapid development of gamification and computational thinking seems to open up new educational horizons by providing new opportunities for students to acquire the basic digital skills needed for their cognitive development. Gamification, on the side, flourishes because it brings about high degree of participants\u2019 engagement in an activity. Accordingly, on the other side, the growing scientific interest in computational thinking centers on the fact that it provides a fruitful field of dialogue in the research community for the development of critical and analytical thinking of students. Hence, this paper aims to synthesize knowledge about gamification and computational thinking for improving education for the benefit of students. Specifically, this paper describes: (a) the theoretical background of gamification in learning and education, (b) relevant studies in literature and their findings, and (c) specific gamified applications of STEM [Science, Technology, Engineering, Mathematics] which have been developed to this subject area. Four databases were searched, and 37 papers were finally selected for this review. The findings from the presented learning theories set the foundation on how students obtain knowledge, and the relevant studies in the field of gamification and computational thinking showed some first positive outcomes stemming some first research attempts which need further examination. Furthermore, it seems that with the right use of game mechanics and elements, well-designed applications of STEM gain students\u2019 interest to learn through gameplay and motivate them to cultivate computational thinking and problem-solving skills.",
+      "openAccessPdf": {
+        "url": "https://conferencias.saludcyt.ar/index.php/sctconf/article/download/659/626",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.56294/sctconf2024659?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.56294/sctconf2024659, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "257384542",
+      "paperId": "168f12b5650add0cd6e7cbba5767d7e52d2b4bc0",
+      "title": "Learning Science through Cloud Gamification: A Framework for Remote Gamified Science Learning Activities Integrating Cloud Tool Sets and Three-Dimensional Scaffolding",
+      "abstract": "In today\u2019s world where virtual interaction is becoming more and more important, remote collaborative problem solving has become a promising teaching strategy. The motivation to promote collaborative science learning and the depth of group discussions are key research issues. The use of gamification strategies has the potential to facilitate remote synchronous science instruction. In order to promote learners\u2019 collaborative science problem-solving skills, it is critical to design appropriate scaffolds and provide a guiding framework for teachers to integrate cloud-based interactive tools to design remote synchronous gamification activities. Based on years of research on scaffold-based gamified teaching, this study proposes a framework for gamified teaching activities that integrates a cloud-based toolset and a three-dimensional scaffolding (cognitive scaffolding, peer scaffolding, and metacognitive scaffolding). The framework can be used as a reference for science teachers to combine cloud tools for remote gamified teaching and for researchers in this field.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2078-2489/14/3/165/pdf?version=1678088302",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/info14030165?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/info14030165, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "275465389",
+      "paperId": "125795b2798a5eae4324ea59241eb9d4dea12d93",
+      "title": "Students\u2019 development of Computational Thinking\u00a0 and Teachers\u2019 professional development via Bebras through Gamification: A systematic literature review",
+      "abstract": "The Bebras Challenge is an international initiative that promotes computational thinking among students through fun and engaging challenges. It incorporates gamification elements, which play a significant role in making learning more interactive and motivating. For teachers, it offers valuable professional development opportunities, helping them to incorporate these concepts into their teaching practices. However, so far, a limited number of studies have been conducted to investigate Bebras Educational Competition and Gamification for the development of students\u2019 computational thinking in secondary education. Also, while the Bebras Challenge is widely recognized for its role in promoting computational thinking through engaging tasks, the specific intersection of Bebras, gamification, and teacher development is a relatively underexplored research area. Specifically, for this paper seven databases were searched, and 33 papers were finally selected for this review. The findings seem to shed light on whether Bebras competition might enhance the development of students\u2019 computational thinking, and to present what could be the potential impact and effectiveness of a gamified learning approach included in Bebras initiative for promoting computational thinking skills among students, especially in secondary education. A significant conclusion stemming from findings of this review, is that the learning of teachers at a professional level, and the development of their expertise, leads them to changes in teaching practices that have as a final result the improvement of student learning and the development of students\u2019 computational thinking skills",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.56294/dm2024.582?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.56294/dm2024.582, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "273049368",
+      "paperId": "6d1997f0a2cb49fba6f9e5b3e5b1c7e48f12567f",
+      "title": "An Investigation into the Perception of Gen Z Students in Higher Education towards Gamification Techniques in Learning Computing Subjects",
+      "abstract": "This study examines how gamification techniques can improve the learning experience for Generation Z students in university-level computing courses. It explores game-based learning methods to tackle challenges like engagement and effective problem-solving in computer programming education. Through a survey of students across different academic disciplines, the research finds a clear preference for interactive and rewarding learning approaches, highlighting the potential benefits of gamification in education. The study underscores gamification's role in enhancing student motivation and academic performance, while also identifying opportunities for refining gamification strategies in educational settings.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IVIT62102.2024.10692814?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IVIT62102.2024.10692814, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "258650261",
+      "paperId": "8b64ef3cc981cf4168cd64bf47401296ad1eae48",
+      "title": "Exploring Gamification Approaches for Enhancing Computational Thinking in Young Learners",
+      "abstract": "The integration of computational thinking (CT) in mathematics education is increasingly important due to its intersections with mathematical thinking and its role in the 21st century. Recent years have seen a growing interest in the use of innovative tools to enhance mathematics education, including the exploration of gamification techniques to improve student engagement. While previous research suggests that the inclusion of CT activities at an early age can positively impact students\u2019 motivation and CT skills, the potential benefits of incorporating gamification techniques into CT instruction remain unexplored. In this study, we investigated the impact of shallow and deep gamification techniques on the CT skills and the intrinsic and extrinsic motivation of second-grade students in a blended teaching sequence that combined both unplugged and plugged CT activities. A quasi-experimental design was used with a control group and an experimental group. The findings suggest that both shallow and deep gamification techniques can be effective in improving CT skills in young students, but deep gamification may have a stronger impact on motivation. These results contribute to the growing body of literature on the integration of gamification techniques in CT instruction.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2227-7102/13/5/487/pdf?version=1683796620",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/educsci13050487?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/educsci13050487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "245706584",
+      "paperId": "a3f025c995de2c4e77c470e472272a4a3a7c761c",
+      "title": "Exploring the Concept of Computational Thinking in STEM Education",
+      "abstract": "Computational thinking (CT) term came into extensive use as an accepted term in recent years between practitioners and researchers in the educational field. It was predicted that CT would be a primary ability which would harmonize reading, writing and arithmetic intended for Science Technology Engineering and Medicine (STEM) students and educators to sustain scientific revolution. The incorporation at earlier stages of CT and related concepts to students' education has gained significance and is paramount evidenced by the changes in policy, curriculum and practice. This work deals with the computational education considerations for the Freshman Engineering Course learners, a step further than teaching with programming and employing CT elements for enhancing student's problem-solving abilities and logical thoughts which benefit to a great extent throughout the student's learning expedition. Finally, the outcomes achieved have been presented and suggesting what should be done on bringing computational thinking into classes",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WEEF/GEDC53299.2021.9657230?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WEEF/GEDC53299.2021.9657230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "273728307",
+      "paperId": "2b6db343dfbd8cfb5a6531e88ed0723d7b43a44e",
+      "title": "APPLICABILITY OF GAMIFICATION TO THE TEACHING AND LEARNING PROCESS",
+      "abstract": "This research aimed to investigate interactive learning experiences through gamification, evaluating their impact on students\u2019 motivation and academic performance. The methodology involved the analysis of practical cases and the collection of data in educational environments that implemented gamified practices, allowing an in-depth understanding of the dynamics involved. The results indicated that gamification significantly increases student engagement, promotes collaboration and contributes to the development of socio-emotional skills, in addition to improving content retention. The analysis of the data revealed that, although gamification offers many benefits, its effectiveness depends on careful implementation and adaptation to students\u2019 needs, in addition to overcoming challenges such as inequality in access to technology. The conclusion emphasizes the importance of adopting these methodologies on a large scale, highlighting that, by transforming the learning environment into a more interactive and meaningful experience, gamification can be a valuable tool to modernize education and meet the demands of the 21st century.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.56238/levv15n41-073",
+        "status": "GOLD",
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.56238/levv15n41-073?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.56238/levv15n41-073, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "233439977",
+      "paperId": "ade438e1a278c0ed6cbe35560a87e96263300424",
+      "title": "Benefits and Challenges of Applying Computational Thinking in Education",
+      "abstract": "Computational thinking (CT) is one of the skills or processes needed in computer science. However, these skills can also be integrated into any field in education. The objective of this literature review is to study the benefits and challenges of computational thinking (CT) in education. This literature review is analyses 55 references obtained from various sources, based on predefined keywords. The references were then analysed using NVivo software to code them according to several main points. Based on the literature review, there are many benefits of computational thinking in education, including increasing critical and analytical thinking among students, cultivating CT skills in STEM education among students, improving pedagogy and curriculum, and fostering CT skills through game-based learning (GBL). However, there are some challenges facing the implementation of computational thinking in the field of education. These include teachers\u2019 understanding of computational CT, lack of confidence, lack of the skills required to implement CT, and students\u2019 acceptance of CT. In order to overcome these challenges, there are two important aspects to consider: ensuring teachers\u2019 level of knowledge and level of readiness about CT is high. It is hoped that this literature review will be able to provide educators with an understanding of the extent to which CT is able to shape education to be more creative and meaningful.",
+      "openAccessPdf": {
+        "url": "http://www.ijiet.org/vol11/1519-JR583.pdf",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18178/IJIET.2021.11.5.1519?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18178/IJIET.2021.11.5.1519, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "54949709",
+      "paperId": "8dc42d3446319d7f790a619cbe67e646ffafe46f",
+      "title": "Setting Engineering Students Up for Success in the 21st Century: Integrating Gamification and Crowdsourcing into a CDIO-based Web Design Course",
+      "abstract": "Over the past few decades, many researchers have tested course designs that may better engage students in developing countries, accommodate for Millennials\u2019 desires to learn and teach at will, and teach students the skills they need for their first jobs. The vision of this paper for a web design course seeks to address these issues for engineering students. The paper first details the \u2018study everywhere, anytime, from any device and using any tool\u2019 approach, following the CDIO (Conceive, Design, Implement and Operate) contextual learning model sustained by gamified crowdsourcing. Then the multi-pronged approach has been tested in a high-enrollment (269-student) web design course at a university in China. The success of integrating the gamification and crowdsourcing techniques into the web design course is then analyzed. Results are positive overall. A linear upward trend is observed in the number of students who completed the course exercises over the duration of the course, marking an increase in student engagement over time.",
+      "openAccessPdf": {
+        "url": "http://www.ejmste.com/pdf-75096-11932?filename=Setting Engineering.pdf",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12973/EURASIA.2017.00745A?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12973/EURASIA.2017.00745A, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "269450968",
+      "paperId": "be281dd6e52e0dfc01e3f74eda056a2983c860e2",
+      "title": "A JOURNEY INTO THE THRILLING DEPTHS OF CHEMISTRY THROUGH GAMIFICATION",
+      "abstract": "In the realm of Pre-Diploma in Science education, cultivating an engaging and interactive learning environment stands as a pivotal factor for student success. Acknowledging the centrality of science as a core subject, this study investigates the potential of gamification to enrich the learning experience and enhance scientific thinking skills among students. The primary objectives involve assessing the impact of CHEM-XPLORACE, a gamified science activity, on students' motivation and learning in the Chemistry subject. Specifically, the study aims to explore students' responses to the integration of gamification in science education. Data were collected from 70 Pre-Diploma in Science students at a branch of Universiti Teknologi MARA, employing a combination of observation and questionnaire survey. Through their participation in CHEM-XPLORACE activities, students' experiences, perceptions, and learning outcomes were systematically gathered and analyzed. The findings uncovered a positive correlation between the implementation of CHEM-XPLORACE and heightened student enjoyment and motivation in learning science, particularly Chemistry. Moreover, students reported an enhancement in their ability to retain scientific facts and knowledge, attributed to their engagement in the gamified activities. The observed increase in motivation and learning outcomes underscores the effectiveness of gamification in Chemistry teaching and learning. The incorporation of interactive and enjoyable elements in learning environments can contribute to a more positive attitude towards science, fostering a deeper understanding of the subject matter. The study recommends educators consider integrating gamification strategies to enhance science education in Pre-Diploma programs.",
+      "openAccessPdf": {
+        "url": "https://www.qjssh.com/index.php/qjssh/article/download/349/232",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.55197/qjssh.v5i2.349?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.55197/qjssh.v5i2.349, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while the related papers discuss gamification in education [0, 1, 6, 9], computational thinking (CT) in education [0, 2, 4, 5, 7], and even the combination of the two [0, 4], none propose a crowdsourcing application to collect data on student learning behaviors. Paper [8] uses crowdsourcing in a course, but for a different purpose (web design) and does not focus on analyzing CT principles to improve educational strategies based on the collected behavioral data. This specific application and analytical goal represent a unique combination not found in the provided literature."
+}

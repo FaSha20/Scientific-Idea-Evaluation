@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a **novel toolkit** that integrates **gaze and mouse tracking** to enhance the process **to support prompt engineering and hypothesis testing** for LLMs. The system will track users\u2019 gaze and mouse movements to provide real-time feedback on which parts of the prompt and model responses attract the most attention. This feedback will be used to iteratively refine prompts by highlighting areas of interest or confusion. The effectiveness of this toolkit will be evaluated through **in-lab and interview studies**, focusing on how gaze and mouse tracking data improve the quality and efficiency of prompt engineering and hypothesis testing.",
+  "papers": [
+    {
+      "corpusId": "249067904",
+      "paperId": "93b7a0aeb2daa3f356df467f586a5e4fe8b9d5ae",
+      "title": "Using Eye Tracking Data for Enhancing Adaptive Learning Systems",
+      "abstract": "Adaptive learning systems analyse a learner's input and respond on the basis of it, for example by providing individual feedback or selecting appropriate follow-up tasks. To provide good feedback, such a system must have a high diagnostic capability. The collection of gaze data alongside the traditional data obtained through mouse and keyboard input seems to be a promising approach for this. We use the example of graphical differentiation to investigate whether and how the integration of eye tracking data into such a system can succeed. For this purpose, we analyse students' eye tracking data and gather empirical understanding about which measures are suitable as decision support for adaptation",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3517031.3532195?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3517031.3532195, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "257833985",
+      "paperId": "fa11e683e942382452a148f7d7c9b3ccae2cc184",
+      "title": "Gazealytics: A Unified and Flexible Visual Toolkit for Exploratory and Comparative Gaze Analysis",
+      "abstract": "We present a novel, web-based visual eye-tracking analytics tool called Gazealytics. Our open-source toolkit features a unified combination of gaze analytics features that support flexible exploratory analysis, along with annotation of areas of interest (AOI) and filter options based on multiple criteria to visually analyse eye tracking data across time and space. Gazealytics features coordinated views unifying spatiotemporal exploration of fixations and scanpaths for various analytical tasks. A novel matrix representation allows analysis of relationships between such spatial or temporal features. Data can be grouped across samples, user-defined AOIs or time windows of interest (TWIs) to support aggregate or filtered analysis of gaze activity. This approach exceeds the capabilities of existing systems by supporting flexible comparison between and within subjects, hypothesis generation, data analysis and communication of insights. We demonstrate in a walkthrough that Gazealytics supports multiple types of eye tracking datasets and analytical tasks.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2303.17202",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.17202, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "262044762",
+      "paperId": "2ed64d90670177bf58cdce6bda04a48a8731a18f",
+      "title": "ChainForge: A Visual Toolkit for Prompt Engineering and LLM Hypothesis Testing",
+      "abstract": "Evaluating outputs of large language models (LLMs) is challenging, requiring making\u2014and making sense of\u2014many responses. Yet tools that go beyond basic prompting tend to require knowledge of programming APIs, focus on narrow domains, or are closed-source. We present ChainForge, an open-source visual toolkit for prompt engineering and on-demand hypothesis testing of text generation LLMs. ChainForge provides a graphical interface for comparison of responses across models and prompt variations. Our system was designed to support three tasks: model selection, prompt template design, and hypothesis testing (e.g., auditing). We released ChainForge early in its development and iterated on its design with academics and online users. Through in-lab and interview studies, we find that a range of people could use ChainForge to investigate hypotheses that matter to them, including in real-world settings. We identify three modes of prompt engineering and LLM hypothesis testing: opportunistic exploration, limited evaluation, and iterative refinement.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3613904.3642016",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.09128, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "279454156",
+      "paperId": "e739acac3046dd91cce9d4d5e389f04261cd0538",
+      "title": "Semantic Highlighting: Visual Guidance in Multimodal Gaze-Keyboard-Based Interaction",
+      "abstract": "Modern video-based eye trackers have reached a level of accuracy sufficient for gaze-based human-computer interaction. In many but not all applications, accuracy even allows for replacing a computer mouse with gaze-based pointing. The Multi-Modal Interaction Concept for Efficient Input (M2ice) tackles accuracy problems with an on-demand hybrid linear-fisheye magnifier. This paper explores how semantic analysis of screen content can be used as part of an alternative solution to the accuracy problem. This solution integrates machine-learning-based near real-time image analysis into the M2ice interaction concept and adds semantic highlighting to screen elements near the user's interaction point of gaze. Semantic highlighting identifies clickable screen elements and adds a number as well as a bounding box to each of these elements. This allows users to select elements with a keystroke. It thus combines visual magnification with visual semantic enrichment. The image analysis is based on a machine learning model specifically trained for the respective use case. A user study $(\\mathrm{n}=20)$ showed no significant speed difference with the use of semantic highlighting but a 94.3 % decrease in interaction errors (misclicks) with the use of semantic highlighting compared to the traditional selection and magnification approaches.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSC64641.2025.00017?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSC64641.2025.00017, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "281509859",
+      "paperId": "f744b022a774906d05c94fbe3e922c3214d53616",
+      "title": "Eye-Controlled Mouse Cursor and Adaptive Graphical User Interface for Disabled Individuals",
+      "abstract": "The designed eye-controlled mouse cursor and adaptive graphical user interface (GUI) work to assist individuals with severe motor disabilities. Unlike conventional systems that rely on expensive EEG/EOG signal processing, this approach integrates open-source technology and locally sourced hardware to provide an affordable and accessible alternative to existing eye-tracking devices. The system utilizes real-time gaze tracking via a webcam or infrared camera, along with homography-based calibration, to interpret eye movements and blinks to simulate mouse control and GUI interaction. A customized Python-based interface offers intuitive navigation and auditory feedback to enhance the user experience. A comparative cost analysis reveals that this system is over 36 times more cost-effective than commercial alternatives, such as the Tobii Dynavox TD I-13, making it particularly viable for low-income regions.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACDSA65407.2025.11166153?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACDSA65407.2025.11166153, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "278000145",
+      "paperId": "800df0de7be45e5d7756a4aa5c767c112c2f6a74",
+      "title": "Revolutionizing Mouse Cursor Control for Enhanced User Interaction",
+      "abstract": "This research explores the innovative integration of eye and mouth-based interactions in Human-Computer Interaction (HCI) to enhance user engagement and system responsiveness. Leveraging advanced technologies such as eye-tracking and lip detection, our study focuses on developing a multimodal interface that interprets users' gaze and lip movements for intuitive and efficient interaction with digital systems. The eye-tracking component of the device allows for precise tracing of users' visual focus, facilitating natural cursor control and attention-based interactions. Concurrently, the lips detection system captures nuanced lip movements, expanding the input modalities to include non-verbal cues, gestures, and expressions. The integration of eye and mouth-based interactions introduces a dynamic and expressive dimension to HCI, catering to users with diverse abilities and preferences. Through a series of experiments and usability evaluations, we assess the system's effectiveness in tasks ranging from navigation to expressive communication. The findings showcase the potential for a more inclusive and adaptive HCI paradigm, where users can seamlessly navigate digital environments using a combination of eye gaze and facial expressions. This study adds to the growing landscape of HCI by proving the feasibility and benefits of adding eye and mouth-based interactions, paving the path for more natural and personalized human-computer interaction.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICVADV63329.2025.10961099?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICVADV63329.2025.10961099, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "273404045",
+      "paperId": "6c0b812f83809a7ad69baa4e2509150c0c380356",
+      "title": "Exploring Prompt Engineering: A Systematic Review with SWOT Analysis",
+      "abstract": "In this paper, we conduct a comprehensive SWOT analysis of prompt engineering techniques within the realm of Large Language Models (LLMs). Emphasizing linguistic principles, we examine various techniques to identify their strengths, weaknesses, opportunities, and threats. Our findings provide insights into enhancing AI interactions and improving language model comprehension of human prompts. The analysis covers techniques including template-based approaches and fine-tuning, addressing the problems and challenges associated with each. The conclusion offers future research directions aimed at advancing the effectiveness of prompt engineering in optimizing human-machine communication.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.12843, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "280289673",
+      "paperId": "e2c41951fac6c8d382d46a314b136f57466ab929",
+      "title": "Vocal Gaze Mouse Controller",
+      "abstract": "Abstract- This paper presents the design and implementation of a multimodal, real-time Human-Computer Interaction (HCI) system called the Vocal Gaze Mouse Controller. The system integrates eye-gaze tracking, blink detection, and voice recognition to control mouse functions, providing a fully hands-free interaction mechanism. Designed especially for individuals with physical disabilities, the system enables cursor navigation and command execution using webcam-based eye tracking and microphone-enabled speech processing. We use Dlib for facial landmark detection, OpenCV for image processing, PyAutoGUI for mouse control, and Python\u2019s Speech Recognition library for interpreting voice inputs. This solution is non-invasive, affordable, and highly accurate, making it suitable for real-world accessibility applications. Results from experimental evaluations show high accuracy in blink and voice recognition, as well as low latency and user satisfaction.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.51583/ijltemas.2025.140600088?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.51583/ijltemas.2025.140600088, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "233987211",
+      "paperId": "dcfd8c3a8af696661f35dfc992dac0541ca75216",
+      "title": "Breaking out of the Lab: Mitigating Mind Wandering with Gaze-Based Attention-Aware Technology in Classrooms",
+      "abstract": "We designed and tested an attention-aware learning technology (AALT) that detects and responds to mind wandering (MW), a shift in attention from task-related to task-unrelated thoughts, that is negatively associated with learning. We leveraged an existing gaze-based mind wandering detector that uses commercial off the shelf eye tracking to inform real-time interventions during learning with an Intelligent Tutoring System in real-world classrooms. The intervention strategies, co-designed with students and teachers, consisted of using student names, reiterating content, and asking questions, with the aim to reengage wandering minds and improve learning. After several rounds of iterative refinement, we tested our AALT in two classroom studies with 287 high-school students. We found that interventions successfully reoriented attention, and compared to two control conditions, reduced mind wandering, and improved retention (measured via a delayed assessment) for students with low prior-knowledge who occasionally (but not excessively) mind wandered. We discuss implications for developing gaze-based AALTs for real-world contexts.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3411764.3445269",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3411764.3445269?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3411764.3445269, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "263153323",
+      "paperId": "7eaa77afc185cc94a09cf22f1dbb07afde64ccf6",
+      "title": "Integrating Gaze and Mouse Via Joint Cross-Attention Fusion Net for Students' Activity Recognition in E-learning",
+      "abstract": "E-learning has emerged as an indispensable educational mode in the post-epidemic era. However, this mode makes it difficult for students to stay engaged in learning without appropriate activity monitoring. Our work explores a promising solution that combines gaze and mouse data to recognize students' activities, thereby facilitating activity monitoring and analysis during e-learning. We initially surveyed 200 students from a local university, finding more acceptance for eye trackers and mouse loggers compared to video surveillance. We then designed eight students' routine digital activities to collect a multimodal dataset and analyze the patterns and correlations between gaze and mouse across various activities. Our proposed Joint Cross-Attention Fusion Net, a multimodal activity recognition framework, leverages the gaze-mouse relationship to yield improved classification performance by integrating cross-modal representations through a cross-attention mechanism and integrating the joint features that characterize gaze-mouse coordination. Evaluation results show that our method can achieve up to 94.87% F1-score in predicting 8-classes activities, with an improvement of at least 7.44% over using gaze or mouse data independently. This research illuminates new possibilities for monitoring student engagement in intelligent education systems, also suggesting a promising strategy for melding perception and action modalities in behavioral analysis across a range of ubiquitous computing environments.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3610876?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3610876, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while [1] provides a general toolkit for gaze analysis and [2] is a visual toolkit for prompt engineering, the proposed system uniquely integrates gaze and mouse tracking specifically to provide real-time feedback for refining LLM prompts and testing hypotheses. This application of multimodal tracking to the cognitive, iterative process of prompt engineering is not covered by the existing papers, which focus on adaptive learning, accessibility, or general analytics. The combination of these inputs for this specific, high-level task represents a new approach."
+}

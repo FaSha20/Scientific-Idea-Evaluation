@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a system that **integrates follow-on work into paper reading** by providing **contextualized text descriptions** for sections of a paper that have been cited by subsequent work. This system would automatically generate descriptions that explain how each section of the paper has been referenced or built upon in later research, enhancing the reader's understanding of the paper's impact. **A user study with scientists** could evaluate the effectiveness of this system by comparing it with traditional methods of reading follow-on work, assessing improvements in comprehension and efficiency.",
+  "papers": [
+    {
+      "corpusId": "1962133",
+      "paperId": "b54c24665e5b5a0cb527297b754aa4cc784e31e6",
+      "title": "Source normalized indicators of citation impact: an overview of different approaches and an empirical comparison",
+      "abstract": "Different scientific fields have different citation practices. Citation-based bibliometric indicators need to normalize for such differences between fields in order to allow for meaningful between-field comparisons of citation impact. Traditionally, normalization for field differences has usually been done based on a field classification system. In this approach, each publication belongs to one or more fields and the citation impact of a publication is calculated relative to the other publications in the same field. Recently, the idea of source normalization was introduced, which offers an alternative approach to normalize for field differences. In this approach, normalization is done by looking at the referencing behavior of citing publications or citing journals. In this paper, we provide an overview of a number of source normalization approaches and we empirically compare these approaches with a traditional normalization approach based on a field classification system. We also pay attention to the issue of the selection of the journals to be included in a normalization for field differences. Our analysis indicates a number of problems of the traditional classification-system-based normalization approach, suggesting that source normalization approaches may yield more accurate results.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1208.6122, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "270095422",
+      "paperId": "841dd51a2e407e6747b68cc1bdd07721939c5fd0",
+      "title": "Programmer Visual Attention During Context-Aware Code Summarization",
+      "abstract": "Programmer attention represents the visual focus of programmers on parts of the source code in pursuit of programming tasks. The focus of current research in modeling this programmer attention has been on using mouse cursors, keystrokes, or eye tracking equipment to map areas in a snippet of code. These approaches have traditionally only mapped attention for a single method. However, there is a knowledge gap in the literature because programming tasks such as source code summarization require programmers to use contextual knowledge that can only be found in other parts of the project, not only in a single method. To address this knowledge gap, we conducted an in-depth human study with 10 Java programmers, where each programmer generated summaries for 40 methods from five large Java projects over five one-hour sessions. We used eye tracking equipment to map the visual attention of programmers while they wrote the summaries. We also rate the quality of each summary. We found eye-gaze patterns and metrics that define common behaviors between programmer attention during context-aware code summarization. Specifically, we found that programmers need to read up to 35% fewer words (p\u2009<inline-formula><tex-math notation=\"LaTeX\">$\\boldsymbol{ \\lt }$</tex-math><alternatives><mml:math><mml:mo mathvariant=\"bold\"><</mml:mo></mml:math><inline-graphic xlink:href=\"wallace-ieq1-3554990.gif\"/></alternatives></inline-formula>\u20090.01) over the whole session, and revisit 13% fewer words (p <inline-formula><tex-math notation=\"LaTeX\">$ \\lt $</tex-math><alternatives><mml:math><mml:mo><</mml:mo></mml:math><inline-graphic xlink:href=\"wallace-ieq2-3554990.gif\"/></alternatives></inline-formula> 0.03) as they summarize each method during a session, while maintaining the quality of summaries. We also found that the amount of source code a participant looks at correlates with a higher quality summary, but this trend follows a bell-shaped curve, such that after a threshold reading more source code leads to a significant decrease (p\u2009<inline-formula><tex-math notation=\"LaTeX\">$\\boldsymbol{ \\lt }$</tex-math><alternatives><mml:math><mml:mo mathvariant=\"bold\"><</mml:mo></mml:math><inline-graphic xlink:href=\"wallace-ieq3-3554990.gif\"/></alternatives></inline-formula>\u20090.01) in the quality of summaries. We also gathered insight into the type of methods in the project that provide the most contextual information for code summarization based on programmer attention. Specifically, we observed that programmers spent a majority of their time looking at methods inside the same class as the target method to be summarized. Surprisingly, we found that programmers spent significantly less time looking at methods in the call graph of the target method. We discuss how our empirical observations may aid future studies towards modeling programmer attention and improving context-aware automatic source code summarization.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2405.18573",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.18573, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "274504192",
+      "paperId": "52b290def02fd9531f2d7cf0bdf285a022f796fe",
+      "title": "AI-Driven Transformations in Higher Education: A Citation and Co-citation Analysis",
+      "abstract": "Integrating artificial intelligence (AI) in the educational field can revolutionize teaching and learning outcomes, increase research capacity, and expedite administrative processes. The application of AI-powered virtual learning aids, customized learning platforms, and intelligent educational platforms, can boost the engagement of students, offer real-time feedback and support, and aid customized learning. Additionally, AI-based administrative systems may automate repetitive processes like financial aid processing, enrolment, and admissions, freeing up important resources for more strategic endeavors. Thus, this study aims to synthesize the literature exploring AI\u2019s impact on higher education through citation and co-citation analysis. Data from the Scopus database from 2015 to 2024 yielded 1140 papers. The data was analyzed using Biblioshiny and Vosviwer software to determine the publishing pattern, the most cited papers, the most prolific writers, sources, nations, and the network of co-citations between authors and references. The findings reveal a sharp and rapid growth (79.24%) in this industry, suggesting a significant spike in interest. In terms of overall citations, the UK became one of the top countries (1689). The author \"Tan S\" obtained the most citations (1869) with 10 publications, whereas \"Kerr S\" and \"Poenici Sad\" produced just one article and had the highest average citation (588). \"Research And Practice in Technology-Enhanced Learning\" and \"Journal of Applied Learning and Teaching\" were the most influential journals in terms of average and total citations, respectively. The uniqueness of the study is that it assesses the literature on AI's impacts in the fields of business and management as well as social science using citation and co-citation analysis. The outcomes of the study will have substantial implications that can help professionals, researchers, and decision-makers create policies.",
+      "openAccessPdf": {
+        "url": "https://qtanalytics.in/journals/index.php/IJERR/article/download/4405/2270",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.52756/ijerr.2024.v45spl.021?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.52756/ijerr.2024.v45spl.021, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "62814172",
+      "paperId": "683e3780462683dfbab62b2d840df3bc44e43ae9",
+      "title": "The Impact on Citation Analysis Based on Ontology and Linked Data",
+      "abstract": "Research focus: The aim of this chapter is to introduce a new citation analysis and service framework based on the semantic web technologies (e.g., ontology and linked data). Research methods: This research project is based on a review of relevant literature and a series of experimental results based on ontology and linked data. Motivation: Traditional citation analysis methods and tools are overly dependent on citation databases, and tradi- tional citation information service may ignore the semantics of knowledge resources and lack ability to store and query data in a machine-readable mode. Findings: The findings underline that the new citation analysis and service system framework based on ontology and linked data are feasible, which can integrate information requirements and knowledge services, and provide users with more personalized and comprehensive services.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.5772/intechopen.76377",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5772/INTECHOPEN.76377?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5772/INTECHOPEN.76377, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "276453493",
+      "paperId": "5b935a2e67b364abccc37de5c6e503bdb6837175",
+      "title": "From Impact Factor to Deep Learning: A Comprehensive Review of Journal Ranking with NLP and AI Techniques",
+      "abstract": "Academic journal ranking systems evaluate research quality, guide authors in selecting publication platforms, and support institutional evaluations. This study investigates how DL and NLP techniques can enhance academic journal rankings by providing a more comprehensive assessment of scholarly influence than traditional metrics (citation counts, Impact Factors, network-based algorithms). Content-based citation analysis and hybrid models integrating network metrics with semantic feature extraction offer an exhaustive view of academic impact. DL-based recommendation systems assist researchers in selecting suitable journals, with studies indicating their superiority over traditional methods. However, ethics, data quality, model interpretability, and adaptability still remain. Academic publication, research assessment, and scholarly communication are affected, and the report urges more incredible research and collaboration to overcome problems and utilize these technologies' potential.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCWAMTIP64812.2024.10873791?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCWAMTIP64812.2024.10873791, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "280128159",
+      "paperId": "051cd13d069f70c1f08029bbe8f367b7d3bb0362",
+      "title": "Analysing Trends in the Healthcare Industry: Impact of Information Technology and Digitalisation on Healthcare Delivery",
+      "abstract": "With the increasing integration of digital technologies in medical practice, healthcare providers, patients, and administrators are witnessing the evolution of traditional healthcare models into more dynamic, data-driven systems. \nAims: To evaluate the effect of information technology digitization on the delivery of medical services, such as the advantages and disadvantages that come with the use of digital healthcare solutions. \nStudy design:\u00a0 A bibliometric analysis was done between 1973 and 2025 using an extensive dataset of 2848 documents from the Scopus database. \nMethodology: The publication analyses, citation analyses, co-authorship network, and keyword clusters were assessed using the bibliometric software VOSviewer (v.1.6.19) and Biblioshiny (R v.4.4.2). \nResults:\u00a0 From the analysis of 1,168 sources spanning 1973 to 2025, the research focus is on health digitalization, where 2,848 documents were used. The dataset indicates an annual growth rate of 7.85%. The substantial scholarly impact is suggested through the mean document age of 6.93 years, which has 24.37 citations, on average, per document. There is a strong international research network demonstrated by an international collaboration of 21.38% and co-authorship of 6.35 authors per document. Publication trends indicate peaks in 2021 with 380 articles, followed by 2024 with 319 articles and 2022 with 293 articles. The documents that were cited the most 10 times focused on mHealth, telemedicine, and acceptance of technology, while the most cited paper was on mHealth adoption among the elders. It was published in 2017 and has 705 citations. Major contributors are the USA, China, and European countries, while the leading institutions in the co-authorship network include the University of Ottawa and Harvard Medical School. \nConclusion: The analysis highlights the significant growth in health digitalization research, with strong international collaboration and impactful contributions from leading institutions. mHealth, telemedicine, and technology acceptance dominate, with notable studies on mHealth adoption among elders. \u00a0",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.57125/fem.2025.06.30.02?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.57125/fem.2025.06.30.02, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "264439524",
+      "paperId": "2967ab775f6cdabc6ab59010734f352dd3ebc8d6",
+      "title": "Instruct and Extract: Instruction Tuning for On-Demand Information Extraction",
+      "abstract": "Large language models with instruction-following capabilities open the door to a wider group of users. However, when it comes to information extraction - a classic task in natural language processing - most task-specific systems cannot align well with long-tail ad hoc extraction use cases for non-expert users. To address this, we propose a novel paradigm, termed On-Demand Information Extraction, to fulfill the personalized demands of real-world users. Our task aims to follow the instructions to extract the desired content from the associated text and present it in a structured tabular format. The table headers can either be user-specified or inferred contextually by the model. To facilitate research in this emerging area, we present a benchmark named InstructIE, inclusive of both automatically generated training data, as well as the human-annotated test set. Building on InstructIE, we further develop an On-Demand Information Extractor, ODIE. Comprehensive evaluations on our benchmark reveal that ODIE substantially outperforms the existing open-source models of similar size. Our code and dataset are released on https://github.com/yzjiao/On-Demand-IE.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.16040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "278241150",
+      "paperId": "698baa385c9d2821ea14a0c75651eca16cfac087",
+      "title": "Generative AI Tools in Higher Education Emerging Research: A Bibliometric analysis of co-citation and co-word analysis",
+      "abstract": "Artificial Intelligence (AI) is positively grasped as promising to disrupt the higher education system but it also poses a number of challenges. Although so many studies attempt to explore the matching of the possibility of this growing technology with the higher education system, ample research needs to be conducted to solve the challenges facing the renovation of higher education. With this in mind, our aim of bibliometric studies is to conduct a deep investigation into the increasingly developing scenario of Generative AI tools in higher education. We extracted data from the Web of Science database that is up-to-date till July 2024, comprising 934 relevant articles. Co-citation and co-word analyses revealed three main research clusters: advanced computationable methods, AI application in higher education, and user technology and adoption. The findings illustrated rapid diffusion of generative AI technologies with prominent emphasis on large-language models in pedagogical practices. Other critical themes center around developing AI-facilitated learning interventions, ethical challenges, and usage impact on learning outcomes. The results show that the field is inherently interdisciplinary, using ideas from educational technology, cognitive science, and AI. In addition, a rising trend is noted for the focus on academic honesty and users' involvement with AI devices. The results indicate the important implications of this study for teachers and policymakers alongside contributions to teaching and research that offer a guide to sustainable improvement across education. Future research would benefit from longitudinal studies drawing on an interdisciplinary approach to realize the long-term implications and address complex issues surrounding the integration of AI within universities.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3722237.3722266?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3722237.3722266, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "276724640",
+      "paperId": "d332e82784c1ad8fac197a5393f176ec3d236c29",
+      "title": "Vital Insight: Assisting Experts' Context-Driven Sensemaking of Multi-modal Personal Tracking Data Using Visualization and Human-in-the-Loop LLM",
+      "abstract": "Passive tracking methods, such as phone and wearable sensing, have become dominant in monitoring human behaviors in modern ubiquitous computing studies. While there have been significant advances in machine-learning approaches to translate periods of raw sensor data to model momentary behaviors, (e.g., physical activity recognition), there still remains a significant gap in the translation of these sensing streams into meaningful, high-level, context-aware insights that are required for various applications (e.g., summarizing an individual's daily routine). To bridge this gap, experts often need to employ a context-driven sensemaking process in real-world studies to derive insights. For instance, current approaches in the field can reliably predict \"walking outdoors\" by contextualizing accelerometer and GPS data. Sensemaking, however, involves being able to notice patterns of periodic \"walking\" and \"stationary\" events, and even infer \"walking the dog\" after realizing the alignment with regular routines reported through surveys or self-reports. This process often requires manual effort and can be challenging even for experienced researchers due to the complexity of human behaviors. We conducted three rounds of user studies with 21 experts to explore solutions to address challenges with sensemaking. We follow a human-centered design process to identify needs and design, iterate, build, and evaluate Vital Insight (VI), a novel, LLM-assisted, prototype system to enable human-in-the-loop inference (sensemaking) and visualizations of multimodal passive sensing data from smartphones and wearables. Using the prototype as a technology probe, we observe experts' interactions with it and develop an expert sensemaking model that explains how experts move between direct data representations and AI-supported inferences to explore, question, and validate insights. Through this iterative process, we also synthesize and discuss a list of design implications for the design of future AI-augmented visualization systems to better assist experts' sensemaking processes in multi-modal health sensing data.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.14879, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "278819322",
+      "paperId": "c74783ed1998a421aa4d3a9fae158697abe05f3b",
+      "title": "Essential Readings and Continuous Learning in Healthcare Policy.",
+      "abstract": "Using structured e-mail interviews with healthcare system leaders, this essay identifies essential readings that can guide today's policy makers toward meaningful healthcare reform. Combining qualitative analysis of expert recommendations with citation impact assessment, the study highlights key themes, including integration, community engagement, technological innovation and equity. Findings suggest that reform requires balancing structural changes with grassroots solutions and emphasizes adaptability in policy making. The research advocates a health systems reading feedback loop that continuously updates knowledge by integrating new insights and revisiting historical perspectives. This iterative approach underscores the need for dynamic, reflective strategies in addressing contemporary healthcare challenges for sustainable progress.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12927/hcq.2025.27589?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12927/hcq.2025.27589, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because it proposes a new application of automated text generation to create contextualized descriptions of a paper's impact by analyzing its citations. While papers like [3] and [4] discuss enhanced citation analysis using semantic technologies and NLP, and [6] explores instruction-tuned information extraction, none of the provided papers describe a system that automatically generates explanatory text for specific paper sections based on follow-on work. The proposed integration of this feature directly into the reading process, coupled with a user study to evaluate its effectiveness on comprehension, represents a unique contribution not found in the related literature."
+}

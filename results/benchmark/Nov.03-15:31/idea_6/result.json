@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a system that leverages **faceted author representation** to identify research papers that can significantly **improve model accuracy and interpretability**. By evaluating **user studies with researchers**, this system would help identify key publications and scholars whose work can be integrated into machine learning models to enhance their performance and interpretability. This fusion can lead to the discovery of novel approaches and methodologies, bridging different scientific communities and promoting interdisciplinary innovation.",
+  "papers": [
+    {
+      "corpusId": "276674770",
+      "paperId": "9cb5beba15ebece1fae00e28acecb2c5370a2ed2",
+      "title": "Advanced Machine Learning Algorithms for 1Predictive Analytics in Healthcare to Enhance Patient Outcomes with Data-Driven Insights",
+      "abstract": "This research aims to explore the use of modern complex defensive machine learning algorithms in the provision of predictive analytics for health improvement. Incorporating electronic health records, medical image information, and genomic data the work proposes and assesses multiple machine learning models including deep learning, ensemble learning, and reinforcement learning. The main findings shown very high performance in disease prediction, in chronic illness and in the application of efficiency improvements in hospitals as a whole. Overall, such threats as data quality, data privacy, and model interpretability have been discussed in the research and emphasize the importance of the machine learning approach in healthcare. It is highlighted that further development and integration of the interdisciplinary approaches as well as the use of the transparent and interpretable artificial intelligence and machine learning models can be urgent to increase the acceptance among the healthcare staff. This paper enhances the literature on applying machine learning in healthcare systems adding to the repertoire of knowledge for improved patient care.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICRASET63057.2024.10895597?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICRASET63057.2024.10895597, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "275301933",
+      "paperId": "7bdf2e68db32b63fa02036df656ebde33a058068",
+      "title": "AI-HOPE: an AI-driven conversational agent for enhanced clinical and genomic data integration in precision medicine research",
+      "abstract": "Abstract Motivation The growing complexity of clinical cancer research has fueled a surge in demand for automated bioinformatics tools capable of integrating clinical and genomic data to accelerate discovery efforts. Results We present the Artificial Intelligence Agent for High-Optimization and Precision Medicine (AI-HOPE), an AI-driven system that enables domain experts to conduct integrative data analyses through natural language interactions. Powered by Large Language Models, AI-HOPE interprets user instructions, converts them into executable code, and autonomously analyzes locally stored data. It supports flexible association studies, subset comparisons, clinical prevalence assessments and survival analyses. In addition, AI-HOPE enables global variable scans to identify features significantly associated with a user-defined outcome, making a powerful and intuitive tool for advancing precision medicine research. Importantly, its closed-system design prevents clinical data leakage. To demonstrate its utility, AI-HOPE was applied to The Cancer Genome Atlas data to address two clinical questions. First, it identified significant enrichment of TP53 mutations in late-stage colorectal cancer compared to early-stage cases. Second, it uncovered a strong association between KRAS mutations and poorer progression-free survival in FOLFOX-treated patients. These findings align with established literature and demonstrate AI-HOPE's ability to generate meaningful insights independently, without prior assumptions. By removing programming barriers and simplifying complex analyses, AI-HOPE bridges the gap between data complexity and research needs. With its scalable and adaptable framework, AI-HOPE has the potential to support diverse biomedical research fields, driving innovation and efficiency in translational studies. Availability and implementation The AI-HOPE software and demonstration data is available at https://github.com/Velazquez-Villarreal-Lab/AI-HOPE.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC12212640, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "280202837",
+      "paperId": "ccf51855d4694bc8b3ec34d56f355665fd5f43c6",
+      "title": "Integration of Ai-driven Tools in Academic Library Services",
+      "abstract": "Artificial Intelligence (AI) in academic libraries is transforming the landscape of information management and service delivery. This research article explores the opportunities and challenges presented by AI-driven tools in enhancing academic library services. It examines different useful AI applications, such as chatbots, recommendation systems, automated cataloging, and predictive analytics, and their impact on improving user experience, streamlining workflows, and optimizing collection management. The study also addresses the ethical considerations and potential challenges associated with AI integration, including data privacy, and the changing roles of librarians. The findings of this research add to the expanding body of knowledge on the strategic implementation of AI technologies in academic library services to satisfy the evolving needs of library users in the digital era.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.36948/ijfmr.2025.v07i04.50110?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.36948/ijfmr.2025.v07i04.50110, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "258947604",
+      "paperId": "a33c02803eed966eb135bc5179c42dd752d29c2b",
+      "title": "Improving accuracy of GPT-3/4 results on biomedical data using a retrieval-augmented language model",
+      "abstract": "Large language models (LLMs) have made a significant impact on the fields of general artificial intelligence. General purpose LLMs exhibit strong logic and reasoning skills and general world knowledge but can sometimes generate misleading results when prompted on specific subject areas. LLMs trained with domain-specific knowledge can reduce the generation of misleading information (i.e. hallucinations) and enhance the precision of LLMs in specialized contexts. Training new LLMs on specific corpora however can be resource intensive. Here we explored the use of a retrieval-augmented generation (RAG) model which we tested on literature specific to a biomedical research area. OpenAI\u2019s GPT-3.5, GPT-4, Microsoft\u2019s Prometheus, and a custom RAG model were used to answer 19 questions pertaining to diffuse large B-cell lymphoma (DLBCL) disease biology and treatment. Eight independent reviewers assessed LLM responses based on accuracy, relevance, and readability, rating responses on a 3-point scale for each category. These scores were then used to compare LLM performance. The performance of the LLMs varied across scoring categories. On accuracy and relevance, the RAG model outperformed other models with higher scores on average and the most top scores across questions. GPT-4 was more comparable to the RAG model on relevance versus accuracy. By the same measures, GPT-4 and GPT-3.5 had the highest scores for readability of answers when compared to the other LLMs. GPT-4 and 3.5 also had more answers with hallucinations than the other LLMs, due to non-existent references and inaccurate responses to clinical questions. Our findings suggest that an oncology research-focused RAG model may outperform general-purpose LLMs in accuracy and relevance when answering subject-related questions. This framework can be tailored to Q&A in other subject areas. Further research will help understand the impact of LLM architectures, RAG methodologies, and prompting techniques in answering questions across different subject areas.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1371/journal.pdig.0000568",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.17116, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "273988133",
+      "paperId": "c93100eb4c41393e1acd135cb828d9869deea838",
+      "title": "Integrative approaches in cognitive neuroscience: Computational tools for analyzing EEG and fMRI data",
+      "abstract": "Abstract. This paper explores the integrative approaches in cognitive neuroscience that utilize computational tools to analyze electroencephalogram (EEG) and functional magnetic resonance imaging (fMRI) data. These methodologies provide comprehensive insights into the complex mechanisms underlying cognitive functions. By leveraging advanced computational models, researchers can decode brain activity patterns and understand the neural correlates of cognitive processes. This paper discusses technological advancements, such as machine learning algorithms, statistical models, and signal processing techniques, and their applications in studying memory, learning, attention, perception, and decision-making. The challenges of data integration, model interpretability, and computational resources are also examined. Detailed case studies and quantitative analyses demonstrate the effectiveness of these methods in cognitive neuroscience research. The future prospects and potential improvements in this field are highlighted, emphasizing the role of interdisciplinary collaboration and technological innovation.",
+      "openAccessPdf": {
+        "url": "https://www.ewadirect.com/proceedings/ace/article/view/16669/pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.54254/2755-2721/82/20240963?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.54254/2755-2721/82/20240963, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "280011603",
+      "paperId": "b825ff0a38b671f2dd0f1806d4b87313d89d2557",
+      "title": "Evaluating the Robustness of Dense Retrievers in Interdisciplinary Domains",
+      "abstract": "Evaluation benchmark characteristics may distort the true benefits of domain adaptation in retrieval models. This creates misleading assessments that influence deployment decisions in specialized domains. We show that two benchmarks with drastically different features such as topic diversity, boundary overlap, and semantic complexity can influence the perceived benefits of fine-tuning. Using environmental regulatory document retrieval as a case study, we fine-tune ColBERTv2 model on Environmental Impact Statements (EIS) from federal agencies. We evaluate these models across two benchmarks with different semantic structures. Our findings reveal that identical domain adaptation approaches show very different perceived benefits depending on evaluation methodology. On one benchmark, with clearly separated topic boundaries, domain adaptation shows small improvements (maximum 0.61% NDCG gain). However, on the other benchmark with overlapping semantic structures, the same models demonstrate large improvements (up to 2.22% NDCG gain), a 3.6-fold difference in the performance benefit. We compare these benchmarks through topic diversity metrics, finding that the higher-performing benchmark shows 11% higher average cosine distances between contexts and 23% lower silhouette scores, directly contributing to the observed performance difference. These results demonstrate that benchmark selection strongly determines assessments of retrieval system effectiveness in specialized domains. Evaluation frameworks with well-separated topics regularly underestimate domain adaptation benefits, while those with overlapping semantic boundaries reveal improvements that better reflect real-world regulatory document complexity. Our findings have important implications for developing and deploying AI systems for interdisciplinary domains that integrate multiple topics.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.21581, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "271011965",
+      "paperId": "b97a0cc6e88d43365bb0ede33cb7b4ee97a27f4d",
+      "title": "LivMarX: An Optimized Low-Cost Predictive Model Using Biomarkers for Interpretable Liver Cirrhosis Stage Classification",
+      "abstract": "Liver cirrhosis, a progressive and irreversible condition characterized by the replacement of healthy liver tissue with scar tissue, presents a persistent challenge in healthcare. Leveraging a comprehensive dataset of 424 patients, including controlled trial data from 312 patients and real-world follow-up information from an additional 112 patients sourced from the Mayo Clinic trial on primary biliary cirrhosis, this study refines patient demographics and integrates biomarkers for a detailed analysis. Our paper introduces LivMarX, a novel model that utilises advanced machine learning algorithms within an interdisciplinary framework and strives to stage Liver Cirrhosis using biomarkers instead of images. Our study employs meticulous feature engineering techniques, the creation of synthetic variables and categorizations to unveil critical relationships between patient characteristics and disease stages. To further refine performance, hyperparameter optimization is implemented, combining Genetic Algorithm, Optuna, and GridSearchCV. The Random Forest Classifier in LivMarX outperformed other models with an accuracy of 84.33%, and post-optimization, an accuracy improvement of 86%. LivMarX demonstrates an AUC of 0.95, showing that it provides reliable staging of liver cirrhosis. By relying on common blood tests instead of expensive imaging, this offers a cost-effective and comfortable approach to Liver Cirrhosis diagnosis. This study positions LivMarX as a potential model for accurately classifying Liver Cirrhosis stages, particularly in areas with limited access to complex imaging equipment.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1109/access.2024.3422451",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2024.3422451?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2024.3422451, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "269332956",
+      "paperId": "251211bf6a8351e120e335d832cc59d4bb89c9de",
+      "title": "PneumoAI : Redefining Accuracy in Pneumonia Detection using Advanced Machine Learning",
+      "abstract": "Pneumonia, a severe respiratory infection causing significant global morbidity and mortality, usually relies on chest X-rays for detection. However, these methods are costly, time-consuming, and expose patients to ionizing radiation. A novel approach called \"Beyond Radiology\" is introduced, using enhanced machine learning techniques to revolutionize pneumonia detection. This method integrates advanced algorithms with diverse patient data, including electronic health records, clinical notes, and lab results, creating a comprehensive diagnostic model. Going beyond radiology\u2019s limitations, it captures intricate patterns and subtle indicators of pneumonia. The enhanced machine learning model, evaluated rigorously on a diverse dataset, demonstrates high accuracy and efficiency in distinguishing pneumonia cases. Holistically analyzing various data sources enhances diagnostic reliability, reduces misdiagnosis risk, and allows timely intervention. This research promises transformative impact, offering a cost-effective, non-invasive solution for pneumonia detection in various healthcare settings. The \"Beyond Radiology\" approach, eliminating frequent radiological examinations, pioneers enhanced machine learning techniques, advancing medical imaging and AI-driven healthcare for improved global health outcomes against pneumonia.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IATMSI60426.2024.10503052?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IATMSI60426.2024.10503052, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "18022494",
+      "paperId": "b9808466199f3dd6af33bc20f9af92e6be8b3e78",
+      "title": "Accelerating Translational Research by Clinically Driven Development of an Informatics Platform\u2013A Case Study",
+      "abstract": "Translational medicine is becoming increasingly dependent upon data generated from health care, clinical research, and molecular investigations. This increasing rate of production and diversity in data has brought about several challenges, including the need to integrate fragmented databases, enable secondary use of patient clinical data from health care in clinical research, and to create information systems that clinicians and biomedical researchers can readily use. Our case study effectively integrates requirements from the clinical and biomedical researcher perspectives in a translational medicine setting. Our three principal achievements are (a) a design of a user-friendly web-based system for management and integration of clinical and molecular databases, while adhering to proper de-identification and security measures; (b) providing a real-world test of the system functionalities using clinical cohorts; and (c) system integration with a clinical decision support system to demonstrate system interoperability. We engaged two active clinical cohorts, 747 psoriasis patients and 2001 rheumatoid arthritis patients, to demonstrate efficient query possibilities across the data sources, enable cohort stratification, extract variation in antibody patterns, study biomarker predictors of treatment response in RA patients, and to explore metabolic profiles of psoriasis patients. Finally, we demonstrated system interoperability by enabling integration with an established clinical decision support system in health care. To assure the usefulness and usability of the system, we followed two approaches. First, we created a graphical user interface supporting all user interactions. Secondly we carried out a system performance evaluation study where we measured the average response time in seconds for active users, http errors, and kilobits per second received and sent. The maximum response time was found to be 0.12 seconds; no server or client errors of any kind were detected. In conclusion, the system can readily be used by clinicians and biomedical researchers in a translational medicine setting.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1371/journal.pone.0104382",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4159182, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "270396656",
+      "paperId": "8e21ab9f6af19ed78a232f143ccebdedc52218c9",
+      "title": "Decoding ERP Training for Non-Technical Users: A Novel Algorithm-Driven Framework for Enhanced Training Effectiveness",
+      "abstract": "This research studies Enterprise Resource Planning (ERP) training for non-technical employees by integrating Machine Learning techniques, specifically Decision Tree algorithm, into the training analysis process. The research methodology comprises a dual approach: a qualitative analysis of 20 key ERP training articles and the application of Decision Tree algorithms for data categorization and prediction. This innovative method allows for an examination of training methodologies and effectiveness. Key findings from the literature underscore the necessity for user-friendly training approaches, particularly for non-technical stakeholders grappling with complex ERP systems. These findings informed the development of a novel training framework, which includes components like simplified system integration, gamified training modules, and AI-powered interactive support. This framework is designed to address common challenges faced by non-technical users, such as difficulties with system integration and the need for ongoing post-training support. A significant contribution of this study is the introduction of a novel algorithm to quantify training effectiveness. This algorithm represents a leap in evaluating ERP training approaches, moving from subjective assessments to a more structured, data-driven evaluation. It systematically assesses the impact of various training components, grounded in empirical evidence from the literature. The study not only contributes to academic research but also provides practical strategies for organizations to optimize ERP system utilization, ensuring comprehensive training for all users.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/I2CT61223.2024.10543713?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/I2CT61223.2024.10543713, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because it proposes a unique system centered on \"faceted author representation\" to identify research papers that enhance model accuracy and interpretability. While related papers discuss model interpretability [0, 3, 6] and information retrieval systems [2, 5], none combine these concepts into a framework that uses multifaceted author profiles, validated by user studies with researchers, to actively discover and integrate scholarly work for improving ML models. This specific approach to bridging scientific communities through author-centric analysis is not found in the provided literature."
+}

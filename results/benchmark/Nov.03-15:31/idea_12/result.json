@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a system **to improve scientific paper revisions** by using **ethnomethodological conversation analysis** to deeply analyze the interactions between authors and reviewers. This system will not only collect and categorize review comments but also study the conversational context in which these comments are made to understand the implicit expectations and reasoning behind them. By leveraging this nuanced understanding, the system will generate more contextually appropriate and insightful revision suggestions. The effectiveness of the system will be measured through **microanalysis of video corpus**, where recorded interactions between authors revising their papers based on system suggestions and reviewers providing feedback will be analyzed to assess improvements in revision quality and alignment with reviewer expectations.",
+  "papers": [
+    {
+      "corpusId": "259224834",
+      "paperId": "fd8c64d0b912795e1cefc0aba4c6d90499132755",
+      "title": "ARIES: A Corpus of Scientific Paper Edits Made in Response to Peer Reviews",
+      "abstract": "We introduce the task of automatically revising scientific papers based on peer feedback and release ARIES, a dataset of review comments and their corresponding paper edits. The data is drawn from real reviewer-author interactions from computer science, and we provide labels linking each reviewer comment to the specific paper edits made by the author in response. We automatically create a high-precision silver training set, as well as an expert-labeled test set that shows high inter-annotator agreement. In experiments with 10 models covering the state of the art, we find that they struggle even to identify which edits correspond to a comment -- especially when the relationship between the edit and the comment is indirect and requires reasoning to uncover. We also extensively analyze GPT-4's ability to generate edits given a comment and the original paper. We find that it often succeeds on a superficial level, but tends to rigidly follow the wording of the feedback rather than the underlying intent, and lacks technical details compared to human-written edits.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2306.12587",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2306.12587, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "280700548",
+      "paperId": "de650d4362743e39cf2b4b1f3f138d1d3483880a",
+      "title": "ReviseMate: Exploring Contextual Support for Digesting STEM Paper Reviews",
+      "abstract": "Effectively assimilating and integrating reviewer feedback is crucial for researchers seeking to refine their papers and handle potential rebuttal phases in academic venues. However, traditional review digestion processes present challenges such as time consumption, reading fatigue, and the requisite for comprehensive analytical skills. Prior research on review analysis often provides theoretical guidance with limited targeted support. Additionally, general text comprehension tools overlook the intricate nature of comprehensively understanding reviews and lack contextual assistance. To bridge this gap, we formulated research questions to explore the authors' concerns and methods for enhancing comprehension during the review digestion phase. Through interviews and the creation of storyboards, we developed ReviseMate, an interactive system designed to address the identified challenges. A controlled user study (N=31) demonstrated the superiority of ReviseMate over baseline methods, with positive feedback regarding user interaction. Subsequent field deployment (N=6) further validated the effectiveness of ReviseMate in real-world review digestion scenarios. These findings underscore the potential of interactive tools to significantly enhance the assimilation and integration of reviewer feedback during the manuscript review process.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.15148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "157123827",
+      "paperId": "f5fba53eca1ffab9f684d53eb25b0d24d22ea69e",
+      "title": "Ethnomethodology and Conversation Analysis",
+      "abstract": "Chapter contents Ethnomethodology: \u2018qualitative experiments\u2019 Sociology, but not as sociologists know it! Key concepts The ethnomethodological method Some comments on methods in ethnomethodology Conversation analysis: fine-grain recording of naturally occurring talk Harvey Sacks\u2019 mission From adjacency pairs to the general machinery of expectation Trivia? Transcription notation The value of CA Summary Questions Further reading",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4324/9781315634227-35?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4324/9781315634227-35, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "259999388",
+      "paperId": "d39ea99f110ef84c85398a546f93e1c292d2f143",
+      "title": "ChatGPT identifies gender disparities in scientific peer review",
+      "abstract": "The peer review process is a critical step in ensuring the quality of scientific research. However, its subjectivity has raised concerns. To investigate this issue, I examined over 500 publicly available peer review reports from 200 published neuroscience papers in 2022-2023. OpenAI\u2019s generative artificial intelligence ChatGPT was used to analyze language use in these reports. It demonstrated superior performance compared to traditional lexicon- and rule-based language models. As expected, most reviews for these published papers were seen as favorable by ChatGPT (89.8% of reviews), and language use was mostly polite (99.8% of reviews). However, this analysis also demonstrated high levels of variability in how each reviewer scored the same paper, indicating the presence of subjectivity in the peer review process. The results further revealed that female first authors received less polite reviews than their male peers, indicating a gender bias in reviewing. In addition, published papers with a female senior author received more favorable reviews than papers with a male senior author, for which I discuss potential causes. Together, this study highlights the potential of generative artificial intelligence in performing natural language processing of specialized scientific texts. As a proof of concept, I show that ChatGPT can identify areas of concern in scientific peer review, underscoring the importance of transparent peer review in studying equitability in scientific publishing.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.7554/elife.90230",
+        "status": "GREEN",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10624422, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "281113809",
+      "paperId": "7a90bdbbc9a5fc0d6808d480e75f98bf63a0b14a",
+      "title": "AI Reviewers: Are Human Reviewers Still Necessary?",
+      "abstract": "The peer review process is fundamental to scientific advancement, fostering quality publications through constructive feedback, but identifying helpful reviewers remains challenging for journals facing increasing submission volumes. While Large Language Models show promise in manuscript evaluation and can reduce reviewer burden, they still have limitations, including potential biases, vague feedback, and context constraints that require significant human oversight. Our study collected 9 submissions with 33 human reviews and used Claude 3.5 Sonnet to create both an AI-submission reviewer and an AI-review reviewer, which evaluates both AI-generated and human reviews based on word count, coverage, and quality with zero-shot learning. Analysis shows AI reviewers provide better-structured reviews, though humans and AI use different rating approaches, with humans showing greater variance. Reviews create meaningful interactions between authors and reviewers, with the human element providing domain perspectives and personal flair. AI could improve reviews further by constructing a review critiquing system that actively engages reviewers rather than relegating them to passive automation consumers. This study suggests AI can augment human reviewers\u2014not replace them\u2014by integrating AI-generated holistic reviews with nuanced human insights to improve conference quality.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/10711813251369487?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/10711813251369487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "257913730",
+      "paperId": "330f1ab4470d9441327cd29379dc8da7218ab48e",
+      "title": "Decoding the End-to-end Writing Trajectory in Scholarly Manuscripts",
+      "abstract": "Scholarly writing presents a complex space that generally follows a methodical procedure to plan and produce both rationally sound and creative compositions. Recent works involving large language models (LLM) demonstrate considerable success in text generation and revision tasks; however, LLMs still struggle to provide structural and creative feedback on the document level that is crucial to academic writing. In this paper, we introduce a novel taxonomy that categorizes scholarly writing behaviors according to intention, writer actions, and the information types of the written data. We also provide ManuScript, an original dataset annotated with a simplified version of our taxonomy to show writer actions and the intentions behind them. Motivated by cognitive writing theory, our taxonomy for scientific papers includes three levels of categorization in order to trace the general writing flow and identify the distinct writer activities embedded within each higher-level process. ManuScript intends to provide a complete picture of the scholarly writing process by capturing the linearity and non-linearity of writing trajectory, such that writing assistants can provide stronger feedback and suggestions on an end-to-end level. The collected writing trajectories are viewed at https://minnesotanlp.github.io/REWARD_demo/",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2304.00121",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.00121, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "257237358",
+      "paperId": "e6278f4d0655aae8cd6e24aceb98f94a8b2e507f",
+      "title": "The relevance of title, abstract, and keywords for scientific paper quality and potential impact",
+      "abstract": "Authors, editors, and reviewers need to have a good perception regarding the quality of a manuscript in order to improve their skills, save effort, and prevent errors that can affect the submission procedure. In this paper, we compared the author\u2019s perception of a manuscript\u2019s quality with the manuscript\u2019s actual impact. In addition, we analyzed the uncertainty of the author\u2019s perception of the manuscript\u2019s quality. From there, we defined \u2018partition\u2019 as the author\u2019s ability to perceive the actual quality. We did this by launching a website for the use of the scientific community. This webpage provided a tool to help improve an investigator\u2019s skill in understanding and recognizing the quality of a manuscript so as to help researchers improve and maximize their works\u2019 potential impact. We carried out the experiment with 106 experienced users who tested our webpage. We found that the Abstract, the Title, and the Keywords were enough to perform a substantially decent evaluation of a manuscript. Most of the researchers were able to determine the quality of a paper in less than a minute from this small amount of information.",
+      "openAccessPdf": {
+        "url": "https://link.springer.com/content/pdf/10.1007/s11042-023-14451-9.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11042-023-14451-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11042-023-14451-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "265358656",
+      "paperId": "4abaa6436db5d00dd48ffe9aae39ccf27445f482",
+      "title": "A Study on Distinguishing ChatGPT-Generated and Human-Written Orthopaedic Abstracts by Reviewers: Decoding the Discrepancies",
+      "abstract": "Background: ChatGPT (OpenAI Incorporated, Mission District, San Francisco, United States) is an artificial intelligence (AI)-based language model that generates human-resembling texts. This AI-generated literary work is comprehensible and contextually relevant and it is really difficult to differentiate from human-written content. ChatGPT has risen in popularity lately and is widely utilized in scholarly manuscript drafting. The aim of this study is to identify if 1) human reviewers can differentiate between AI-generated and human-written abstracts and 2) AI detectors are currently reliable in detecting AI-generated abstracts. Methods: Seven blinded reviewers were asked to read 21 abstracts and differentiate which were AI-generated and which were human-written. The first group consisted of three orthopaedic residents with limited research experience (OR). The second group included three orthopaedic professors with extensive research experience (OP). The seventh reviewer was a non-orthopaedic doctor and acted as a control in terms of expertise. All abstracts were scanned by a plagiarism detector program. The performance of detecting AI-generated abstracts of two different AI detectors was also analyzed. A structured interview was conducted at the end of the survey in order to evaluate the decision-making process utilized by each reviewer. Results: The OR group managed to identify correctly 34.9% of the abstracts\u2019 authorship and the OP group 31.7%. The non-orthopaedic control identified correctly 76.2%. All AI-generated abstracts were 100% unique (0% plagiarism). The first AI detector managed to identify correctly only 9/21 (42.9%) of the abstracts\u2019 authors, whereas the second AI detector identified 14/21 (66.6%). Conclusion: Inability to correctly identify AI-generated context poses a significant scientific risk as \u201cfalse\u201d abstracts can end up in scientific conferences or publications. Neither expertise nor research background was shown to have any meaningful impact on the predictive outcome. Focus on statistical data presentation may help the differentiation process. Further research is warranted in order to highlight which elements could help reveal an AI-generated abstract.",
+      "openAccessPdf": {
+        "url": "https://assets.cureus.com/uploads/original_article/pdf/204923/20231121-23988-wqbx5e.pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10733892, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "278534881",
+      "paperId": "6f1cf87439bfd84a0ec302d5362f12075267fb81",
+      "title": "Re2: A Consistency-ensured Dataset for Full-stage Peer Review and Multi-turn Rebuttal Discussions",
+      "abstract": "Peer review is a critical component of scientific progress in the fields like AI, but the rapid increase in submission volume has strained the reviewing system, which inevitably leads to reviewer shortages and declines review quality. Besides the growing research popularity, another key factor in this overload is the repeated resubmission of substandard manuscripts, largely due to the lack of effective tools for authors to self-evaluate their work before submission. Large Language Models (LLMs) show great promise in assisting both authors and reviewers, and their performance is fundamentally limited by the quality of the peer review data. However, existing peer review datasets face three major limitations: (1) limited data diversity, (2) inconsistent and low-quality data due to the use of revised rather than initial submissions, and (3) insufficient support for tasks involving rebuttal and reviewer-author interactions. To address these challenges, we introduce the largest consistency-ensured peer review and rebuttal dataset named Re^2, which comprises 19,926 initial submissions, 70,668 review comments, and 53,818 rebuttals from 24 conferences and 21 workshops on OpenReview. Moreover, the rebuttal and discussion stage is framed as a multi-turn conversation paradigm to support both traditional static review tasks and dynamic interactive LLM assistants, providing more practical guidance for authors to refine their manuscripts and helping alleviate the growing review burden. Our data and code are available in https://anonymous.4open.science/r/ReviewBench_anon/.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.07920, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "266744131",
+      "paperId": "7de4193d90e5b54bf033fdfa0c89edd6e30c49ec",
+      "title": "Behavioral consequences of second-person pronouns in written communications between authors and reviewers of scientific papers",
+      "abstract": "Second-person pronouns, such as \u201cyou\u201d and \u201cyours\u201d, are common in human communication. Here, the authors show that in peer review, authors who address reviewers with second person pronouns receive fewer questions, shorter responses, and more positive feedback. Pronoun usage\u2019s psychological underpinning and behavioral consequence have fascinated researchers, with much research attention paid to second-person pronouns like \u201cyou,\u201d \u201cyour,\u201d and \u201cyours.\u201d While these pronouns\u2019 effects are understood in many contexts, their role in bilateral, dynamic conversations (especially those outside of close relationships) remains less explored. This research attempts to bridge this gap by examining 25,679 instances of peer review correspondence with Nature Communications using the difference-in-differences method. Here we show that authors addressing reviewers using second-person pronouns receive fewer questions, shorter responses, and more positive feedback. Further analyses suggest that this shift in the review process occurs because \u201cyou\u201d (vs. non-\u201cyou\u201d) usage creates a more personal and engaging conversation. Employing the peer review process of scientific papers as a backdrop, this research reveals the behavioral and psychological effects that second-person pronouns have in interactive written communications.",
+      "openAccessPdf": {
+        "url": "https://www.nature.com/articles/s41467-023-44515-1.pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10762116, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0], [1], and [8] focus on datasets and systems for processing review comments and edits, none apply ethnomethodological conversation analysis [2] to study the conversational context and implicit reasoning in author-reviewer interactions. The proposed use of microanalysis of a video corpus to measure system effectiveness by analyzing real-time revision conversations is a unique methodological approach not found in the related work, which relies on static text data. This represents a new conceptual and analytical framework for understanding and improving the peer review process."
+}

@@ -1,0 +1,137 @@
+{
+  "idea": "investigate the role of gamified crowdsourcing applications in enhancing collaborative problem-solving skills in science education, a study could implement a gamified platform where students collectively solve scientific challenges and measure their engagement and learning outcomes.",
+  "papers": [
+    {
+      "corpusId": "276844770",
+      "paperId": "9ff41bec29d6ab06c52259b0050d88e1365dce36",
+      "title": "The Effectiveness Of Gamification in Enhancing Student Engagement In Science Learning",
+      "abstract": "This research investigates the effectiveness of gamification strategies in enhancing student engagement and motivation in science education. The study introduces gamified learning activities, such as point systems, leaderboards, and digital badges, into the science curriculum. Through a series of surveys and classroom observations, the research finds that gamification significantly increases student participation, interest, and overall achievement in science subjects. The paper discusses the benefits of incorporating game-based elements into science teaching and provides recommendations for educators looking to implement gamification in their classrooms.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.62951/ijmse.v1i2.90?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.62951/ijmse.v1i2.90, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "275178224",
+      "paperId": "a40da5faa3cc34c01a88e4ad71c56ff92f142e6d",
+      "title": "Bridging research gaps in gamification in science education",
+      "abstract": "Playing and learning are fundamentally connected, and in this editorial, I outline according to which criteria educational processes can be gamified. As a next step, I attempt to discover key arguments that justify the value of games in the classroom. Especially in today\u2019s times of uncertainty, games can, for example, contribute to questioning science-related information and to reflecting corresponding discourses on controversial topics. I call for papers on gamification in science education, especially in the light of current challenges.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.51724/hjstemed.v3i2.29?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.51724/hjstemed.v3i2.29, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "279126507",
+      "paperId": "c466a8499de4574435ed9000e2f2db36a627b547",
+      "title": "Gamification in Informal Science Education: Enhancing Children's Motivation and Engagement with VitenChallenge Application",
+      "abstract": "Gamification in education has drawn significant attention from researchers seeking to enhance engagement and improve learning outcomes, particularly in Science, Technology, Engineering, and Mathematics (STEM) subjects. This study investigates the role of gamification in enhancing children's motivation and engagement in informal science learning settings. A gamified web application was developed, and a case study was conducted with the participation of 53 fifth-grade students. A mixed-methods approach was used, incorporating questionnaires, log data, and observational insights. The results showed that gamification elements, such as points and leaderboards, significantly increased motivation by fostering a sense of achievement and introducing healthy competition. However, badges were less effective in increasing engagement. Despite this, students motivated by one game element were often motivated by others, and all gamified elements contributed to a generally positive perception of the application. The study highlights the promise of gamification in informal learning settings but also emphasizes the need for continuous evaluation to improve these techniques for diverse learner groups and avoid potential negative effects.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EDUCON62633.2025.11016487?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EDUCON62633.2025.11016487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "234169599",
+      "paperId": "e1ee593d9a7939a328dcfd48a4aab6f5f3a751ee",
+      "title": "Gamification in Science Education. A Systematic Review of the Literature",
+      "abstract": "The implementation of gamification in education has attracted many researchers to increase engagement and achieve learning more effectively. Implementing technology in science curricula has seen a massive influx over the past years to stop the decline in students\u2019 motivation towards science learning and promote scientific thinking. This study\u2019s objective is to present the empirical findings of the state-of-the-art literature on the use of gamification in science education. Therefore, we performed a systematic literature review of 24 empirical research papers published in various electronic databases and the web search engine for scholarly literature and academic resources, Google Scholar, between 2012 and 2020. This review reveals the latest emerging trends of gamification in science education while revealing the literature gap, challenges, impediments, and extending the possibilities for future research directions. It examines the conflicting findings of other studies and provides a framework and insight for future researchers regarding content areas, educational levels, theoretical models, outcomes, methodologies, game elements, and assessment tools.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2227-7102/11/1/22/pdf?version=1610332710",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/educsci11010022?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/educsci11010022, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "258088955",
+      "paperId": "17bcbb3a7ac9520596829512958639004379f55b",
+      "title": "Trends and gaps in empirical research on gamification in science education: A systematic review of the literature",
+      "abstract": "Digital technology development has led to the creation of various learning options in the science education field. Technology such as gamification has been used in several science areas, uncovering diverse benefits regarding its usage. However, more research is needed to understand how gamification enhances students learning in science fields. Therefore, this study review presented an overview of gamification usage in the science education field literature and focused on research indexed in several international databases. 31 studies were included for review. The results showed that most of the studies presented positive outcomes as gamification proved to be effective with science education students. The study also indicated that most gamification studies were mostly used to enhance students\u2019 learning skills in science education. The results of this study provide valuable data regarding technology techniques to enhance students\u2019 skills in science education. Further research is needed to cover areas that are not widely investigated in gamification literature.",
+      "openAccessPdf": {
+        "url": "https://www.cedtech.net/download/trends-and-gaps-in-empirical-research-on-gamification-in-science-education-a-systematic-review-of-13177.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.30935/cedtech/13177?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.30935/cedtech/13177, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "251269085",
+      "paperId": "f76a06556307968a2a495fa21af22a82b4db5922",
+      "title": "GAME-BASED ACTIVITIES AND GAMIFICATION IN THE MASTERY OF SCIENCE PROCESS SKILLS: A SYSTEMATIC LITERATURE REVIEW",
+      "abstract": "This paper utilized systematic literature review method to determine and analyze the pros and cons of incorporating game-based activities and gamifications in science education. Also, this paper reviewed relevant research studies, articles, and literature reviews to identify educational innovations and programs that can potentially enhance the strengths and alleviate the problems of utilizing and integrating game-based learning activities in science online learning. It was found that game-based activities and gamifications had the capability to support and digitize classroom instructions with smooth transition, and can increase students\u2019 motivation and interest towards learning, and social and communicative skills from working with their peers. And in spite of the fact that these innovative tools revealed its positive effects and impactful results in education, numerous challenges and drawbacks were identified and determined. Concerning these snags, it was determined and reported from several research studies and literature reviews that some of the game-based elements and features which are leader scoreboards, badges, level of challenges, and reward systems were saturated with problems and negative impacts on student learning. Concurrently, it was also found that teachers strove to a lot of pedagogical and technical problems when utilizing and integrating gamified learning activities in their classroom instructions. It was concluded that this paper could be used as basis for more research studies that would be conducted in the future, and scrutinizing the effectiveness and educational barriers of game-based learning and gamifications must continue to present and provide relevant educational resources and professional and technical preparations from educators to prevent the possible risks.",
+      "openAccessPdf": {
+        "url": "https://eprajournals.com/IJMR/article/7363/download",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.36713/epra10950?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.36713/epra10950, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "281726969",
+      "paperId": "c3420d0232c02dadb824aa20c01c8280665bc1cc",
+      "title": "Navigating through challenges and benefits of gamification in education",
+      "abstract": "Gamification has become an increasingly popular strategy in education, offering innovative ways to boost student engagement, motivation, and learning outcomes. This paper explores the concept of gamification, highlighting its practical applications, benefits, challenges, and future directions in educational contexts. It examines key elements that can make classes more interactive and engaging, promoting active participation, collaboration, and problem-solving. However, successful implementation requires careful design to avoid superficial engagement, distractions, and overemphasis on competition. Educators must strike a balance between game mechanics and meaningful learning, while considering students' diverse preferences and access to technology. Not all learners respond equally to gamified approaches, and the ethical implications of reward-based learning on intrinsic motivation must be addressed. Continuous assessment and adaptation are essential to ensure long-term effectiveness. Despite these challenges, gamification holds great potential for transforming learning experiences. This paper offers insights and best practices to help educators harness its advantages while mitigating its limitations.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.59295/drgl2025.02?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.59295/drgl2025.02, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "280959159",
+      "paperId": "ab7c73718864f470427d10c26e2093f9c4d5e154",
+      "title": "Revealing the Weaknesses of Applying Gamification in Science Learning and Overcoming It: A Systematic Review",
+      "abstract": "This research aims to analyze the weaknesses of implementing gamification in science learning and how to overcome them. The application itself aims to foster engagement, motivation, and learning outcomes. In science education, however, there are also challenges and disadvantages associated with gamification. Some weaknesses of this gamification are boredom, loss of self-belief, strain, annoyance, distraction, and reluctance. Moreover, games are frequently one-and-performed, which means that when a learner has finished the game, there may be a different incentive to revisit the material. To conquer these weaknesses, it is crucial to understand the relationship among gamification concepts, gaming elements, and learning results. It is also essential to lay out gamification in an adaptive manner to the beginners' desires and possibilities. Additionally, gamification must be designed to promote preferred behaviors closer to learning outcomes. In the end, gamification has to be applied enticingly and thrillingly to students and contains game mechanics that apply to the situation matter.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18421/tem143-50?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18421/tem143-50, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "236419431",
+      "paperId": "69eaa118265d7ee96432747183a0d1ae478edc73",
+      "title": "Gamification in science education: a promising field for Action Research?",
+      "abstract": "In this editorial I outline the basic connections between playing and learning and define what a \u201cgame\u201d actually is and how educational processes can be \u201cgamified\u201d. I then try to find key arguments on why games are valuable for educational purposes. Because I believe that Action Research can con-tribute to a better implementation of games in the classroom, my editorial ends with a call for papers on this issue.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.12973/ARISE/412891?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.12973/ARISE/412891, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "271732892",
+      "paperId": "93dfa3897647724532fd4832ae5f2fe107c49b44",
+      "title": "Enhancing Citizen Science Engagement Through Gamification: A Case Study of the SOCIO-BEE Project",
+      "abstract": "The SOCIO-BEE project is a new way to improve Citizen Science (CS) by highlighting urban pollution and increasing public engagement in environmental science. CS lets everyone do scientific research, making collecting data and teaching people about important issues easier. However, it is hard to keep people interested and show them how important their work is. Adding game-like parts such as points, coins, and leaderboards can make it more exciting for people to stay involved, help each other out, and improve the quality of the data they collect. This study discusses creating and using GAME (Goals And Motivation Engine), a system that can be changed to fit different CS projects like SOCIO-BEE. It helps overcome the problems of keeping people interested and motivated. By looking at how SOCIO-BEE worked to improve air quality in cities across Europe through people working together, we show that adding game elements can increase how many people take part, improve how they collect data, and encourage them to care more about the environment. The big hopes for adding these game parts include making people more knowledgeable about science, including more people, and helping everyone understand environmental issues better.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23919/SpliTech61897.2024.10612319?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23919/SpliTech61897.2024.10612319, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers [0], [2], and [3] extensively study gamification for engagement and motivation in science education, and paper [9] applies gamification to a crowdsourcing context for citizen science, the proposed idea uniquely combines these two concepts. It specifically investigates a gamified crowdsourcing platform for collaborative problem-solving among students, a distinct application and learning outcome not directly addressed in the provided literature. This focus on collaborative skill development through a crowdsourced model represents a new combination of existing approaches."
+}

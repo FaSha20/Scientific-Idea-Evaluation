@@ -55,6 +55,10 @@ async def get_paper_data(id_, id_type="corpus_id", batch_wise=False):
     attributes = "corpusId,paperId,url,title,year,abstract,authors.name,fieldsOfStudy,citationCount,venue"
     paper_data_query_params = {"fields": attributes}
 
+    headers = {}
+    if os.getenv("S2_API_KEY"):
+        headers["x-api-key"] = os.getenv("S2_API_KEY")
+
     if not batch_wise:
         if id_type == "paper_id":
             url = "https://api.semanticscholar.org/graph/v1/paper/" + id_
@@ -63,7 +67,7 @@ async def get_paper_data(id_, id_type="corpus_id", batch_wise=False):
 
         return await make_request_with_retries(
             url,
-            headers={"x-api-key": os.getenv("S2_API_KEY")},
+            headers=headers,
             params=paper_data_query_params,
             url_string="get paper data",
         )
@@ -72,7 +76,7 @@ async def get_paper_data(id_, id_type="corpus_id", batch_wise=False):
 
         return await make_request_with_retries(
             url,
-            headers={"x-api-key": os.getenv("S2_API_KEY")},
+            headers=headers,
             input_json={"ids": id_},
             request_type="post",
             url_string="get paper data",
@@ -85,6 +89,10 @@ async def papers_from_search_api(
 ):
     attributes = "corpusId,paperId,url,title,year,abstract,authors.name,openAccessPdf,fieldsOfStudy,s2FieldsOfStudy,citationCount,venue"
 
+    headers = {}
+    if os.getenv("S2_API_KEY"):
+        headers["x-api-key"] = os.getenv("S2_API_KEY")
+
     if search_type == "keyword":
         url = "https://api.semanticscholar.org/graph/v1/paper/search/"
     elif search_type == "snippet":
@@ -93,40 +101,56 @@ async def papers_from_search_api(
     params = {
         "query": query,
         "fields": attributes,
-        "year": f"{start_year}-{end_year}",
         "limit": limit,
     }
+    
+    # Only add year filter if both start and end year are provided
+    if start_year and end_year:
+        params["year"] = f"{start_year}-{end_year}"
+    
     return await make_request_with_retries(
         url,
-        headers={"x-api-key": os.getenv("S2_API_KEY")},
+        headers=headers,
         params=params,
         url_string="search_api",
     )
 
 
 async def papers_from_recommendation_api_allCs(corpus_id=None, limit=100):
+    headers = {}
+    if os.getenv("S2_API_KEY"):
+        headers["x-api-key"] = os.getenv("S2_API_KEY")
+
     url = f"https://api.semanticscholar.org/recommendations/v1/papers/forpaper/CorpusId:{corpus_id}?fields=corpusId,paperId,title,abstract,paperId,url,venue,publicationDate,fieldsOfStudy,authors&limit={limit}&from=all-cs"
     return await make_request_with_retries(
         url,
-        headers={"x-api-key": os.getenv("S2_API_KEY")},
+        headers=headers,
         url_string="recommendations api - allCS",
     )
 
 
 async def papers_from_recommendation_api_recent(corpus_id=None, limit=100):
+    headers = {}
+    if os.getenv("S2_API_KEY"):
+        headers["x-api-key"] = os.getenv("S2_API_KEY")
+
     url = f"https://api.semanticscholar.org/recommendations/v1/papers/forpaper/CorpusId:{corpus_id}?fields=corpusId,paperId,title,abstract,paperId,url,venue,publicationDate,fieldsOfStudy,authors&limit={limit}&from=recent"
     return await make_request_with_retries(
         url,
-        headers={"x-api-key": os.getenv("S2_API_KEY")},
+        headers=headers,
         url_string="recommendations api - recent",
     )
 
 
 async def getSpecterEmbedding_paperIDs(paperIDs):
+    headers = {}
+    if os.getenv("S2_API_KEY"):
+        headers["x-api-key"] = os.getenv("S2_API_KEY")
+
     url = "https://api.semanticscholar.org/graph/v1/paper/batch"
     return await make_request_with_retries(
         url,
-        headers={"x-api-key": os.getenv("S2_API_KEY")},
+        headers=headers,
         params={"fields": "corpusId,embedding"},
         input_json={"ids": paperIDs},
         request_type="post",

@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a hybrid gamification intervention that integrates AI-enhanced serious games and tabletop elements to improve rehabilitation engagement among adolescents recovering from sports injuries. This intervention will use AI to personalize game challenges based on individual recovery progress and physical capabilities.",
+  "papers": [
+    {
+      "corpusId": "278754849",
+      "paperId": "e49d7e0fe2bbcf7b1ee236187d4f029d5597dcce",
+      "title": "Gamified AI-Driven Video Monitoring for Enhanced Rehabilitation in Performance Sports",
+      "abstract": "The paper addresses a critical intersection of rehabilitation, performance optimization, and athlete engagement through an AI-supported technological pipeline. By leveraging gamification for engagement and AI pipelines for precision, it represents a paradigm shift in how injuries are managed in performance sports, ultimately leading to healthier athletes, more efficient recovery processes, and improved long-term outcomes in competitive environments. Designing a complex AI -supported gamification system in sport rehabilitation involves creating a comprehensive framework that incorporates user engagement, behavior modification, and continuous learning through AI-driven insights. The proposed solution accurately monitors and analyzes athletic performance, leading to individualized rehabilitation and strategy-hardening procedures.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCC64928.2025.10999140?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCC64928.2025.10999140, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "280457591",
+      "paperId": "3145202ea9928139954a1644113143253774bdfb",
+      "title": "Driven gamification by AI in a time series healthcare case study: Statistical intervention analysis",
+      "abstract": "With artificial intelligence (AI), gamification has emerged as a promising strategy for improving patient engagement and rehabilitation outcomes. This study investigates the impact of AI models. (GRU, TCN, and ARIMA models ) Driven gamification on stroke rehabilitation by analyzing engagement metrics, functional independence improvement, and motivation scores. A simulated 180-day recovery dataset. SHAP analysis and performance comparisons provide insights into model interpretability and the influence of interventions performed using R. Results indicate that AI-driven gamification significantly enhances patient engagement, improving rehabilitation outcomes. The study provides a data-driven foundation for integrating AI-driven gamification in healthcare interventions. Also, this research simulates the application of a game-based cognitive therapy on day 91 and studies its effects using AI models for intervention analysis on simulated stroke recovery data with time series modeling as a forecasting model.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.37868/sei.v7i2.id560?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.37868/sei.v7i2.id560, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "274306308",
+      "paperId": "e044edd89f728d8f6f947169da532c494c1d0f35",
+      "title": "Personalised Serious Games and Gamification in Healthcare: Survey and Future Research Directions",
+      "abstract": "Serious games and gamification (SGG) in eHealth have positive health impacts, but a personalized approach is needed due to diverse user contexts. This introduces challenges in achieving personalization in SGG. A literature search on Web of Science and PubMed identified 31 articles: 22 on serious games and 9 on gamification. These strategies are most applied in behavior change and rehabilitation, with machine learning and AI showing promise for personalization. Reusability of personalisation algorithms and domain knowledge is underemphasized, reported in only 10 articles. Future research should standardize personalized SGG development, focusing on component reuse to streamline design and enhance evaluation.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.18500, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "281028996",
+      "paperId": "99d9b5e732b3ce627e5d2b201a44b82bd5f60349",
+      "title": "A Systematic Review of AI-Driven Game Design and User Experience Research",
+      "abstract": "In recent years, artificial intelligence (AI) has been increasingly integrated into game design, driving innovation that extend from development efficiency to user experience. This study systematically reviewed the research on user experience in AI-driven game design published between 2020 to April 2025, analyzing 74 studies retrieved ACM Digital Library, IEEE Xplore and Web of Science. Findings indicate that AI has been incorporated into all stages of game design, enabling collaborative development and facilitating personalized content adaptation and real-time player interaction through dynamic difficulty adjustment, affective computing, and generative technologies. The integration of multimodal technologies further enhances immersion and engagement. In cross-domain applications, AI-driven serious games demonstrate strong potential in fileds such as education and healthcare. Nevertheless, challenges remain in terms of technology integration complexity and insufficient interdisciplinary validation. Future research should establish standardized evaluation frameworks to advance game design from entertainment-focused application toward broader social demands including education and health care.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.30560/hssr.v8n4p229?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.30560/hssr.v8n4p229, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "280117127",
+      "paperId": "99d3bfd80456d3b32d4bbefbe63bafd7922e3db3",
+      "title": "Interaction, Artificial Intelligence, and Motivation in Children\u2019s Speech Learning and Rehabilitation Through Digital Games: A Systematic Literature Review",
+      "abstract": "The integration of digital serious games into speech learning (rehabilitation) has demonstrated significant potential in enhancing accessibility and inclusivity for children with speech disabilities. This review of the state of the art examines the role of serious games, Artificial Intelligence (AI), and Natural Language Processing (NLP) in speech rehabilitation, with a particular focus on interaction modalities, engagement autonomy, and motivation. We have reviewed 45 selected studies. Our key findings show how intelligent tutoring systems, adaptive voice-based interfaces, and gamified speech interventions can empower children to engage in self-directed speech learning, reducing dependence on therapists and caregivers. The diversity of interaction modalities, including speech recognition, phoneme-based exercises, and multimodal feedback, demonstrates how AI and Assistive Technology (AT) can personalise learning experiences to accommodate diverse needs. Furthermore, the incorporation of gamification strategies, such as reward systems and adaptive difficulty levels, has been shown to enhance children\u2019s motivation and long-term participation in speech rehabilitation. The gaps identified show that despite advancements, challenges remain in achieving universal accessibility, particularly regarding speech recognition accuracy, multilingual support, and accessibility for users with multiple disabilities. This review advocates for interdisciplinary collaboration across educational technology, special education, cognitive science, and human\u2013computer interaction (HCI). Our work contributes to the ongoing discourse on lifelong inclusive education, reinforcing the potential of AI-driven serious games as transformative tools for bridging learning gaps and promoting speech rehabilitation beyond clinical environments.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/info16070599?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/info16070599, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "237324433",
+      "paperId": "a81b4cf1fbed68492d57b2d3999e363f7c0d4aed",
+      "title": "Perspectives on the Gamification of an Interactive Health Technology for Postoperative Rehabilitation of Pediatric Anterior Cruciate Ligament Reconstruction: User-Centered Design Approach",
+      "abstract": "Background Pediatric and adolescent athletes are a large demographic undergoing anterior cruciate ligament reconstruction (ACL-R). Postoperative rehabilitation is critical, requiring patients to complete home exercise programs (HEPs). To address obstacles to HEP adherence, we developed an interactive health technology, interACTION (iA), to monitor knee-specific rehabilitation. iA is a web-based platform that incorporates wearable motion sensors and a mobile app that provides feedback and allows remote monitoring. The Wheel of Sukr is a gamification mechanism that includes numerous behavioral elements. Objective This study aims to use a user-centered design process to incorporate behavioral change strategies derived from self-management theory into iA using the Wheel of Sukr, with the aim of influencing patient behavior. Methods In total, 10 athletes aged 10-18 years with a history of ACL-R were included in this study. Patients were between 4 weeks and 1 year post\u2013ACL-R. Participants underwent a 60-minute triphasic interview. Phase 1 focused on elements of gaming that led to high participation and information regarding surgery and recovery. In phase 2, participants were asked to think aloud and rank cards representing the components of the Wheel of Sukr in order of interest. In phase 3, the patients reviewed the current version of iA. Interviews were recorded, transcribed, and checked for accuracy. Qualitative content analysis segmented the data and tagged meaningful codes until descriptive redundancy was achieved; next, 2 coders independently coded the data set. These elements were categorized according to the Wheel of Sukr framework. The mean age of participants was 12.8 (SD 1.32) years, and 70% (7/10) were female. Most participants (7/10, 70%) reported attending sessions twice weekly. All patients were prescribed home exercises. Self-reported HEP compliance was 75%-100% in 40% (4/10), 50%-75% in 40% (4/10), and 25%-50% of prescribed exercises in 20% (2/10) of the participants. Results The participants responded positively to an app that could track home exercises. Desirable features included exercise demonstrations, motivational components, and convenience. The participants listed sports specificity, competition, notifications, reminders, rewards, and social aspects of gameplay as features to incorporate. In the Wheel of Sukr card sort exercise, motivation was ranked first; self-management, second; and growth, esteem, and fun tied for the third position. The recommended gameplay components closely followed the themes from the Wheel of Sukr card sort activity. Conclusions The participants believe iA is a helpful addition to recovery and want the app to include exercise movement tracking and encouragement. Despite the small number of participants, thematic saturation was reached, suggesting the sample was sufficient to obtain a representative range of perspectives. Future work will implement motivation; self-management; and growth, confidence, and fun in the iA user experience. Young athlete ACL-R patients will complete typical clinical scenarios using increasingly developed prototypes of the gamified iA in a controlled setting.",
+      "openAccessPdf": {
+        "url": "https://games.jmir.org/2021/3/e27195/PDF",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8433934, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "281842806",
+      "paperId": "7e1ee8a6584d7093ff34e7d74e9a72c79c123a3a",
+      "title": "Design Process of a Self Adaptive Smart Serious Games Ecosystem",
+      "abstract": "This paper outlines the design vision and planned evolution of Blexer v3, a modular and AI-driven rehabilitation ecosystem based on serious games. Building on insights from previous versions of the system, we propose a new architecture that aims to integrate multimodal sensing, real-time reasoning, and intelligent control. The envisioned system will include distinct modules for data collection, user state inference, and gameplay adaptation. Key features such as dynamic difficulty adjustment (DDA) and procedural content generation (PCG) are also considered to support personalized interventions. We present the complete conceptual framework of Blexer v3, which defines the modular structure and data flow of the system. This serves as the foundation for the next phase: the development of a functional prototype and its integration into clinical rehabilitation scenarios.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.04615, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "262130768",
+      "paperId": "cae56d12732b4c0b709f05086c30653ecc5676fd",
+      "title": "A Biofeedback-Enhanced Virtual Exergame for Upper Limb Motor-Cognitive Rehabilitation",
+      "abstract": "Multiple Sclerosis (MS) is a progressive disease of the central nervous system associated with long-term disability. Rehabilitation in both the cognitive and motor domains is key to comprehensive treatment of the impairments of MS patients. Since the effectiveness of rehabilitation is related to the levels of patients' motivation and engagement, there is an urgent need to develop strategies to keep patients engaged during rehabilitation. In recent years, several serious games in Virtual Reality (VR) have been developed for rehabilitation purposes, holding promise to enhance traditional approaches with gamified and entertaining environments. These technologies pave the way to increase motivation during rehabilitation sessions and thus promote training effectiveness. This paper presents an immersive video game that transfers traditional rehabilitation exercises into a playful and engaging context. The game combines Upper Limb (UL) motor activities with cognitive tasks and suggests different exercises targeting a variety of rehabilitation scopes. A biofeedback system based on heart rate data is integrated into the game to adapt the difficulty level of the game to the player's condition in real time. The aim of this preliminary study is to evaluate the usability of the developed game and to observe the effects of the biofeedback on the player's engagement during the game. The main finding of this study is that the biofeedback significantly increases mental focus on the game tasks and thus has a great potential to improve engagement in the rehabilitation session. The game is very well-accepted by healthy subjects and by one MS patient, suggesting its potential suitability for use in rehabilitation settings. Future studies will involve a larger cohort of MS patients to further evaluate its relevance and appropriateness in rehabilitation trainings.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SeGAH57547.2023.10253757?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SeGAH57547.2023.10253757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "233232456",
+      "paperId": "3879b80aaf4a1e9dd6abaf57e330a5eedb6c8a7c",
+      "title": "The use of game modes to promote engagement and social involvement in multi-user serious games: a within-person randomized trial with stroke survivors",
+      "abstract": "Serious games are promising for stroke rehabilitation, with studies showing a positive impact on reducing motor and cognitive deficits. However, most of the evidence is in the context of single-user rehabilitation, and little is known concerning the impact in multi-user settings. This study evaluates the impact that different game modes can have on engagement and social involvement during a two-user game. Specifically, we want to understand the benefits of game modalities based on competition, co-activation, and collaboration and analyze the influence of different motor and cognitive deficits and personality traits. We developed a two-player setup\u2014using tangible objects and a large screen interactive table\u2014for upper limb rehabilitation purposes. We implemented a game that, while keeping the same basic mechanics, can be played in the three different modes (Competitive, Co-active, and Collaborative). We ran a within-person randomized study with 21 stroke survivors that were paired and played the game in its three versions. We used the Game Experience Questionnaire\u2014Core Module to assess engagement and the Social Presence Module to assess Social Involvement. For personality, motor, and cognitive function, users answered the International Personality Item Pool (short version), Fugl-Meyer Assessment\u2014Upper Extremity, Modified Ashworth Scale, and Montreal Cognitive Assessment, respectively. The Collaborative mode promoted significantly more Behavioral Involvement. The Competitive mode promoted more Flow and Challenge than the Co-active mode with participants with better cognitive performance, with low extraversion, or with higher motor skills. Participants with higher cognitive deficits reported more Competence with the Co-active mode. Our results indicate that, for multi-user motor rehabilitation settings, the collaborative mode is the more appropriate gaming approach to promote social involvement, showing a high potential for increasing adherence and effectiveness of therapy. Additionally, we show that a player's motor and cognitive ability and personality should be considered when designing personalized tasks for multiplayer settings.",
+      "openAccessPdf": {
+        "url": "https://jneuroengrehab.biomedcentral.com/track/pdf/10.1186/s12984-021-00853-z",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8045398, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "234109382",
+      "paperId": "1034e13915c6d539e74f606866f712c9bcc1b6a0",
+      "title": "The Role of Gamification in Neurocognitive Rehabilitation",
+      "abstract": "Neurocognitive rehabilitation continues to face difficult challenges related to patient and institutional characteristics. This reality requires innovative solutions to increase patient motivation and involvement in the process, turning rehabilitation more meaningful and pleasurable, as well as to help therapists overcome difficulties such as the absence of material and human resources. Innovative rehabilitation techniques have the potential to create motivating, personalized, and ecologically valid tasks. In this chapter, the authors describe the reality of neurocognitive rehabilitation in acquired brain injury and present the advantages and potential of digital information and communication technologies, especially serious games and gamification. Distinctive elements of these solutions and a reflection on the evolution of this area are presented. In order to establish evidence-based practices, it will be necessary demonstrate unequivocally the development of competences by the patients, supported by these new solutions, and its generalization to real-life activities in future research.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4018/978-1-7998-7472-0.ch006?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4018/978-1-7998-7472-0.ch006, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers [0], [1], [2], and [6] discuss AI-driven gamification for personalized rehabilitation, and [5] focuses on a user-centered gamified app for adolescent ACL recovery, the proposed hybrid approach uniquely integrates AI-enhanced serious games with physical tabletop elements. This specific combination of digital AI personalization and tangible tabletop interaction for the adolescent sports injury demographic is not found in the provided literature, representing a new application and a unique synthesis of concepts."
+}

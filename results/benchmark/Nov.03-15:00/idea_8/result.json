@@ -1,0 +1,124 @@
+{
+  "idea": "Develop a **hybrid interface for process control** that combines **ai explanations generated with different techniques** with **auto-adaptive multimedia interface** elements to support operators in managing complex real-time processes. The AI explanations will be tailored to the operators' tasks and presented through adaptive multimedia formats, enhancing usability and decision-making efficiency. **Industrial field-test applications** will be conducted to evaluate the effectiveness of this hybrid interface in real-world scenarios, focusing on improvements in task performance, user satisfaction, and decision accuracy.",
+  "papers": [
+    {
+      "corpusId": "269457605",
+      "paperId": "d44463b07a8338d7b0d9f479198d682d83d2479a",
+      "title": "Human-AI Interaction in Industrial Robotics: Design and Empirical Evaluation of a User Interface for Explainable AI-Based Robot Program Optimization",
+      "abstract": "While recent advances in deep learning have demonstrated its transformative potential, its adoption for real-world manufacturing applications remains limited. We present an Explanation User Interface (XUI) for a state-of-the-art deep learning-based robot program optimizer which provides both naive and expert users with different user experiences depending on their skill level, as well as Explainable AI (XAI) features to facilitate the application of deep learning methods in real-world applications. To evaluate the impact of the XUI on task performance, user satisfaction and cognitive load, we present the results of a preliminary user survey and propose a study design for a large-scale follow-up study.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.19349, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "268553839",
+      "paperId": "82ed378207a39ea63c3c9dfb658f146c3cf14f53",
+      "title": "How Human-Centered Explainable AI Interface Are Designed and Evaluated: A Systematic Survey",
+      "abstract": "Despite its technological breakthroughs, eXplainable Artificial Intelligence (XAI) research has limited success in producing the {\\em effective explanations} needed by users. In order to improve XAI systems' usability, practical interpretability, and efficacy for real users, the emerging area of {\\em Explainable Interfaces} (EIs) focuses on the user interface and user experience design aspects of XAI. This paper presents a systematic survey of 53 publications to identify current trends in human-XAI interaction and promising directions for EI design and development. This is among the first systematic survey of EI research.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.14496, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "267199822",
+      "paperId": "65eec4b83927a3efe1449e33200227a8a45dd568",
+      "title": "Design, Development, and Deployment of Context-Adaptive AI Systems for Enhanced User Adoption",
+      "abstract": "My research centers on the development of context-adaptive AI systems to improve end-user adoption through the integration of technical methods. I deploy these AI systems across various interaction modalities, including user interfaces and embodied agents like robots, to expand their practical applicability. My research unfolds in three key stages: design, development, and deployment. In the design phase, user-centered approaches were used to understand user experiences with AI systems and create design tools for user participation in crafting AI explanations. In the ongoing development stage, a safety-guaranteed AI system for a robot agent was created to automatically provide adaptive solutions and explanations for unforeseen scenarios. The next steps will involve the implementation and evaluation of context-adaptive AI systems in various interaction forms. I seek to prioritize human needs in technology development, creating AI systems that tangibly benefit end-users in real-world applications and enhance interaction experiences.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3613905.3638195",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.13643, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "273037998",
+      "paperId": "98b1bcbb9d2d609fbf2844372105c645890d2586",
+      "title": "Enhancing User Experience in VR Environments through AI-Driven Adaptive UI Design",
+      "abstract": "This paper presents a new approach to improving user experience in virtual reality (VR) environments using AI-driven user interface (UI) design. The proposed system uses advanced machine learning techniques to update UI content based on user interaction and real-time context. A comprehensive literature review examines the current state of VR interfaces, AI applications in UI/UX design, and evolving UI technologies. Data is a multi-layered process combining data collection, processing, and editing over time. The design was developed and evaluated through a rigorous study involving 50 participants, comparing a modified UI against a static UI control. The results showed a significant improvement in performance, experience reduction, and overall user satisfaction. The modified UI group showed an 18.6% reduction in completion time, a 47.8% reduction in errors, and a 34.9% increase in user satisfaction scores compared to the static UI group. Physiological data analysis supports these findings, showing reduced stress and increased engagement. This research contributes to the field of VR interface design by providing empirical evidence for the effectiveness of AI-driven adaptive UIs in improving user experience and field performance. Virtual.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.60087/jaigs.v6i1.230?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.60087/jaigs.v6i1.230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "268973951",
+      "paperId": "42d0e6b9660adfd53347d3cee12338c9bdff8566",
+      "title": "Adaptive XAI: Towards Intelligent Interfaces for Tailored AI Explanations",
+      "abstract": "As the integration of Artificial Intelligence into daily decision-making processes intensifies, the need for clear communication between humans and AI systems becomes crucial. The Adaptive XAI (AXAI) workshop focuses on the design and development of intelligent interfaces that can adaptively explain AI\u2019s decision-making processes and our engagement with those processes. In line with the human-centric principles of the Future Artificial Intelligence Research (FAIR) project1, this workshop seeks to explore, understand and develop interfaces that dynamically adapt, thereby creating explanations of AI-based systems that both relate to and resonate with a range of users with different explanation-based requirements. As AI\u2019s role in our lives becomes ever more embedded, the ways in which such systems explain elements about the system need to be malleable and responsive to the ever-evolving individual\u2019s cognitive state, relating to contextual needs/focus and to the social setting. For instance, easy to use and effective interaction modalities like Visual Languages can provide users with intuitive mechanisms to interact with, adjust, and reshape AI narratives. This ensures that a richer, more tailored understanding can be provided, allowing explanations to emerge in line with the users\u2019 demands and the ever-shifting contexts they find themselves in, both as individuals and as part of a group. The Adaptive XAI workshop extends an invitation to scholars, designers, and tech-nologists to collaboratively shape the future of human-XAI interplay.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3640544.3645253",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3640544.3645253?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3640544.3645253, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "263810608",
+      "paperId": "ea7b88cb40bd4fb6135c9e01097fc1906bdb6687",
+      "title": "Virtual Reality Interface Evaluation for Earthwork Teleoperation",
+      "abstract": "Automation and robotics are destined to play a critical role in the Industry 4.0 revolution, as illustrated by the emergence of autonomous machinery in earthwork operations. Despite rapid progress, autonomous agents will always require human supervision to instruct their mission and to guaranty safety when unexpected problems arise. Traditional human supervision requires an operator to physically enter each machine at risk and manually take control. This approach is time-consuming and requires highly qualified personnel capable of operating various machines. This process can be hastened and simplified by means of teleoperated supervision, which itself requires the appropriate interface. In this paper we evaluate a virtual reality (VR)-based interface using hybrid interactions and an immersive digital-twin compared to a real-life control. We compare these interfaces through control tasks performed by expert and non-expert operators, analyzing time and precision, as well as user feedback. The preliminary results show that the VR interface brings equivalent and satisfactory performances for experts and improves the efficiency of apprentices. Therefore, not only does everyone performs well in the virtual environment, but also the training time can be shortened significantly as non-experts can perform similarly under the same conditions.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2079-9292/12/19/4151/pdf?version=1696584927",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/electronics12194151?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/electronics12194151, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "277310305",
+      "paperId": "6520275205c3fc4cc77c859558b0bb5e8b679729",
+      "title": "Evolution of Human-Machine Translation: From Early Interface to Modern AI",
+      "abstract": "The evolution of Human-Machine Interaction (HMI) has been a transformative journey, marked by significant advancements in technology and a deepening understanding of user needs. This review paper explores the historical progression of HMI, tracing its origins from early mechanical and command-line interfaces to the sophisticated, AI-driven systems of today. By examining key milestones and technological breakthroughs, the paper highlights the transition from basic interaction models to more intuitive, adaptive, and user-centric designs. The review also discusses the impact of these developments on various industries, alongside the challenges and opportunities that have emerged in the quest for seamless human-machine collaboration. The paper concludes with insights into the future trajectory of HMI, emphasizing the potential of emerging technologies to further revolutionize the way humans interact with machines.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/NIGERCON62786.2024.10927385?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/NIGERCON62786.2024.10927385, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "277117656",
+      "paperId": "1182514611a30a7613d910edd971aa8afa5e22bd",
+      "title": "Adaptive XAI: Advancing Intelligent Interfaces for Tailored AI Explanations (2nd Edition)",
+      "abstract": "As artificial intelligence becomes increasingly embedded in daily decision-making processes, the need for effective communication between humans and AI systems grows more crucial. The Adaptive XAI (AXAI) workshop, now in its second edition, focuses on developing intelligent interfaces that can adaptively explain AI\u2019s decision-making processes. Building on the success of our inaugural event at IUI 2024, this workshop continues to explore the intersection of Explainable AI and adaptive user interfaces, emphasizing the development of interfaces that dynamically adapt to create explanations that resonate with diverse users. In line with the human-centric principles of the Future Artificial Intelligence Research (FAIR) project, we examine how emerging technologies such as conversational agents and Large Language Models can enhance AI explainability while ensuring explanations remain malleable and responsive to users\u2019 evolving cognitive states and contextual needs.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3708557.3716159?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3708557.3716159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "233987798",
+      "paperId": "81e4fa2ced15e1b0d9845980a452618e1a7d42b5",
+      "title": "Interfaces for Explanations in Human-AI Interaction: Proposing a Design Evaluation Approach",
+      "abstract": "Explanations in Human-AI Interaction are communicated to human decision makers through interfaces. Yet, it is not clear what consequences the exact representation of such explanations as part of decision support systems (DSS) and working on machine learning (ML) models has on human decision making. We observe a need for research methods that allow for measuring the effect different eXplainable AI (XAI) interface designs have on people\u2019s decision making. In this paper, we argue for adopting research approaches from decision theory for HCI research on XAI interface design. We outline how we used estimation tasks in human-grounded design research in order to introduce a method and measurement for collecting evidence on XAI interface effects. To this end, we investigated representations of LIME explanations in an estimation task online study as proof-of-concept for our proposal.",
+      "openAccessPdf": {
+        "url": "http://publica.fraunhofer.de/bitstreams/1f9a2e3e-ca50-4b57-b21c-2e2a998458e4/download",
+        "status": "GREEN",
+        "license": "other-oa",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3411763.3451759?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3411763.3451759, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0], [2], and [4] explore adaptive or task-tailored XAI interfaces, none propose a hybrid interface that specifically combines multiple AI explanation techniques with an auto-adaptive multimedia interface for process control. The focus on a hybrid system integrating different XAI methods and adaptive multimedia elements for real-time industrial process control, to be validated through industrial field tests, represents a unique combination and application not found in the provided literature."
+}

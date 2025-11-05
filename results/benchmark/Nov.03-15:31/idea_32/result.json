@@ -1,0 +1,137 @@
+{
+  "idea": "Integrate **machine learning-based anomaly detection** techniques into AI systems to **improve human-ai team decision-making**. This system will monitor decision-making processes in real-time to detect and explain anomalies or inconsistencies in AI recommendations. **Integration into real-world settings** will ensure the system's practical applicability and effectiveness in various decision-making scenarios. The evaluation will focus on real-world use cases to validate the system's ability to enhance trust and accuracy in human-AI collaborations.",
+  "papers": [
+    {
+      "corpusId": "278724394",
+      "paperId": "a1b912824283c764bdcd19025873652f7bf132b0",
+      "title": "AI-Augmented Cloud Engineering: Enhancing Human Decision-Making in Cloud Automation",
+      "abstract": "The AI-Augmented Cloud Engineer model represents a transformative approach to managing complex cloud environments by combining artificial intelligence capabilities with human expertise. This article explores how predictive analytics, recommendation engines, and AI-based anomaly detection can support engineers in critical tasks while maintaining human decision-making authority. Through practical applications in resource optimization, compliance enforcement, and incident management, organizations can achieve significant operational improvements while preserving the irreplaceable value of human judgment. The implementation strategy emphasizes starting with augmentation rather than automation, investing in upskilling, defining clear boundaries, building feedback loops, and measuring combined human-AI effectiveness. A financial services case study demonstrates the practical benefits of this approach, highlighting how AI can serve as a force multiplier for cloud engineering teams without replacing human expertise. As cloud technologies continue to evolve, this symbiotic relationship between AI systems and human engineers will become the foundation for next-generation infrastructure operations that balance automation efficiency with engineering creativity.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.37745/ejcsit.2013/vol13n224252?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.37745/ejcsit.2013/vol13n224252, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "261597077",
+      "paperId": "14805f594b045aec915548e083e2cb532491d4c0",
+      "title": "Human-AI Collaboration: Exploring interfaces for interactive Machine Learning",
+      "abstract": "Human-AI collaboration embodies the idea that AI systems and humans work together synergistically, leveraging each other's strengths to achieve more than what either can do in isolation. It's a shift from the traditional notion of AI as a replacement for human labour to a partnership where AI augments human capabilities. This collaboration is founded on trust, where humans rely on AI for data-driven insights, and AI relies on human expertise for nuanced decision-making. In the ever-evolving landscape of technology, one of the most profound transformations is the collaboration between humans and artificial intelligence (AI). This collaboration is further facilitated and enhanced through the interfaces of machine learning (ML), where humans interact with AI algorithms to achieve collective goals. As artificial intelligence (AI) continues to advance, the synergy between humans and machines becomes increasingly significant. This paper delves into the evolving landscape of Human-AI Collaboration, with a particular focus on interactive Machine Learning (iML) interfaces. In a world where AI systems permeate numerous facets of society, understanding how humans can effectively collaborate with AI through intuitive interfaces is paramount. This research comprehensively explores the pivotal role of user interfaces in facilitating collaborative machine learning. It encompasses an analysis of existing iML interfaces, user experience evaluations, and the proposition of innovative design principles to enhance the effectiveness of AI as a collaborative tool. This study contributes to advancing our understanding of harnessing AI's potential to empower users in various domains.",
+      "openAccessPdf": {
+        "url": "https://propulsiontechjournal.com/index.php/journal/article/download/148/142",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.52783/tjjpt.v44.i2.148?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.52783/tjjpt.v44.i2.148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "274834798",
+      "paperId": "4f3804ef3010539c9738e10cd5956265b3a1e90b",
+      "title": "Human AI Collaboration in Decision-Making Auto Systems With AI",
+      "abstract": "The integration of Artificial Intelligence (AI) with human decision-making processes has led to the emergence of advanced automated systems designed to enhance efficiency, accuracy, and adaptability across various domains. This research investigates the collaborative dynamics between human decision-makers and AI-driven systems, focusing on their synergistic potential in automated decision-making frameworks. By combining human intuition and expertise with the computational power of AI, these systems enable optimized decision-making in complex environments. The study explores applications across industries such as healthcare, finance, and autonomous vehicles, highlighting their impact on productivity and innovation. Challenges, including ethical considerations, transparency, and trust, are critically analyzed to ensure responsible implementation. This research further examines how human oversight complements AI capabilities, fostering robust systems that balance automation with accountability. Through interdisciplinary analysis and empirical evidence, the study underscores the transformative potential of human-AI collaboration in reshaping decision-making paradigms. The findings contribute to the ongoing discourse on the future of human-machine synergy, offering actionable insights for policymakers, industry leaders, and researchers.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.62802/b4z5p105?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.62802/b4z5p105, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "279217844",
+      "paperId": "556991c703ebe96424f8698497bd6a6e7b2fde1d",
+      "title": "Explainable Artificial Intelligence (Al) through human-AI collaborative frameworks: Quantifying trust and interpretability in high-stakes decisions",
+      "abstract": "Explainable Artificial Intelligence (XAI) through human-AI collaborative frameworks is essential for building trust and interpretability in high-stakes decision-making processes. As AI systems are increasingly deployed in critical areas such as healthcare, finance, and criminal justice, the need for transparency and accountability in AI-driven decisions becomes paramount. High-stakes decisions often involve complex, high-consequence outcomes, where understanding and trusting AI predictions are vital. XAI aims to address these concerns by providing understandable, transparent explanations for AI decisions, making it possible for human experts to comprehend and, when necessary, override or adjust AI outputs. Human-AI collaboration focuses on enhancing the decision-making capabilities of both humans and machines by combining the strengths of AI\u2019s computational power with human intuition and experience. By ensuring that AI systems are explainable, this collaboration fosters trust between humans and AI, essential for smooth integration in sensitive fields. Trust is crucial in high-stakes contexts, as users need to rely on AI outputs and integrate them into their decision-making processes. To quantify this trust, various metrics and frameworks have been developed, measuring aspects such as reliability, fairness, and the transparency of AI models. Interpretability is equally vital, as it allows users to trace and understand the rationale behind AI predictions. In high-stakes domains, transparent AI models support legal, ethical, and social accountability, ensuring that decisions are made with a clear understanding of how and why the AI reached a particular conclusion. However, achieving a balance between complex, high-performing AI models and the need for interpretability presents significant challenges. This explores how human-AI collaborative frameworks can address these challenges, enhancing the effectiveness, fairness, and trustworthiness of AI systems in high-stakes decision-making environments. \nKeywords: Explainable Artificial Intelligence, Human-Al, Frameworks Trust and Interpretability, High-Stakes Decisions.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.51594/csitrj.v6i5.1934?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.51594/csitrj.v6i5.1934, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "258211798",
+      "paperId": "bd414cf222f784cce6f91401bca1a1d3634d685e",
+      "title": "Certification of machine learning applications in the context of trustworthy AI with reference to the standardisation of AI systems",
+      "abstract": "Artificial intelligence (AI) and its subset machine learning (ML), which focuses on learning tasks from data, are some of the most disruptive emergent technologies. AI standards inform organisations how to develop and manage their AI systems and are emerging to satisfy the increasing demand from industry and society for the safe adoption of AI and ML technologies. However, AI systems must be trustworthy in the sense that they can be relied upon to make responsible decisions. Consequently, trustworthy AI is a collection of principles that encourages responsible development, use and deployment of AI systems, and can be viewed as a framework for managing risk in AI systems. The National Physical Laboratory (NPL) is one of the four institutions responsible for delivering the UK\u2019s national quality infrastructure (NQI), in which standards and certification play key roles. In this context we review research in NPL on trustworthy AI, emphasising the importance of uncertainty quantification (UQ) in enhancing the transparency and trust in results output from AI systems. We review the landscape of AI standards and certification and emphasise their role in the context of trustworthy AI. Third-party certification is a key service in building trust in AI and ML systems and supporting their operationalisation. We argue that certification should assess conformity to AI standards and characteristics of trustworthy AI, and, in addition, should be able to carry out conformity testing and evaluation of the components of an AI system. As a case study we look at ChatGPT, a large AI system which is attracting a lot of attention, and investigate its potential conformity to the principles of trustworthy AI.",
+      "openAccessPdf": {
+        "url": "http://eprintspublications.npl.co.uk/9683/1/MS45.pdf",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.47120/npl.ms45?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.47120/npl.ms45, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "275548038",
+      "paperId": "668d6b844ff8a6dd4e94c854837ab53903c45628",
+      "title": "A Novel Hybrid Approach for Threat Detection in Cyber Security using AI algorithm",
+      "abstract": "The dynamic cyber-attack landscape might require more traditional ways of detecting and preventing threats. It has also paved the way for new hybrid approaches that merge attributes of two or more different methods, enabling a better and more efficient cyber defence. Such an approach would be to apply artificial intelligence (AI) algorithms to detect threats. In this way, organizations can apply various capabilities to automatically scan network traffic round-the-clock for indicators of suspicious activities, notifying security teams immediately. Despite this, a system that relies entirely on AI algorithms gets many false positives, increasing the time and effort required by security personnel. Our hybrid approach includes human expertise and input to help detect potential risks. This comes as a human-in-the-loop solution, where AI algorithms identify suspicious signals, and humans then corroborate those leads before making an arrest. Combining human and AI intelligence results in a far more accurate and efficient threat detection system. Our strategy incorporates big data analytics and anomaly detection methods to highlight unusual behaviours that suggest a risk is forming. This allows our system to discover and eliminate these cyber attacks in real-time instead of merely reacting after a breach. By leveraging our novel hybrid approach, you can have better coverage and a more robust cyber security plan in the face of threats, giving you a higher level of protection and peace of mind about future attacks.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCSC62048.2024.10830401?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCSC62048.2024.10830401, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "258261712",
+      "paperId": "1a9f84b1f365b30203cc29467ba7d51521aba82d",
+      "title": "Shaping a multidisciplinary understanding of team trust in human-AI teams: a theoretical framework",
+      "abstract": "ABSTRACT Intelligent systems are increasingly entering the workplace, gradually moving away from technologies supporting work processes to artificially intelligent (AI) agents becoming team members. Therefore, a deep understanding of effective human-AI collaboration within the team context is required. Both psychology and computer science literature emphasize the importance of trust when humans interact either with human team members or AI agents. However, empirical work and theoretical models that combine these research fields and define team trust in human-AI teams are scarce. Furthermore, they often lack to integrate central aspects, such as the multilevel nature of team trust and the role of AI agents as team members. Building on an integration of current literature on trust in human-AI teaming across different research fields, we propose a multidisciplinary framework of team trust in human-AI teams. The framework highlights different trust relationships that exist within human-AI teams and acknowledges the multilevel nature of team trust. We discuss the framework\u2019s potential for human-AI teaming research and for the design and implementation of trustworthy AI team members.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1080/1359432x.2023.2200172",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/1359432X.2023.2200172?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/1359432X.2023.2200172, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "258718318",
+      "paperId": "e9316a708da9d46301b797d5fd38411d66dba735",
+      "title": "Health Assurance: AI Model Monitoring Platform",
+      "abstract": "Businesses are increasingly reliant on Machine Learning models to manage user experiences. It becomes important to not only focus on building robust and state-of-the-art models but also continuously monitor and evaluate them. Continuous monitoring enables the AI team to ensure the right frequency of model training and pro-actively investigate erroneous patterns and predictions, before it has a wider business impact. A robust and effective monitoring system is thus needed to ensure business and engineering teams are aware of model performance and any data anomalies which could impact downstream model accuracy. In this paper, we present our Health Assurance model monitoring solution. Currently, the system serves the health monitoring needs of more than 250 models across 11 AI verticals with an average anomaly detection precision of 60%.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3564121.3564798?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3564121.3564798, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "278063177",
+      "paperId": "7d436357bac9a94abad7b47005d9cc3e67640143",
+      "title": "Enhancing Explainability, Robustness, and Autonomy: A Comprehensive Approach in Trustworthy AI",
+      "abstract": "Recent advancements in AI, especially generative AI (gAI), are accelerating industrial digitalisation, with the market projected to grow significantly by 2030. However, challenges such as the black-box nature of AI decisions, biased data, and AI-generated hallucinations continue to hinder industrial trust. AI also requires better adaptability to dynamic environments and stronger accountability mechanisms. To address these challenges, this paper proposed an adaptive gAI-based multi-agent framework that enables collaboration between human actors and multiple AI agents, i.e. ExplainAgent, AuditAgent, RobustAgent and AutoAgent tailored to mirror and provide specialised support for the various aspects of trustworthy AI. Each of the agents will be clearly defined and specialised through the customisation of multiple modules encompassing 1) Communication and Cooperation, 2) Ensure Trust and 3) Execute and Evaluate Decisions. The framework focuses on improving explainability, fairness, and robustness while fostering human-AI collaboration with the aim of advancing trustworthy AI methods, tools and best practices leveraging AI and related technologies.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CITREx64975.2025.10974944?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CITREx64975.2025.10974944, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "280635206",
+      "paperId": "c69ce1387e8680bf24d0a2444ab87c9d97eb6ea7",
+      "title": "Beyond Predictions: A Study of AI Strength and Weakness Transparency Communication on Human-AI Collaboration",
+      "abstract": "The promise of human-AI teaming lies in humans and AI working together to achieve performance levels neither could accomplish alone. Effective communication between AI and humans is crucial for teamwork, enabling users to efficiently benefit from AI assistance. This paper investigates how AI communication impacts human-AI team performance. We examine AI explanations that convey an awareness of its strengths and limitations. To achieve this, we train a decision tree on the model's mistakes, allowing it to recognize and explain where and why it might err. Through a user study on an income prediction task, we assess the impact of varying levels of information and explanations about AI predictions. Our results show that AI performance insights enhance task performance, and conveying AI awareness of its strengths and weaknesses improves trust calibration. These findings highlight the importance of considering how information delivery influences user trust and reliance in AI-assisted decision-making.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.09033, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0], [3], and [6] discuss AI anomaly detection and trust in human-AI teams, none specifically propose integrating a real-time, machine learning-based anomaly detection system to monitor and explain inconsistencies during the decision-making process itself. The focus on real-time monitoring and explanation of anomalies in AI recommendations to directly improve collaborative decision-making is a distinct application and combination of concepts not found in the provided literature."
+}

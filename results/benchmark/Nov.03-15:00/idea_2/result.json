@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a system that uses a **<b style=\"background-color:#FFFACD;\">faceted author representation</b>** of digital learning resource (DLR) creators based on their educational materials and inferred teaching personas. This system would aim **<b style=\"background-color:#F0FFF0;\">to support ubiquitous learning</b>** by helping learners discover novel educators and materials that offer innovative perspectives. **<b style=\"background-color:#E6E6FA;\">Usability testing of learning resources</b>** would be conducted to ensure the system enhances the learning experience by balancing relevance and novelty, thus boosting the accessibility and discoverability of diverse educational content.",
+  "papers": [
+    {
+      "corpusId": "236988038",
+      "paperId": "c54c04805d28353e36f178c6389f01a18ce65061",
+      "title": "A systematic literature review on adaptive content recommenders in personalized learning environments from 2015 to 2020",
+      "abstract": "In personalized learning, each student gets a customized learning plan according to their pace of learning, instructional preferences, learning objects, etc. Hence the content recommender system in Personalized Learning Environment (PLE) should adapt to learner attributes and suggest appropriate learning resources to aid the learning process and improve the learning outcomes. This systematic literature review aims to analyze and summarize the studies on learning content recommenders in adaptive and personalized learning environments from 2015 to 2020. The publications were searched using proper keywords and filtered using the inclusion and exclusion criteria, which resulted in 52 publications. This paper summarizes the recent trends in research on different aspects of the recommender systems, such as learner attributes, recommendation methods, evaluation metrics, and the usability tests used by the researchers. It is observed that cognitive aspects of learners like learning style, preferences, knowledge level, etc., are used by most studies than non-cognitive aspects as social tags or trust. In most cases, recommendation engines are a hybrid of collaborative filtering, content-based filtering, ontological approaches, etc. All models were evaluated for the correctness of the prediction done, and a few studies have also done evaluations based on learner satisfaction or usability.",
+      "openAccessPdf": {
+        "url": "https://link.springer.com/content/pdf/10.1007/s40692-021-00199-4.pdf",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8357108, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "13923846",
+      "paperId": "f550857d649200f88d10ece80b34a678e94e632a",
+      "title": "Automatic generation of audio content for open learning resources",
+      "abstract": "This paper describes how digital talking books ( DTBs ) with embedded functionality for learners can be generated from content structured according to the OU OpenLearn schema. It includes examples showing how a software transformation developed from open source components can be used to remix OpenLearn content, and discusses issues concerning the generation of synthesised speech for educational purposes. Factors which may affect the quality of a learner's experience with open educational audio resources are identified, and in conclusion plans for testing the effect of these factors are outlined. Editors: Doug Clow and Alexandra Okada (Open University, UK). Reviewers: Mike Sharples (University of Nottingham, UK) and Alexandra Okada (Open University, UK).",
+      "openAccessPdf": {
+        "url": "https://storage.googleapis.com/jnl-up-j-jime-files/journals/1/articles/158/submission/proof/158-1-1616-1-10-20101001.pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5334/2009-5?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5334/2009-5, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "4893674",
+      "paperId": "261a932ec485f3e6a5adc2848ee699f02b013ac3",
+      "title": "ElectronixTutor: an intelligent tutoring system with multiple learning resources for electronics",
+      "abstract": "The Office of Naval Research (ONR) organized a STEM Challenge initiative to explore how intelligent tutoring systems (ITSs) can be developed in a reasonable amount of time to help students learn STEM topics. This competitive initiative sponsored four teams that separately developed systems that covered topics in mathematics, electronics, and dynamical systems. After the teams shared their progress at the conclusion of an 18-month period, the ONR decided to fund a joint applied project in the Navy that integrated those systems on the subject matter of electronic circuits. The University of Memphis took the lead in integrating these systems in an intelligent tutoring system called ElectronixTutor. This article describes the architecture of ElectronixTutor, the learning resources that feed into it, and the empirical findings that support the effectiveness of its constituent ITS learning resources. A fully integrated ElectronixTutor was developed that included several intelligent learning resources (AutoTutor, Dragoon, LearnForm, ASSISTments, BEETLE-II) as well as texts and videos. The architecture includes a student model that has (a) a common set of knowledge components on electronic circuits to which individual learning resources contribute and (b) a record of student performance on the knowledge components as well as a set of cognitive and non-cognitive attributes. There is a recommender system that uses the student model to guide the student on a small set of sensible next steps in their training. The individual components of ElectronixTutor have shown learning gains in previous decades of research. The ElectronixTutor system successfully combines multiple empirically based components into one system to teach a STEM topic (electronics) to students. A prototype of this intelligent tutoring system has been developed and is currently being tested. ElectronixTutor is unique in its assembling a group of well-tested intelligent tutoring systems into a single integrated learning environment.",
+      "openAccessPdf": {
+        "url": "https://stemeducationjournal.springeropen.com/track/pdf/10.1186/s40594-018-0110-y",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6310412, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "246845053",
+      "paperId": "d2313371b77a8847a2fde9fceda1c46b8c96431f",
+      "title": "Reflective Learning With Video-Based Annotations",
+      "abstract": "The use of video-based interactive annotation and analysis with time-attached comments and reflection are on the rise in teaching and learning. Although video technologies are becoming more affordable, video annotation tools require sophisticated integration of database management, metadata mapping and retrievability, user management, data privacy, and storage. These issues have contributed to the limited application of these tools in educational settings. To understand the teaching and learning possibilities of these video annotation tools, the researchers conducted a case study with a purposeful sample of faculty from interdisciplinary backgrounds. The study took an inductive approach through comparison of two video annotation systems, exploratory applications as different user roles, observations, usability tests, and pilots with in-service teachers.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4018/978-1-7998-9004-1.ch010?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4018/978-1-7998-9004-1.ch010, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "257580293",
+      "paperId": "94ad4cbf74547ec00a01cfe9ddbe2e8ce14886a8",
+      "title": "Effectiveness of H5P in improving student learning outcomes in an online tertiary education setting",
+      "abstract": "Innovative, pedagogically informed instructional design is instrumental in increasing student engagement and improving learning outcomes in online learning environments. Interactive learning resources provide students with the opportunity to engage with content in a more personalised manner. H5P (HTML 5 Package) is a collaborative platform that allows developers to create interactive content and has been regularly used in education settings. Some evidence suggests using interactive H5P resources in online education courses could lead to greater student engagement. However, to date, there has been little investigation into whether H5P resources can improve student learning outcomes. The current study aimed to assess whether using interactive H5P resources improved assessed learning outcomes in an online undergraduate psychology course. A randomized cross-over design was utilized to test whether students exposed to H5P interactive videos had improved assessment results when compared to a control group. This study found no meaningful differences in assessment scores between students exposed to H5P versus those that were not. There was low overall engagement with the interactive content. However, students who did engage with the resources reported a positive experience and indicated a preference for more interactive elements in future courses. Future research should extend on the instructional design obstacles identified in this study, for example, by examining whether improved accessibility and education on the benefits of interactive resources would increase engagement and grades.",
+      "openAccessPdf": {
+        "url": "https://link.springer.com/content/pdf/10.1007/s12528-023-09361-6.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10019397, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "188427439",
+      "paperId": "2ed7c9cf0fabca391eb51d18ecca979d8847039b",
+      "title": "What is the student response to using the weblogs for learning resources?",
+      "abstract": "The utilization of the internet on learning is growing rapidly including on physics learning at every level. The aim of this research is to develop the weblogs to facilitate more various and easier learning resources. The weblogs development used 4D methods (define, design, develop and disseminate). The test of the product response was applied on 22 students. The questionnaire covered four aspects which were the language, the subject matter content, the layout, and the usefulness. The response items were measured using the Likert scale from 1 to 4 scales. The analysis technique was descriptive statistics. Results of analysis in the aspect of 3.09, 3.14, 3.21, and 3.28 from scale 4 respectively. Overall the result of student response analysis indicates that this weblog is good (3.18 out of 4) for use in learning. The further research should study on the impact of this media to the learning performance.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1088/1742-6596/1157/3/032012",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1742-6596/1157/3/032012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1742-6596/1157/3/032012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "198662485",
+      "paperId": "e22470cbf727c7b16605c3d5b58f8ae33aae5cf3",
+      "title": "Undergraduates\u2019 Out-Of-Class Learning: Exploring EFL Students\u2019 Autonomous Learning Behaviors and Their Usage of Resources",
+      "abstract": "Educational research is increasingly paying attention to students\u2019 out-of-class learning. Students\u2019 out-of-class learning is linked to improved class performance and constitutes an important part of learner development. Prior research has argued that learning-resources provision should encourage students\u2019 autonomous learning both in and out of the classroom [Benson, 2013; Benson & Reinders, 2011; Gardner & Miller, 1999; Little, 1997; Richards, 2015]. However, work on autonomy often proceeds via generalities rather than focusing on its enactment in individual behavior. Accordingly, this study investigated 35 EFL undergraduates\u2019 autonomous learning behaviors and their use of resources of the learning center of a university. Data were collected via email interviews with the participants and examination of their resources-usage records. Content analysis of the interview data, using six categories based on a learner-autonomy model, was used to generate each participant\u2019s autonomy score. Spearman rho testing of the relationship between those scores and the students\u2019 resources-usage scores suggested a very strong positive relationship between autonomous learning behaviors and overall usage of resources, as well as the variety of those resources used by individuals. Data analysis also revealed that, to varying degrees, each participant\u2019s autonomous-learning behaviors (based on qualitative examples) fell into more than one of the six learner-autonomy types. Based on these findings, it is recommended that students be encouraged to learn beyond the classroom through pedagogical activities that link classroom learning to learning-center resources. Based on the findings of this study we make suggestions on pedagogical design with SAC and applications for SACs in other educational contexts.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2227-7102/9/3/159/pdf?version=1561536424",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/EDUCSCI9030159?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/EDUCSCI9030159, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "244646487",
+      "paperId": "4275be61431de22fa14a214bcbf7d431226dc714",
+      "title": "Digital Literacy-Based Learning Video on the Topic of Natural Resources and Technology for Grade IV Elementary School",
+      "abstract": "The lack of availability of innovative learning media that is able to load material effectively has an impact on the low motivation to learn and students' understanding of the material. This study aims to design a digital literacy-based learning video media on the topic of natural resources and technology for grade IV SD which has been tested for validity. This research is development research or RnD (research and development). This development research uses the ADDIE model. The subjects in this study consisted of 2 material experts, 2 media experts, 2 practitioners, 6 students in two elementary schools for individual trials, and 12 students in two elementary schools for small group trials. The data collection method used is the questionnaire method with the distribution of rating scale instruments on a scale of 5. The data from the assessment results that have been obtained are then analyzed by the Mean formula to obtain the average score. The average score of material experts is 4.73, media experts are 4.50, practitioners are 4.78, individual trials are 4.53 and small group trials are 4.61. So, overall the results of the validity of the digital literacy-based learning video media are in the range of 4.01 < x < 5.01 with very good qualifications. Based on this analysis, digital literacy-based learning video media on the topic of natural resources and technology for fourth-grade elementary school are feasible to be used in the learning process.",
+      "openAccessPdf": {
+        "url": "https://ejournal.undiksha.ac.id/index.php/JISD/article/download/37918/pdf",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23887/jisd.v5i3.37918?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23887/jisd.v5i3.37918, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "231681205",
+      "paperId": "92387e50eacd75d3579ed4e1688d2b8721d8c213",
+      "title": "The use of Digital Educational Resources in the Process of Teaching and Learning in Pandemic by COVID-19",
+      "abstract": "The Coronavirus advance is forcing schools and universities to revise their teaching methodologies. With the closure of the institutions, thousands of teachers and millions of students will have to find new ways of teaching and learning overnight, which will be a huge challenge. We cannot expect everyone to suddenly adapt to these new times. We are aware of the numerous Internet connection problems, but it is a great time to reinvent ourselves and build the courage to test the use of technological tools already available to structure alternatives in the distance education format. Thinking outside the box can help mitigate the momentary problem, as well as collaborate to strengthen digital culture and move towards a new education. The good news is that many teachers have been putting aside prejudices and are being resilient, seeking to understand the potential of available resources, not shying away from seeking and implementing technological solutions that before the virus were seen as secondary and have now become standard tools to teach synchronous and asynchronous classes, share content, correct assignments, answer questions and exchange knowledge. In the beginning, many activities that were previously carried out exclusively in person took a longer time when they started to be performed online. But as the virtual became the new real, students became more engaged and plunged headlong into relevant online learning experiences. Through applications and software, classes continued according to the school calendar. This study aimed to understand how teachers adapted to digital resources to face the limitations caused by the pandemic. It also intends to understand the impact of digital resources on the quality of teaching, as well as on motivation and academic success.",
+      "openAccessPdf": {
+        "url": "https://iconline.ipleiria.pt/bitstream/10400.8/6239/1/2020_Teem_cap_810-816.pdf",
+        "status": "GREEN",
+        "license": "other-oa",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3434780.3436589?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3434780.3436589, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "257918826",
+      "paperId": "ded10ced43db6f761b3cc3a991cb67a9f8262a04",
+      "title": "A Web-Based Platform for Predicting Student Careers using Machine Learning with Learning Resources for Computer Science Domains",
+      "abstract": "Abstract: A web-based application designed to help students and enthusiasts learn computer science fundamentals, where they can test themselves on basic computer science and domain-specific questions which will help them to know their strengths and weaknesses. They can also receive suggestions and roadmaps for their preferred career path. Advanced Machine Learning techniques are used in this application. These learning resources can assist and guide students to pursue various domains according to their affinity and preference.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.22214/ijraset.2023.49986",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.22214/ijraset.2023.49986?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.22214/ijraset.2023.49986, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because it introduces a \"faceted author representation\" based on teaching personas, a concept not present in the related papers. While papers like [0] and [2] discuss recommender systems and student models, they focus on learner attributes, not multifaceted representations of the educators themselves. The specific goal of using these representations to support \"ubiquitous learning\" by balancing relevance and novelty in discovery is a unique application that distinguishes it from the existing works, which concentrate on content delivery [1], specific tutoring systems [2], or resource usability [3, 4] without this novel creator-centric approach."
+}

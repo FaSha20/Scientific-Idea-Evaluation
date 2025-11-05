@@ -1,0 +1,4 @@
+{
+  "idea": "Conduct a **secondary analysis of systematic review data** from diverse analogical reasoning benchmarks to **evaluate analogical reasoning in language models**. This approach will aggregate and compare results across different tasks, such as AnaloBench, KiVA, and mathematical problem synthesis benchmarks, to identify common strengths and weaknesses in LLMs. The findings will be synthesized into comprehensive performance metrics and **compared** across models of varying scales using a **performance comparison** framework. This will establish a more nuanced understanding of how different models handle analogical reasoning across multiple domains and conditions.",
+  "papers": []
+}

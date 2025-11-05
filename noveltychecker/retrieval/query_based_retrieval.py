@@ -52,9 +52,10 @@ async def get_keywords(input_string):
 
 async def fetch_papers_for_query(query, search_type, limit):
     output = await papers_from_search_api(query, search_type=search_type, limit=limit)
-    if output.get("data") is None:
+    if not isinstance(output, dict) or output.get("data") is None:
         return []
-    return output["data"]
+    papers = output["data"]
+    return papers
 
 
 async def limited_get_paper_data(corpus_id, semaphore):
@@ -82,6 +83,8 @@ async def get_query_based_papers_helper(idea):
     if search_type == "keyword+title" or search_type == "keyword+title+snippet":
         current_search_type = "keyword"
         idea_keywords, title_keywords = await get_keywords(input_string=idea)
+        print(f"  Idea Keywords: {idea_keywords}")
+        print(f"  Title Keywords: {title_keywords}")
         search_queries = idea_keywords + title_keywords
 
         results = await asyncio.gather(
@@ -90,8 +93,30 @@ async def get_query_based_papers_helper(idea):
                 for query in search_queries
             ]
         )
-        for result in results:
+        
+        # Track papers per query and display breakdown
+        print("[2/5] Retrieving papers...")
+        idea_keyword_papers = []
+        title_keyword_papers = []
+        
+        # Process idea keywords
+        print("  Idea Keywords:")
+        for i, query in enumerate(idea_keywords):
+            result = results[i] if i < len(results) else []
+            count = len(result) if result else 0
+            print(f"    - '{query}': {count} papers")
             if result:
+                idea_keyword_papers.extend(result)
+                keyword_papers.extend(result)
+        
+        # Process title keywords
+        print("  Title Keywords:")
+        for i, query in enumerate(title_keywords):
+            result = results[len(idea_keywords) + i] if len(idea_keywords) + i < len(results) else []
+            count = len(result) if result else 0
+            print(f"    - '{query}': {count} papers")
+            if result:
+                title_keyword_papers.extend(result)
                 keyword_papers.extend(result)
 
     if search_type == "snippet" or search_type == "keyword+title+snippet":
@@ -100,7 +125,8 @@ async def get_query_based_papers_helper(idea):
             idea, current_search_type, limit=100
         )
         corpus_IDs = [paper["paper"]["corpusId"] for paper in snippet_papers_temp]
-        snippet_papers = asyncio.run(run_all_queries(corpus_IDs))
+        snippet_papers = await run_all_queries(corpus_IDs)
+        print(f"    → Snippet retrieval retrieved: {len(snippet_papers_temp)} papers")
 
     snippet_papers = await get_embeddings_ideapapers(snippet_papers)
     keyword_papers = await get_embeddings_ideapapers(keyword_papers)

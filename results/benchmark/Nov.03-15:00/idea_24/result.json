@@ -1,0 +1,137 @@
+{
+  "idea": "To enhance the discovery of novel research directions across diverse scientific fields, develop an interactive system that integrates Bridger with a cross-disciplinary knowledge graph. This system would map connections between different scientific domains and highlight potential interdisciplinary collaborations. Evaluate the system through a longitudinal study involving researchers from various fields, measuring the impact on the generation of interdisciplinary research projects and publications.",
+  "papers": [
+    {
+      "corpusId": "267511828",
+      "paperId": "b170cb3b23766aae7c70c6fe848d554c11035940",
+      "title": "Characterizing structure of cross-disciplinary impact of global disciplines: A perspective of the Hierarchy of Science",
+      "abstract": "Abstract Purpose Interdisciplinary fields have become the driving force of modern science and a significant source of scientific innovation. However, there is still a paucity of analysis about the essential characteristics of disciplines\u2019 cross-disciplinary impact. Design/methodology/approach In this study, we define cross-disciplinary impact on one discipline as its impact to other disciplines, and refer to a three-dimensional framework of variety-balance-disparity to characterize the structure of cross-disciplinary impact. The variety of cross-disciplinary impact of the discipline was defined as the proportion of the high cross-disciplinary impact publications, and the balance and disparity of cross-disciplinary impact were measured as well. To demonstrate the cross-disciplinary impact of the disciplines in science, we chose Microsoft Academic Graph (MAG) as the data source, and investigated the relationship between disciplines\u2019 cross-disciplinary impact and their positions in the Hierarchy of Science (HOS). Findings Analytical results show that there is a significant correlation between the ranking of cross-disciplinary impact and the HOS structure, and that the discipline exerts a greater cross-disciplinary impact on its neighboring disciplines. Several bibliometric features that measure the hardness of a discipline, including the number of references, the number of cited disciplines, the citation distribution, and the Price index have a significant positive effect on the variety of cross-disciplinary impact. The number of references, the number of cited disciplines, and the citation distribution have significant positive and negative effects on balance and disparity, respectively. It is concluded that the less hard the discipline, the greater the cross-disciplinary impact, the higher balance and the lower disparity of cross-disciplinary impact. Research limitations In the empirical analysis of HOS, we only included five broad disciplines. This study also has some biases caused by the data source and applied regression models. Practical implications This study contributes to the formulation of discipline-specific policies and promotes the growth of interdisciplinary research, as well as offering fresh insights for predicting the cross-disciplinary impact of disciplines. Originality/value This study provides a new perspective to properly understand the mechanisms of cross-disciplinary impact and disciplinary integration.",
+      "openAccessPdf": {
+        "url": "https://sciendo.com/pdf/10.2478/jdis-2024-0008",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2478/jdis-2024-0008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2478/jdis-2024-0008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "258170472",
+      "paperId": "77d71227327dedad02d62e5dc73e3929990f79ad",
+      "title": "Covidia: COVID-19 Interdisciplinary Academic Knowledge Graph",
+      "abstract": "The pandemic of COVID-19 has inspired extensive works across different research fields. Existing literature and knowledge platforms on COVID-19 only focus on collecting papers on biology and medicine, neglecting the interdisciplinary efforts, which hurdles knowledge sharing and research collaborations between fields to address the problem. Studying interdisciplinary researches requires effective paper category classification and efficient cross-domain knowledge extraction and integration. In this work, we propose Covidia, COVID-19 interdisciplinary academic knowledge graph to bridge the gap between knowledge of COVID-19 on different domains. We design frameworks based on contrastive learning for disciplinary classification, and propose a new academic knowledge graph scheme for entity extraction, relation classification and ontology management in accordance with interdisciplinary researches. Based on Covidia, we also establish knowledge discovery benchmarks for finding COVID-19 research communities and predicting potential links.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2304.07242",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.07242, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "273345434",
+      "paperId": "b90624a622552fad9188d028b04d175966914fd2",
+      "title": "Scito2M: A 2 Million, 30-Year Cross-disciplinary Dataset for Temporal Scientometric Analysis",
+      "abstract": "Understanding the creation, evolution, and dissemination of scientific knowledge is crucial for bridging diverse subject areas and addressing complex global challenges such as pandemics, climate change, and ethical AI. Scientometrics, the quantitative and qualitative study of scientific literature, provides valuable insights into these processes. We introduce SciEvo, a longitudinal scientometric dataset with over two million academic publications, providing comprehensive contents information and citation graphs to support cross-disciplinary analyses. SciEvo is easy to use and available across platforms, including GitHub, Kaggle, and HuggingFace. Using SciEvo, we conduct a temporal study spanning over 30 years to explore key questions in scientometrics: the evolution of academic terminology, citation patterns, and interdisciplinary knowledge exchange. Our findings reveal critical insights, such as disparities in epistemic cultures, knowledge production modes, and citation practices. For example, rapidly developing, application-driven fields like LLMs exhibit significantly shorter citation age (2.48 years) compared to traditional theoretical disciplines like oral history (9.71 years). Our data and analytic tools can be accessed at https://github.com/Ahren09/SciEvo.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.09510, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "245148333",
+      "paperId": "83febc260f9440faabc812b8c41b9177e0d491b5",
+      "title": "Bridging the Gap Between Science and Practice: Research Collaboration and the Perception of Research Findings",
+      "abstract": "Research collaboration promises a useful approach to bridging the gap between research and practice and thus promoting evidence-informed education. This study examines whether information on research collaboration can influence the reception of research knowledge. We assume that the composition of experts from the field and scientists in a research team sends out signals that influence trust in as well as the relevance and applicability of the finding. In a survey experiment with practitioners from the field of adult education the influence of different research team compositions around an identical finding is tested. The results show overall high trust, relevance and applicability ratings with regard to the finding, regardless of the composition of the research team. We discuss the potential importance of additional information about research collaborations for effective knowledge translation and point out the need for more empirical research.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.3389/fpsyg.2021.790451",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8716391, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "258842318",
+      "paperId": "5600fad7c5e7b8482e5fe7093c47d538d5192c50",
+      "title": "Common Interests Without Common Expertise: Reflections on Early-career Experiences in Cross-disciplinary Research.",
+      "abstract": "Cross-disciplinary research enables us to tackle complex problems that require expertise from different fields. Such collaborations involve researchers who have different perspectives, communication styles, and knowledge bases, and can produce results far greater than the sum of their parts. However, in an era of increasing scientific specialization, there exist many barriers for students and early career researchers (ECRs) interested in training in and undertaking interdisciplinary research endeavors. This perspective examines the challenges that students and ECRs perceive and experience in cross-disciplinary work and proposes pathways to create more inclusive and welcoming research environments. This work emerges from a National Science Foundation (NSF)-funded workshop held during the Society for Integrative and Comparative Biology (SICB) Annual Meeting in January 2023 in Austin, TX. The workshop brought together seasoned interdisciplinary scientists with undergraduate and graduate students to identify and discuss perceived challenges through small group discussions and experience sharing. Through summarizing a range of student concerns about embarking on careers as interdisciplinary scientists and identifying ways to dismantle institutional and lab management-level barriers, we aim to promote an inclusive and collaborative problem-solving environment for scientists of all experience levels.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1093/icb/icad035?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1093/icb/icad035, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "278526365",
+      "paperId": "4570d1d2d9b8fad121c15c0a4b90cd2324387e10",
+      "title": "Bridging Expertise: Doctor Recommendations for Cross-Disciplinary Collaborations in Online Medical Consultations",
+      "abstract": "Online Medical Consultations (OMCs) are increasingly prevalent in Online Healthcare Communities (OHCs), with a considerable focus on doctor recommendations. However, existing research has predominantly centered on recommending individual specialized doctors, neglecting the exploration of more reliable interdisciplinary options for collaborative consultations. This paper introduces an innovative framework for interdisciplinary doctor recommendations for collaborative work in OMC scenarios, comprising two modules: one for calculating expertise and another for collaborative computing. Leveraging the medical knowledge graph, the former employs an expertise encoder to derive specialty embeddings for patient queries, doctor profiles, and historical consultations. The latter builds a collaborative circle for each doctor based on three dimensions: scientific citation, academic collaboration, and spatiotemporal proximity. This circle analysis delves into the potential for cooperation between doctors, aiming to identify optimal combinations. Experimental results on two real datasets demonstrate the superior performance of our proposed model compared to state-of-the-art methods. Ablation studies highlight the significant contribution of the three social network dimensions and their interactions to collaborative computing outcomes. Our model exhibits robustness across different parameter settings, as demonstrated through experiments. The study's results empower practitioners to develop a portfolio of recommendations, enhancing the effectiveness of cooperative consultations for complex diseases requiring multidisciplinary collaboration.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3710940?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3710940, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "280068198",
+      "paperId": "3e48ea19ecee803d446b7eb169b5730c34734323",
+      "title": "Roadmap for using large language models (LLMs) to accelerate cross-disciplinary research with an example from computational biology",
+      "abstract": "Large language models (LLMs) are powerful artificial intelligence (AI) tools transforming how research is conducted. However, their use in research has been met with skepticism, due to concerns about hallucinations, biases and potential harms to research. These emphasize the importance of clearly understanding the strengths and weaknesses of LLMs to ensure their effective and responsible use. Here, we present a roadmap for integrating LLMs into cross-disciplinary research, where effective communication, knowledge transfer and collaboration across diverse fields are essential but often challenging. We examine the capabilities and limitations of LLMs and provide a detailed computational biology case study (on modeling HIV rebound dynamics) demonstrating how iterative interactions with an LLM (ChatGPT) can facilitate interdisciplinary collaboration and research. We argue that LLMs are best used as augmentative tools within a human-in-the-loop framework. Looking forward, we envisage that the responsible use of LLMs will enhance innovative cross-disciplinary research and substantially accelerate scientific discoveries.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": "CCBYNCSA",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.03722, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "273072813",
+      "paperId": "5f9d1035b0eac7bf6348aef6338d29bddec2bb6a",
+      "title": "Research on the Application of Knowledge Graph in the Training of Graduate Students in Cross-Disciplinary Contexts",
+      "abstract": "With the rapid development of science and technology and the diversification of social needs, cross-discipline has become an important trend in academic research and talent training today. As an important source of research and innovation, the quality of graduate students' training is of key significance in promoting the development of the discipline and solving complex real-world problems. Knowledge graph, as an effective knowledge representation and management tool, provides new ideas and methods for the training of graduate students in cross-disciplinary contexts. This paper aims to explore the application of knowledge graph in the training of graduate students in the context of cross-disciplines. By analyzing its advantages and challenges, it proposes corresponding strategies and suggestions to improve the quality of training and innovation ability of graduate students.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3687311.3687383?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3687311.3687383, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "281995561",
+      "paperId": "ba4539bbe53d80cc894b80ae4bcd912df2366a19",
+      "title": "Bridging Disciplinary Gaps in Climate Research through Programming Accessibility and Interdisciplinary Collaboration",
+      "abstract": "Climate change research relies on complex computational tools to model environmental processes, analyse large datasets, and inform policy. Current scientific computing practices pose major barriers to entry, particularly for interdisciplinary researchers and those in low and middle-income countries (LMICs). Challenges include steep learning curves, limited access to expert support, and difficulties with legacy or under-documented software. Drawing on real-world experiences, we identify recurring obstacles in the usability, accessibility, and sustainability of scientific software. Our analysis highlights that current approaches to scientific software disadvantage interdisciplinary and LMIC researchers. We propose specific mechanisms to address these inequities: improved documentation, domain-aware training, automation for diverse hardware environments, domain-specific languages and hybrid support communities. These measures should be integrated into grant funding requirements to ensure sustainability beyond initial project periods, transforming scientific software from short-lived outputs into accessible research infrastructure. By reimagining scientific programming as a shared public good, we can lower barriers to entry and foster a more inclusive, equitable climate research ecosystem.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3759536.3763804?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3759536.3763804, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "269137150",
+      "paperId": "97fb717ac43c5438989791236e1a9a94275ec087",
+      "title": "Leveraging Multi-AI Agents for Cross-Domain Knowledge Discovery",
+      "abstract": "In the rapidly evolving field of artificial intelligence, the ability to harness and integrate knowledge across various domains stands as a paramount challenge and opportunity. This study introduces a novel approach to cross-domain knowledge discovery through the deployment of multi-AI agents, each specialized in distinct knowledge domains. These AI agents, designed to function as domain-specific experts, collaborate in a unified framework to synthesize and provide comprehensive insights that transcend the limitations of single-domain expertise. By facilitating seamless interaction among these agents, our platform aims to leverage the unique strengths and perspectives of each, thereby enhancing the process of knowledge discovery and decision-making. We present a comparative analysis of the different multi-agent workflow scenarios evaluating their performance in terms of efficiency, accuracy, and the breadth of knowledge integration. Through a series of experiments involving complex, interdisciplinary queries, our findings demonstrate the superior capability of domain specific multi-AI agent system in identifying and bridging knowledge gaps. This research not only underscores the significance of collaborative AI in driving innovation but also sets the stage for future advancements in AI-driven, cross-disciplinary research and application. Our methods were evaluated on a small pilot data and it showed a trend we expected, if we increase the amount of data we custom train the agents, the trend is expected to be more smooth.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.08511, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [1] and [5] use knowledge graphs for domain-specific tasks (COVID-19 research, doctor recommendations), and [9] uses multi-AI agents for discovery, the proposed system uniquely integrates the specific tool \"Bridger\" with a cross-disciplinary knowledge graph to actively map connections and highlight collaborations. Furthermore, its evaluation through a longitudinal study measuring impact on interdisciplinary project generation is a distinct methodological contribution not found in the related works, which focus on analysis, classification, or theoretical frameworks rather than this type of applied, outcome-based assessment."
+}

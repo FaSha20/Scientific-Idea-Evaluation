@@ -1,0 +1,137 @@
+{
+  "idea": "Create a paper recommendation system that uses **representation alignment** to **improve paper recommendation relevance**. By aligning the representations of recommended papers with those of the user's previously collected papers, the system ensures that new recommendations are contextually relevant and easily understandable. This approach helps bridge the gap between new and existing research, making it easier for scholars to identify valuable papers. The system's effectiveness can be validated through a **performance comparison across datasets**, demonstrating its capability to deliver more contextually aligned and relevant recommendations.",
+  "papers": [
+    {
+      "corpusId": "277193818",
+      "paperId": "88bd41850a54c95e4b35a58f3f11ea4053a33bd2",
+      "title": "ERS: An Explainable Research Paper Recommendation System for User-Centric Discovery with LIME",
+      "abstract": "In the era of growing academic research, the challenge of efficiently discovering relevant and valuable papers persists, exacerbated by the ever-growing volume of publications. Traditional recommendation systems, while offering assistance, often lack transparency, leaving users in the dark about the rationale behind suggestions. This research proposes an Explainable Research Paper Recommendation System (ERS) that leverages the Locally Interpretable Model-agnostic Explanations (LIME) algorithm. Our ERS personalizes recommendations by analyzing user profiles, research interests, and citation history. Uniquely, ERS offers transparent explanations for each recommendation, utilizing LIME to highlight the key factors influencing each suggested paper. This fosters user trust and empowers researchers with a deeper understanding of the recommendation process. Furthermore, the paper explores the potential of ERS to enhance academic collaboration, knowledge-sharing, and scalability, while contributing to the advancement of Explainable AI research. Ultimately, by delivering a positive user experience through relevant recommendations and clear explanations, such as systems can empower researchers to navigate the vast ocean of academic literature.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/GCAT62922.2024.10923860?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/GCAT62922.2024.10923860, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "273314659",
+      "paperId": "46075ffa075255251500821f39f815dc30e9f861",
+      "title": "AUTHOR-CENTRIC SCIENTIFIC PAPER RECOMMENDER SYSTEM TO IMPROVE CONTENT-BASED FILTERING APPROACH",
+      "abstract": "Scholarly publications on the web are rapidly expanding, making it difficult for scholars to identify relevant study materials. Information overload makes it harder to find important material, especially for new researchers. Scholarly recommender systems solve this issue by employing recommendation techniques to assist researchers in locating appropriate literature based on their interests. Existing systems frequently rely on user profiles and public and non-public metadata, which leads to the persistent problem in scholarly recommendations called cold start. To deal with the challenges of cold start in scholarly-based recommender systems, this research suggests an improved Content-Based Filtering (CBF) approach that takes advantage of publicly available metadata, specifically the author(s) feature. The approach incorporated author(s) features into a scholarly recommender system to serve as a basis and key component for alleviating \"A New Paper Cold Start Problem.\" The proposed approach implements the feature vectors of the metadata using the Count Vectorizer and similarity computation was performed using the Cosine Similarity formula.\"\u00a0 An experiment using a publicly available dataset shows that the suggested method surpasses the approaches previously proposed by other researchers regarding recommendation accuracy and relevancy, making it a dependable and efficient instrument for scholarly recommendation. The result also shows the effectiveness of the author(s) feature in tackling new papers in scholarly recommendation systems.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.15282/ijsecs.10.1.2024.4.0122",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.15282/ijsecs.10.1.2024.4.0122?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.15282/ijsecs.10.1.2024.4.0122, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "221785064",
+      "paperId": "9485054d936cfb51bdcaaf3395d2a2f53b1b212f",
+      "title": "Are We Evaluating Rigorously? Benchmarking Recommendation for Reproducible Evaluation and Fair Comparison",
+      "abstract": "With tremendous amount of recommendation algorithms proposed every year, one critical issue has attracted a considerable amount of attention: there are no effective benchmarks for evaluation, which leads to two major concerns, i.e., unreproducible evaluation and unfair comparison. This paper aims to conduct rigorous (i.e., reproducible and fair) evaluation for implicit-feedback based top-N recommendation algorithms. We first systematically review 85 recommendation papers published at eight top-tier conferences (e.g., RecSys, SIGIR) to summarize important evaluation factors, e.g., data splitting and parameter tuning strategies, etc. Through a holistic empirical study, the impacts of different factors on recommendation performance are then analyzed in-depth. Following that, we create benchmarks with standardized procedures and provide the performance of seven well-tuned state-of-the-arts across six metrics on six widely-used datasets as a reference for later study. Additionally, we release a user-friendly Python toolkit, which differs from existing ones in addressing the broad scope of rigorous evaluation for recommendation. Overall, our work sheds light on the issues in recommendation evaluation and lays the foundation for further investigation. Our code and datasets are available at GitHub (https://github.com/AmazingDD/daisyRec).",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3383313.3412489?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3383313.3412489, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "274965468",
+      "paperId": "87bcf0e0139209d33f2339f49f01058e1938b7cd",
+      "title": "Building an Explainable Graph-based Biomedical Paper Recommendation System (Technical Report)",
+      "abstract": "Digital libraries provide different access paths, allowing users to explore their collections. For instance, paper recommendation suggests literature similar to some selected paper. Their implementation is often cost-intensive, especially if neural methods are applied. Additionally, it is hard for users to understand or guess why a recommendation should be relevant for them. That is why we tackled the problem from a different perspective. We propose XGPRec, a graph-based and thus explainable method which we integrate into our existing graph-based biomedical discovery system. Moreover, we show that XGPRec (1) can, in terms of computational costs, manage a real digital library collection with 37M documents from the biomedical domain, (2) performs well on established test collections and concept-centric information needs, and (3) generates explanations that proved to be beneficial in a preliminary user study. We share our code so that user libraries can build upon XGPRec.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2412.15229, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "232336430",
+      "paperId": "42d589049e65b550520e5e080a92f91e8816ec86",
+      "title": "Semantic Recommendation System for Bilingual Corpus of Academic Papers",
+      "abstract": "We tested four methods of making document representations cross-lingual for the task of semantic search for the similar papers based on the corpus of papers from three Russian conferences on NLP: Dialogue, AIST and AINL. The pipeline consisted of three stages: preprocessing, word-by-word vectorisation using models obtained with various methods to map vectors from two independent vector spaces to a common one, and search for the most similar papers based on the cosine similarity of text vectors. The four methods used can be grouped into two approaches: 1) aligning two pretrained monolingual word embedding models with a bilingual dictionary on our own (for example, with the VecMap algorithm) and 2) using pre-aligned cross-lingual word embedding models (MUSE). To find out, which approach brings more benefit to the task, we conducted a manual evaluation of the results and calculated the average precision of recommendations for all the methods mentioned above. MUSE turned out to have the highest search relevance, but the other methods produced more recommendations in a language other than the one of the target paper.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7988405, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "264145809",
+      "paperId": "2aead9eb64ff304ff2580321d4710808a91ea3f7",
+      "title": "Collaborative Semantic Alignment in Recommendation Systems",
+      "abstract": "Traditional recommender systems primarily leverage identity-based (ID) representations for users and items, while the advent of pre-trained language models (PLMs) has introduced rich semantic modeling of item descriptions. However, PLMs often overlook the vital collaborative filtering signals, leading to challenges in merging collaborative and semantic representation spaces and fine-tuning semantic representations for better alignment with warm-start conditions. Our work introduces CARec, a cutting-edge model that integrates collaborative filtering with semantic representations, ensuring the alignment of these representations within the semantic space while retaining key semantics. Our experiments across four real-world datasets show significant performance improvements. CARec's collaborative alignment approach also extends its applicability to cold-start scenarios, where it demonstrates notable enhancements in recommendation accuracy. The code will be available upon paper acceptance.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.09400, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "278032949",
+      "paperId": "86a9c26b48c754694fb9132063c7e4a04c010a54",
+      "title": "IRA: Adaptive Interest-aware Representation and Alignment for Personalized Multi-interest Retrieval",
+      "abstract": "Online community platforms require dynamic personalized retrieval and recommendation that can continuously adapt to evolving user interests and new documents. However, optimizing models to handle such changes in real-time remains a major challenge in large-scale industrial settings. To address this, we propose the Interest-aware Representation and Alignment (IRA) framework, an efficient and scalable approach that dynamically adapts to new interactions through a cumulative structure. IRA leverages two key mechanisms: (1) Interest Units that capture diverse user interests as contextual texts, while reinforcing or fading over time through cumulative updates, and (2) a retrieval process that measures the relevance between Interest Units and documents based solely on semantic relationships, eliminating dependence on click signals to mitigate temporal biases. By integrating cumulative Interest Unit updates with the retrieval process, IRA continuously adapts to evolving user preferences, ensuring robust and fine-grained personalization without being constrained by past training distributions. We validate the effectiveness of IRA through extensive experiments on real-world datasets, including its deployment in the Home Section of NAVER's CAFE, South Korea's leading community platform.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.17529, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "273498545",
+      "paperId": "af808b67d203fe842c8de29830c79a65312dc23d",
+      "title": "Collaborative Alignment for Recommendation",
+      "abstract": "Traditional recommender systems have primarily relied on identity representations (IDs) to model users and items. Recently, the integration of pre-trained language models (PLMs) has enhanced the capability to capture semantic descriptions of items. However, while PLMs excel in few-shot, zero-shot, and unified modeling scenarios, they often overlook the crucial signals from collaborative filtering (CF), resulting in suboptimal performance when sufficient training data is available. To effectively combine semantic representations with the CF signal and enhance recommender system performance in both warm and cold settings, two major challenges must be addressed: (1) bridging the gap between semantic and collaborative representation spaces, and (2) refining while preserving the integrity of semantic representations. In this paper, we introduce CARec, a novel model that adeptly integrates collaborative filtering signals with semantic representations, ensuring alignment within the semantic space while maintaining essential semantics. We present experimental results from four real-world datasets, which demonstrate significant improvements. By leveraging collaborative alignment, CARec also shows remarkable effectiveness in cold-start scenarios, achieving notable enhancements in recommendation performance. The code is available at https://github.com/ChenMetanoia/CARec **REMOVE 2nd URL**://github.com/ChenMetanoia/CARec.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3627673.3679535?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3627673.3679535, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "280407791",
+      "paperId": "4639b0d7996663945b4a73fd8e70316b409b3477",
+      "title": "A Streamlit-Based Interactive Framework for Exploratory Data Analysis, Model Building, Intelligent Recommendations, and Real-Time PubMed Article Search",
+      "abstract": "The task of interpreting and applying medical journal citation data is to be able to explore big data and find meaning while serving relevant advice in real time. To this end, the present study devises an interactive framework based on Streamlit providing exploratory data analysis (EDA), machine learning modeling, a recommendation system, and on a fly article search. This forms a structuring tool of comprehensive analysis through visualizations like word clouds, co-authorship matrice and top authors. It applies a Logistic Regression model trained on the textual data to assess the sentiment and uses cosine similarity + TF-IDF vectorization to create intelligent journal suggestions. Users can ingest real-time PubMed articles using a dedicated module using specific filters such as title keywords and publication year. It shows how these interactive data-driven applications can scale and become usable, bridging the gap between advanced analytical capabilities and making research more accessible via real-world datasets.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICIRCA65293.2025.11089587?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICIRCA65293.2025.11089587, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "261031055",
+      "paperId": "a625462cda646aafa06d4fb6cd69ac48debce978",
+      "title": "Graph-based Alignment and Uniformity for Recommendation",
+      "abstract": "Collaborative filtering-based recommender systems (RecSys) rely on learning representations for users and items to predict preferences accurately. Representation learning on the hypersphere is a promising approach due to its desirable properties, such as alignment and uniformity. However, the sparsity issue arises when it encounters RecSys. To address this issue, we propose a novel approach, graph-based alignment and uniformity (GraphAU), that explicitly considers high-order connectivities in the user-item bipartite graph. GraphAU aligns the user/item embedding to the dense vector representations of high-order neighbors using a neighborhood aggregator, eliminating the need to compute the burdensome alignment to high-order neighborhoods individually. To address the discrepancy in alignment losses, GraphAU includes a layer-wise alignment pooling module to integrate alignment losses layer-wise. Experiments on four datasets show that GraphAU significantly alleviates the sparsity issue and achieves state-of-the-art performance. We open-source GraphAU at https://github.com/YangLiangwei/GraphAU.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2308.09292",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2308.09292, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while paper [5] and [7] introduce \"collaborative alignment\" to bridge semantic and collaborative filtering spaces, they do not explicitly focus on aligning the representations of recommended papers with a user's existing collection to improve contextual relevance. Papers [0], [1], [3], and [4] propose various recommendation methods but do not center their approach on this specific representation alignment mechanism. The proposed system's core methodology of ensuring new recommendations are contextually aligned with a user's prior papers through representation alignment is a distinct and focused contribution not directly presented in the related works."
+}

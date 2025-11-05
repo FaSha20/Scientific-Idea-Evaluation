@@ -1,0 +1,98 @@
+{
+  "idea": "Develop a system that uses **<b style=\"background-color:#FFFACD;\">natural language processing with linked data</b>** to create enriched, interconnected profiles of scientists based on their publications and inferred research themes. This system would aim **<b style=\"background-color:#F0FFF0;\">to boost scientific innovation</b>** by making it easier to identify and access diverse, high-quality scientific contributions across different languages and domains. **<b style=\"background-color:#E6E6FA;\">Performance evaluation of annotation approach</b>** would be conducted to ensure the system effectively enhances the discoverability and accessibility of novel research work, fostering cross-disciplinary innovation and collaboration.",
+  "papers": [
+    {
+      "corpusId": "4626023",
+      "paperId": "1cefc19637a0b3eb0e2d55e4e90e37c2fba9a2a0",
+      "title": "A survey on annotation tools for the biomedical literature",
+      "abstract": "New approaches to biomedical text mining crucially depend on the existence of comprehensive annotated corpora. Such corpora, commonly called gold standards, are important for learning patterns or models during the training phase, for evaluating and comparing the performance of algorithms and also for better understanding the information sought for by means of examples. Gold standards depend on human understanding and manual annotation of natural language text. This process is very time-consuming and expensive because it requires high intellectual effort from domain experts. Accordingly, the lack of gold standards is considered as one of the main bottlenecks for developing novel text mining methods. This situation led the development of tools that support humans in annotating texts. Such tools should be intuitive to use, should support a range of different input formats, should include visualization of annotated texts and should generate an easy-to-parse output format. Today, a range of tools which implement some of these functionalities are available. In this survey, we present a comprehensive survey of tools for supporting annotation of biomedical texts. Altogether, we considered almost 30 tools, 13 of which were selected for an in-depth comparison. The comparison was performed using predefined criteria and was accompanied by hands-on experiences whenever possible. Our survey shows that current tools can support many of the tasks in biomedical text annotation in a satisfying manner, but also that no tool can be considered as a true comprehensive solution.",
+      "openAccessPdf": {
+        "url": "https://academic.oup.com/bib/article-pdf/15/2/327/555100/bbs084.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1093/bib/bbs084?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1093/bib/bbs084, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "252412382",
+      "paperId": "8aba309b98b842b8437dc3dceaa27ea294aeee67",
+      "title": "Editorial of the Special Issue on Latest Advancements in Linguistic Linked Data",
+      "abstract": "Since the inception of the Open Linguistics Working Group in 2010, there have been numerous efforts in transforming language resources into Linked Data. The research field of Linguistic Linked Data (LLD) has gained in importance, visibility and impact, with the Linguistic Linked Open Data (LLOD) cloud gathering nowadays over 200 resources. With this increasing growth, new challenges have emerged concerning particular domain and task applications, quality dimensions, and linguistic features to take into account. This special issue aims to review and summarize the progress and status of LLD research in recent years, as well as to offer an understanding of the challenges ahead of the field for the years to come. The papers in this issue indicate that there are still aspects to address for a wider community adoption of LLD, as well as a lack of resources for specific tasks and (interdisciplinary) domains. Likewise, the integration of LLD resources into Natural Language Processing (NLP) architectures and the search for long-term infrastructure solutions to host LLD resources continue to be essential points to which to attend in the foreseeable future of the research line.",
+      "openAccessPdf": {
+        "url": "https://content.iospress.com:443/download/semantic-web/sw223251?id=semantic-web%2Fsw223251",
+        "status": "HYBRID",
+        "license": "unspecified-oa",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3233/sw-223251?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3233/sw-223251, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "251971527",
+      "paperId": "d4fb84e7ae4fc4ceb8368e068387ea0742e9f838",
+      "title": "Paving the way for enriched metadata of linguistic linked data",
+      "abstract": "The need for reusable, interoperable, and interlinked linguistic resources in Natural Language Processing downstream tasks has been proved by the increasing efforts to develop standards and metadata suitable to represent several layers of information. Nevertheless, despite these efforts, the achievement of full compatibility for metadata in linguistic resource production is still far from being reached. Access to resources observing these standards is hindered either by (i)\u00a0lack of or incomplete information, (ii)\u00a0inconsistent ways of coding their metadata, and (iii)\u00a0lack of maintenance. In this paper, we offer a quantitative and qualitative analysis of descriptive metadata and resources availability of two main metadata repositories: LOD Cloud and Annohub. Furthermore, we introduce a metadata enrichment, which aims at improving resource information, and a metadata alignment to META-SHARE ontology, suitable for easing the accessibility and interoperability of such resources.",
+      "openAccessPdf": {
+        "url": "https://content.iospress.com:443/download/semantic-web/sw222994?id=semantic-web%2Fsw222994",
+        "status": "HYBRID",
+        "license": "unspecified-oa",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3233/sw-222994?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3233/sw-222994, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "67411560",
+      "paperId": "eaaa2afa2871736b3005bc10d5579e00a7b702df",
+      "title": "trackr: A Framework for Enhancing Discoverability and Reproducibility of Data Visualizations and Other Artifacts in R",
+      "abstract": "Abstract Research is an incremental, iterative process, with new results relying and building upon previous ones. Scientists need to find, retrieve, understand, and verify results to confidently extend them, even when the results are their own. We present the trackr framework for organizing, automatically annotating, discovering, and retrieving results. We identify sources of automatically extractable metadata for computational results, and we define an extensible system for organizing, annotating, and searching for results based on these and other metadata. We present an open-source implementation of these concepts for plots, computational artifacts, and woven dynamic reports generated in the R statistical computing language. Supplementary materials for this article are available online.",
+      "openAccessPdf": {
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/10618600.2019.1585259?needAccess=true",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1706.04440, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "243911693",
+      "paperId": "1d8d9cf9e6b5cf5cc917ee5796a029d71a38c807",
+      "title": "Covid-on-the-Web: Exploring the COVID-19 scientific literature through visualization of linked data from entity and argument mining",
+      "abstract": "Abstract The unprecedented mobilization of scientists caused by the COVID-19 pandemic has generated an enormous number of scholarly articles that are impossible for a human being to keep track of and explore without appropriate tool support. In this context, we created the Covid-on-the-Web project, which aims to assist the accessing, querying, and sense-making of COVID-19-related literature by combining efforts from the semantic web, natural language processing, and visualization fields. In particular, in this paper we present an RDF data set (a linked version of the \u201cCOVID-19 Open Research Dataset\u201d (CORD-19), enriched via entity linking and argument mining) and the \u201cLinked Data Visualizer\u201d (LDViz), which assists the querying and visual exploration of the referred data set. The LDViz tool assists in the exploration of different views of the data by combining a querying management interface, which enables the definition of meaningful subsets of data through SPARQL queries, and a visualization interface based on a set of six visualization techniques integrated in a chained visualization concept, which also supports the tracking of provenance information. We demonstrate the potential of our approach to assist biomedical researchers in solving domain-related tasks, as well as to perform exploratory analyses through use case scenarios.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1162/qss_a_00164",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1162/qss_a_00164?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1162/qss_a_00164, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "69664682",
+      "paperId": "5a60c25bfda00765732b438ae3adf74c85388a3c",
+      "title": "A linked open data framework to enhance the discoverability and impact of culture heritage",
+      "abstract": "Cultural heritage institutions have recently begun to consider the benefits of sharing their collections using linked open data to disseminate and enrich their metadata. As datasets become very large, challenges appear, such as ingestion, management, querying and enrichment. Furthermore, each institution has particular features related to important aspects such as vocabularies and interoperability, which make it difficult to generalise this process and provide one-for-all solutions. In order to improve the user experience as regards information retrieval systems, researchers have identified that further refinements are required for the recognition and extraction of implicit relationships expressed in natural language. We introduce a framework for the enrichment and disambiguation of locations in text using open knowledge bases such as Wikidata and GeoNames. The framework has been successfully used to publish a dataset based on information from the Biblioteca Virtual Miguel de Cervantes, thus illustrating how semantic enrichment can help information retrieval. The methods applied in order to automate the enrichment process, which build upon open source software components, are described herein.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/0165551518812658?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/0165551518812658, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "237154598",
+      "paperId": "2845332654055e0fbaf3775d23dfc6e48267bf6b",
+      "title": "Exploring annotations for musical pattern discovery gathered with digital annotation tools",
+      "abstract": "The study of inter-annotator agreement in musical pattern annotations has gained increased attention over the past few years. While expert annotations are often taken as the reference for evaluating pattern discovery algorithms, relying on just one reference is not usually sufficient to capture the complex musical relations between patterns. In this paper, we address the potential of digital annotation tools to enable large-scale annotations of musical patterns, by comparing datasets gathered with two recently developed digital tools. We investigate the influence of the tools and different annotator backgrounds on the annotation process by performing inter-annotator agreement analysis and feature-based analysis on the annotated patterns. We discuss implications for further adaptation of annotation tools, and the potential for deriving reference data from such rich annotation datasets for the evaluation of automatic pattern discovery algorithms in the future.",
+      "openAccessPdf": {
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/17459737.2021.1943026?needAccess=true",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/17459737.2021.1943026?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/17459737.2021.1943026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while [1] and [2] discuss the integration of NLP with Linked Data for linguistic resources, and [4] applies a similar approach to explore a specific corpus (COVID-19), the proposed system uniquely combines these concepts to create enriched, interconnected profiles of scientists with the explicit, overarching goal of boosting scientific innovation and cross-disciplinary collaboration. This specific application for profiling researchers and enhancing the discoverability of their work across languages and domains is not addressed in the provided papers. The performance evaluation of the annotation approach further differentiates it from the survey in [0]."
+}

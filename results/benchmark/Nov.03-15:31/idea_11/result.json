@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a **context-aware preference alignment system** for LLMs designed **to align language models with user preferences** by adapting the **social force model with human feedback** mechanism. This system will collect and analyze user feedback in real-time, where each interaction adjusts the LLM's output dynamically to better match individual preferences. The system will be evaluated using a **simulator sickness questionnaire** to assess user comfort and satisfaction over prolonged use, ensuring the adjustments lead to a seamless and pleasant user experience.",
+  "papers": [
+    {
+      "corpusId": "11524406",
+      "paperId": "79a3cdcecc9176fb6ecdd1ea41ad8b4f60040531",
+      "title": "Robot companion: A social-force based approach with human awareness-navigation in crowded environments",
+      "abstract": "Robots accompanying humans is one of the core capacities every service robot deployed in urban settings should have. We present a novel robot companion approach based on the so-called Social Force Model (SFM). A new model of robot-person interaction is obtained using the SFM which is suited for our robots Tibi and Dabo. Additionally, we propose an interactive scheme for robot's human-awareness navigation using the SFM and prediction information. Moreover, we present a new metric to evaluate the robot companion performance based on vital spaces and comfortableness criteria. Also, a multimodal human feedback is proposed to enhance the behavior of the system. The validation of the model is accomplished throughout an extensive set of simulations and real-life experiments.",
+      "openAccessPdf": {
+        "url": "https://upcommons.upc.edu/bitstream/2117/24954/1/1458-Robot-Companion_-A-Social-Force-based-approach-with-Human-Awareness-Navigation-in-Crowded-Environments.pdf",
+        "status": "GREEN",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IROS.2013.6696576?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IROS.2013.6696576, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "258377669",
+      "paperId": "e4bf034670934c6b99bcc8dfcee75e9f5701c3fe",
+      "title": "LLMs to the Moon? Reddit Market Sentiment Analysis with Large Language Models",
+      "abstract": "Market sentiment analysis on social media content requires knowledge of both financial markets and social media jargon, which makes it a challenging task for human raters. The resulting lack of high-quality labeled data stands in the way of conventional supervised learning methods. In this work, we conduct a case study approaching this problem with semi-supervised learning using a large language model (LLM). We select Reddit as the target social media platform due to its broad coverage of topics and content types. Our pipeline first generates weak financial sentiment labels for Reddit posts with an LLM and then uses that data to train a small model that can be served in production. We find that prompting the LLM to produce Chain-of-Thought summaries and forcing it through several reasoning paths helps generate more stable and accurate labels, while training the student model using a regression loss further improves distillation quality. With only a handful of prompts, the final model performs on par with existing supervised models. Though production applications of our model are limited by ethical considerations, the model\u2019s competitive performance points to the great potential of using LLMs for tasks that otherwise require skill-intensive annotation.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3543873.3587605?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3543873.3587605, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "274432040",
+      "paperId": "4d188a782bab4dfa5a4c2e736f8b4387983cfcc7",
+      "title": "Assessing the Adherence of ChatGPT Chatbots to Public Health Guidelines for Smoking Cessation: Content Analysis",
+      "abstract": "Background Large language model (LLM) artificial intelligence chatbots using generative language can offer smoking cessation information and advice. However, little is known about the reliability of the information provided to users. Objective This study aims to examine whether 3 ChatGPT chatbots\u2014the World Health Organization\u2019s Sarah, BeFreeGPT, and BasicGPT\u2014provide reliable information on how to quit smoking. Methods A list of quit smoking queries was generated from frequent quit smoking searches on Google related to \u201chow to quit smoking\u201d (n=12). Each query was given to each chatbot, and responses were analyzed for their adherence to an index developed from the US Preventive Services Task Force public health guidelines for quitting smoking and counseling principles. Responses were independently coded by 2 reviewers, and differences were resolved by a third coder. Results Across chatbots and queries, on average, chatbot responses were rated as being adherent to 57.1% of the items on the adherence index. Sarah\u2019s adherence (72.2%) was significantly higher than BeFreeGPT (50%) and BasicGPT (47.8%; P<.001). The majority of chatbot responses had clear language (97.3%) and included a recommendation to seek out professional counseling (80.3%). About half of the responses included the recommendation to consider using nicotine replacement therapy (52.7%), the recommendation to seek out social support from friends and family (55.6%), and information on how to deal with cravings when quitting smoking (44.4%). The least common was information about considering the use of non\u2013nicotine replacement therapy prescription drugs (14.1%). Finally, some types of misinformation were present in 22% of responses. Specific queries that were most challenging for the chatbots included queries on \u201chow to quit smoking cold turkey,\u201d \u201c...with vapes,\u201d \u201c...with gummies,\u201d \u201c...with a necklace,\u201d and \u201c...with hypnosis.\u201d All chatbots showed resilience to adversarial attacks that were intended to derail the conversation. Conclusions LLM chatbots varied in their adherence to quit-smoking guidelines and counseling principles. While chatbots reliably provided some types of information, they omitted other types, as well as occasionally provided misinformation, especially for queries about less evidence-based methods of quitting. LLM chatbot instructions can be revised to compensate for these weaknesses.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11826940, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "271105196",
+      "paperId": "1b6c0524d0494cec6fd7d5e11d0988a213a5d9a8",
+      "title": "Emerging tensions around learning with LLM-based chatbots",
+      "abstract": "This paper investigates the tensions introduced by the introduction of large language model (LLM)-based chatbots in higher education, particularly within a distance university that embraces a networked learning approach. LLM-based chatbots such as ChatGPT are applications that simulate conversations with humans, powered by AI-trained large language models. The study is grounded in a socio-material perspective, considering the digital as inherently intertwined with social, material, and broader contextual factors. Utilising cultural-historical activity theory (CHAT) as a framework, the research examines the changing human-technology relationship and the emerging tensions within the learning activity system.A survey conducted in Spring 2023 at OnlineUni (name changed) revealed that while students appreciate the immediate, personalised responses from LLM-based chatbots, there is significant distrust in the output, and they raised concerns about the quality of learning and the value of their diplomas. Teachers share these concerns and question the evolving roles and responsibilities in education due to such chatbots. The survey, which included responses from 584 students and 171 teachers, highlighted the use of LLM-based chatbots for various purposes, such as obtaining quick answers to generating content, and underscored the need for support in integrating them into learning and professional activities.The CHAT framework allows for an analysis of the activity system, identifying tensions in tool mediation, division of labour, and rules. Students are grappling with the balance between human and AI contributions to learning, the potential for chatbots to undermine the learning process, and the need for clear guidelines on using these technologies. The paper discusses the implications of these tensions on the learning objectives, the role of the community, and the division of labour within the educational setting.The findings suggest that the introduction of LLM-based chatbots is forcing a re-evaluation of what should be taught and how learning could be facilitated. There is a call for critical AI literacy and a better understanding of the redefinition of the division of labour between students, AI, and the community. The study highlights the necessity for collaborative rule-making to navigate the complexities of integrating LLM-based chatbots into higher education, ensuring fairness and accessibility while maintaining the quality of learning.In conclusion, the paper emphasises the need for ongoing research to understand the evolving dynamics of human and non-human actors in the learning process. It calls for a closer examination of the interactions within the learning activity system, particularly the instrumental genesis of student-tool relationships, to inform the development of pedagogical strategies that leverage the capabilities of LLM-based chatbots without compromising the collaborative values of education.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.54337/nlc.v14i1.8084?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.54337/nlc.v14i1.8084, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "254974468",
+      "paperId": "52136f813243ac3de8e277906112a41590a376d4",
+      "title": "What do LLMs Know about Financial Markets? A Case Study on Reddit Market Sentiment Analysis",
+      "abstract": "Market sentiment analysis on social media content requires knowledge of both financial markets and social media jargon, which makes it a challenging task for human raters. The resulting lack of high-quality labeled data stands in the way of conventional supervised learning methods. Instead, we approach this problem using semi-supervised learning with a large language model (LLM). Our pipeline generates weak financial sentiment labels for Reddit posts with an LLM and then uses that data to train a small model that can be served in production. We find that prompting the LLM to produce Chain-of-Thought summaries and forcing it through several reasoning paths helps generate more stable and accurate labels, while using a regression loss further improves distillation quality. With only a handful of prompts, the final model performs on par with existing supervised models. Though production applications of our model are limited by ethical considerations, the model\u2019s competitive performance points to the great potential of using LLMs for tasks that otherwise require skill-intensive annotation.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2212.11311",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2212.11311, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "258171641",
+      "paperId": "ffe35292dc950ff1e28bf482c586db1bcb176aa3",
+      "title": "Working With AI to Persuade: Examining a Large Language Model's Ability to Generate Pro-Vaccination Messages",
+      "abstract": "Artificial Intelligence (AI) is a transformative force in communication and messaging strategy, with potential to disrupt traditional approaches. Large language models (LLMs), a form of AI, are capable of generating high-quality, humanlike text. We investigate the persuasive quality of AI-generated messages to understand how AI could impact public health messaging. Specifically, through a series of studies designed to characterize and evaluate generative AI in developing public health messages, we analyze COVID-19 pro-vaccination messages generated by GPT-3, a state-of-the-art instantiation of a large language model. Study 1 is a systematic evaluation of GPT-3's ability to generate pro-vaccination messages. Study 2 then observed peoples' perceptions of curated GPT-3-generated messages compared to human-authored messages released by the CDC (Centers for Disease Control and Prevention), finding that GPT-3 messages were perceived as more effective, stronger arguments, and evoked more positive attitudes than CDC messages. Finally, Study 3 assessed the role of source labels on perceived quality, finding that while participants preferred AI-generated messages, they expressed dispreference for messages that were labeled as AI-generated. The results suggest that, with human supervision, AI can be used to create effective public health messages, but that individuals prefer their public health messages to come from human institutions rather than AI sources. We propose best practices for assessing generative outputs of large language models in future social science research and ways health professionals can use AI systems to augment public health messaging.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1145/3579592",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3579592?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3579592, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "276771567",
+      "paperId": "260984a7bcebcc7c935c4bd5c452c9740c703885",
+      "title": "AI in Social Good: LLM powered Interventions in Crisis Management and Disaster Response",
+      "abstract": "Large Language Models (LLMs) have emerged as transformative tools in crisis management and disaster response, offering real-time decision support, multilingual communication and rapid data synthesis for emergency responders and affected communities. This review examines the evolving landscape of LLM-based interventions in disaster scenarios, analysing their role in early warning systems, situational awareness, misinformation mitigation and humanitarian aid coordination. We provide a systematic evaluation of state-of-the-art models, including GPT-4, Claude and Mistral, highlighting their capabilities for processing unstructured crisis data from social media, satellite imagery and sensor networks. Additionally, we explore applications in emergency call triage, dynamic resource allocation and the automation of crisis communications to bridge information gaps in high-stakes environments. Although LLMs offer significant advantages, challenges persist in their reliability, bias and interpretability, necessitating robust fine-tuning, domain adaptation and human-in-the-loop strategies. We also discuss the ethical considerations surrounding the deployment of AI-driven crisis response tools, emphasising the importance of transparency, accountability and equitable access. This review presents recent advancements and case studies to highlight key research directions for enhancing the robustness, generalisation and real-world applicability of LLMs in humanitarian contexts. Interdisciplinary collaboration among AI researchers, policymakers and first responders plays a crucial role in ensuring that these technologies are effectively integrated into disaster management strategies. Leveraging LLMs as a force for social good requires ongoing refinement, ethical oversight and a commitment to developing AI systems that support equitable and efficient crisis response while mitigating the impact of global crises.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.51219/jaimld/oluwatimilehin-odubola/510?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.51219/jaimld/oluwatimilehin-odubola/510, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "256106257",
+      "paperId": "269e1c1f7c124a1db79033d72ce24cfffb897c47",
+      "title": "GroupAligner: A Deep Reinforcement Learning with Domain Adaptation for Social Group Alignment",
+      "abstract": "Social network alignment, which aims to uncover the correspondence across different social networks, shows fundamental importance in a wide spectrum of applications such as cross-domain recommendation and information propagation. In the literature, the vast majority of the existing studies focus on the social network alignment at user level. In practice, the user-level alignment usually relies on abundant personal information and high-quality supervision, which is expensive and even impossible in the real-world scenario. Alternatively, we propose to study the problem of social group alignment across different social networks, focusing on the interests of social groups rather than personal information. However, social group alignment is non-trivial and faces significant challenges in both (i) feature inconsistency across different social networks and (ii) group discovery within a social network. To bridge this gap, we present a novel GroupAligner, a deep reinforcement learning with domain adaptation for social group alignment. In GroupAligner, to address the first issue, we propose the cycle domain adaptation approach with the Wasserstein distance to transfer the knowledge from the source social network, aligning the feature space of social networks in the distribution level. To address the second issue, we model the group discovery as a sequential decision process with reinforcement learning in which the policy is parameterized by a proposed proximity-enhanced Graph Neural Network (pGNN) and a GNN-based discriminator to score the reward. Finally, we utilize pre-training and teacher forcing to stabilize the learning process of GroupAligner. Extensive experiments on several real-world datasets are conducted to evaluate GroupAligner, and experimental results show that GroupAligner outperforms the alternative methods for social group alignment.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1145/3580509",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3580509?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3580509, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "280196648",
+      "paperId": "99fcce67ffb9f5eb54b652addadb776cca15d1d6",
+      "title": "A Retrieval\u2010Augmented Generation System for Accurate and Contextual Historical Analysis: AI\u2010Agent for the Annals of the Joseon Dynasty",
+      "abstract": "In this article, we propose an AI\u2010agent that integrates a large language model (LLM) with a retrieval\u2010augmented generation (RAG) system to deliver reliable historical information from the Annals of the Joseon Dynasty through both objective facts and contextual analysis, achieving significant performance improvements over existing models. For an AI\u2010agent using the Annals of the Joseon Dynasty to deliver reliable historical information, clear source citations and systematic analysis are essential. The Annals, an official record spanning 472 years (1392\u20131897), offer a dense, chronological account of daily events and state administration that shaped Korea's cultural, political, and social foundations. We propose integrating a LLM with a RAG system to generate highly accurate responses based on this extensive dataset. This approach provides both objective information about historical figures and events from specific periods and subjective contextual analysis of the era, helping users gain a broader understanding. Our experiments demonstrate improvements of approximately 23 to 50 points on a 100\u2010point scale compared with the GPT\u20104o and OpenAI AI\u2010Assistant v2 models.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/cav.70048?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/cav.70048, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "272368213",
+      "paperId": "90556ff1d2cdb1ef79f91dc807be24cf08285044",
+      "title": "tl;dr: Chill, y\u2019all: AI Will Not Devour SE",
+      "abstract": "Social media provide a steady diet of dire warnings that artificial intelligence (AI) will make software engineering (SE) irrelevant or obsolete. To the contrary, the engineering discipline of software is rich and robust; it encompasses the full scope of software design, development, deployment, and practical use; and it has regularly assimilated radical new offerings from AI. Current AI innovations such as machine learning, large language models (LLMs) and generative AI will offer new opportunities to extend the models and methods of SE. They may automate some routine development processes, and they will bring new kinds of components and architectures. If we're fortunate they may force SE to rethink what we mean by correctness and reliability. They will not, however, render SE irrelevant.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.00764, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because it uniquely adapts the Social Force Model (SFM), a concept from robotics for human-aware navigation [0], to the domain of LLM preference alignment. While papers [1, 2, 3, 5, 6] discuss using LLMs for various applications and feedback, none combine the SFM's dynamic, force-based adjustment mechanism with a real-time human feedback loop for personalized LLM output. Furthermore, the proposed use of a simulator sickness questionnaire for evaluation introduces a novel, user-centric metric not found in the related literature."
+}

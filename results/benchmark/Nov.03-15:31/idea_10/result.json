@@ -1,0 +1,137 @@
+{
+  "idea": "Create an enhanced paper alert system that **improves paper recommendation relevance** by using an **intelligent skimming interface**. This system would highlight key sections of recommended papers and provide contextualized summaries that explain their relevance to the user's research interests. **Usability and diary studies** could be conducted to evaluate the system's effectiveness in helping researchers quickly identify and understand the most pertinent papers, measuring improvements in relevance detection and skimming efficiency.",
+  "papers": [
+    {
+      "corpusId": "280651889",
+      "paperId": "43e0a200414413725c831ca0607427183978a57a",
+      "title": "Research Paper Finder: A Web-based Application for Efficient Academic Literature Retrieval using Web Scraping",
+      "abstract": "In the present world, fast growth in academic publications has made it difficult to search for researchers. It consumes great time in searching among many results from traditional search engines for relevant research papers. This study proposes a web-based application, \"Research Paper Finder\" which helps enhance the research process by availing the easy access of relevant academic papers. The application uses web-scraping techniques to acquire research papers from Google Scholar based on user-provided keywords. The application is developed in Python, Streamlit, and BeautifulSoup, and delivers paper titles, abstracts, and direct links that allow users to check papers without wasting much time. The proposed solution to the problem will improve literature review efficiency by reducing the time lost spent on manual searches. In general, it will give an advantage to researchers, students, and academicians in their efforts to find relevant scholarly information. The experimental results indicate that search accuracy and retrieval speed are enhanced by the system, thus contributing to the improved efficiency of a literature review process. Future work will include the extension of data sources and the provision of machine learning techniques for relevance ranking and personalized paper recommendations.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICOECA66273.2025.00030?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICOECA66273.2025.00030, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "270559948",
+      "paperId": "7dfd0f91066a75c88ee86bbea9ccf16ab1ff8334",
+      "title": "RelevAI-Reviewer: A Benchmark on AI Reviewers for Survey Paper Relevance",
+      "abstract": "Recent advancements in Artificial Intelligence (AI), particularly the widespread adoption of Large Language Models (LLMs), have significantly enhanced text analysis capabilities. This technological evolution offers considerable promise for automating the review of scientific papers, a task traditionally managed through peer review by fellow researchers. Despite its critical role in maintaining research quality, the conventional peer-review process is often slow and subject to biases, potentially impeding the swift propagation of scientific knowledge. In this paper, we propose RelevAI-Reviewer, an automatic system that conceptualizes the task of survey paper review as a classification problem, aimed at assessing the relevance of a paper in relation to a specified prompt, analogous to a\"call for papers\". To address this, we introduce a novel dataset comprised of 25,164 instances. Each instance contains one prompt and four candidate papers, each varying in relevance to the prompt. The objective is to develop a machine learning (ML) model capable of determining the relevance of each paper and identifying the most pertinent one. We explore various baseline approaches, including traditional ML classifiers like Support Vector Machine (SVM) and advanced language models such as BERT. Preliminary findings indicate that the BERT-based end-to-end classifier surpasses other conventional ML methods in performance. We present this problem as a public challenge to foster engagement and interest in this area of research.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.10294, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "278151267",
+      "paperId": "c213500134f19cda423e16ec262da5259279d45e",
+      "title": "Finding Needles in Document Haystacks: Augmenting Serendipitous Claim Retrieval Workflows",
+      "abstract": "Preliminary exploration of vast text corpora for generating and validating hypotheses, typical in academic inquiry, requires flexible navigation and rapid validation of claims. Navigating the corpus by titles, summaries, and abstracts might neglect information, whereas identifying the relevant context-specific claims through in-depth reading is unfeasible with rapidly increasing publication numbers. Our paper identifies three typical user pathways for hypothesis exploration and operationalizes sentence-based retrieval combined with effective contextualization and provenance tracking in a unified workflow. We contribute an interface that augments the previously laborious tasks of claim identification and consistency checking using NLP techniques while balancing user control and serendipity. Use cases, expert interviews, and a user study with 10 participants demonstrate how the proposed workflow enables users to traverse literature corpora in novel and efficient ways. For the evaluation, we instantiate the tool within two independent domains, providing novel insights into the analysis of political discourse and medical research.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3706598.3713715?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3706598.3713715, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "271974713",
+      "paperId": "4772df95a893061e0fedc9a09c56f95d8926fb9d",
+      "title": "Temporal Graph Neural Network-Powered Paper Recommendation on Dynamic Citation Networks",
+      "abstract": "Due to the rapid growth of scientific publications, identifying all related reference articles in the literature has become increasingly challenging yet highly demanding. Existing methods primarily assess candidate publications from a static perspective, focusing on the content of articles and their structural information, such as citation relationships. There is a lack of research regarding how to account for the evolving impact among papers on their embeddings. Toward this goal, this paper introduces a temporal dimension to paper recommendation strategies. The core idea is to continuously update a paper's embedding when new citation relationships appear, enhancing its relevance for future recommendations. Whenever a citation relationship is added to the literature upon the publication of a paper, the embeddings of the two related papers are updated through a Temporal Graph Neural Network (TGN). A learnable memory update module based on a Recurrent Neural Network (RNN) is utilized to study the evolution of the embedding of a paper in order to predict its reference impact in a future timestamp. Such a TGN-based model learns a pattern of how people's views of the paper may evolve, aiming to guide paper recommendations more precisely. Extensive experiments on an open citation network dataset, including 313,278 articles from https://paperswithcode.com/about PaperWithCode, have demonstrated the effectiveness of the proposed approach.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.15371, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "281978583",
+      "paperId": "ab88cd30df38fe952f4d9064612595bec32ddfd4",
+      "title": "Toward Reliable Forward Snowballing in Systematic Literature Reviews: A Comparative Study and Framework Proposal",
+      "abstract": "Systematic Literature Reviews (SLRs) play a vital role in the software engineering field by synthesizing existing knowledge, identifying research gaps, and guiding future investigations with methodological rigor. Given the rapid growth of published research, techniques such as snowballing are essential. Forward snowballing, in particular, helps to discover newer studies that cite key seed papers, enhancing the completeness of SLRs. Despite its value, when performed manually, it remains a labor-intensive and error-prone task. To address this challenge, we mapped existing tools that support forward snowballing. Our analysis focuses on the capabilities of these tools to automate core tasks, including the identification of relevant articles and the extraction of bibliographic metadata. We critically examine their reliability by comparing their outputs against a manually curated forward snowballing process. Key evaluation criteria include the completeness and relevance of the metadata retrieved, the quality of the retrieved scientific databases, and the ease of integration into SLR workflows. As future research, based on our findings, we will propose a framework that takes advantage of existing tools to automate forward snowballing.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5753/sbes.2025.11559?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5753/sbes.2025.11559, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "276725276",
+      "paperId": "dfc1741364597ccccbf319393eda74e628876167",
+      "title": "NANOGPT: A Query-Driven Large Language Model Retrieval-Augmented Generation System for Nanotechnology Research",
+      "abstract": "This paper presents the development and application of a Large Language Model Retrieval-Augmented Generation (LLM-RAG) system tailored for nanotechnology research. The system leverages the capabilities of a sophisticated language model to serve as an intelligent research assistant, enhancing the efficiency and comprehensiveness of literature reviews in the nanotechnology domain. Central to this LLM-RAG system is its advanced query backend retrieval mechanism, which integrates data from multiple reputable sources. The system retrieves relevant literature by utilizing Google Scholar's advanced search, and scraping open-access papers from Elsevier, Springer Nature, and ACS Publications. This multifaceted approach ensures a broad and diverse collection of up-to-date scholarly articles and papers. The proposed system demonstrates significant potential in aiding researchers by providing a streamlined, accurate, and exhaustive literature retrieval process, thereby accelerating research advancements in nanotechnology. The effectiveness of the LLM-RAG system is validated through rigorous testing, illustrating its capability to significantly reduce the time and effort required for comprehensive literature reviews, while maintaining high accuracy, query relevance and outperforming standard, publicly available LLMS.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.20541, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "272856878",
+      "paperId": "2cf357951c8dfe0850361fafb11a2da30d1229cd",
+      "title": "Leveraging Topic Modeling and Extractive Summarization for Unlocking Insights from NeurIPS Papers",
+      "abstract": "Efficiently comprehending vast volumes of text, particularly in scientific literature, is a formidable challenge for researchers. To alleviate this burden, this paper investigates the application of topic modeling and extractive summarization techniques to analyze and distill valuable insights from scientific documents. Focusing on the NeurIPS dataset, which encompasses a diverse array of scientific papers, we employ techniques such as Latent Dirichlet Allocation (LDA) and probabilistic Latent Semantic Analysis (pLSA) to categorize documents based on their content. Subsequently, we implement a domain-specific extractive summarizer that leverages Convolutional Neural Networks (CNNs) for feature extraction and semantic segmentation. The summarizer is trained to identify and rank sentences based on relevance, using binarized ROUGE-2 scores as a metric. Our results demonstrate the effectiveness of these methods in condensing scientific documents, facilitating quicker information retrieval and understanding. The paper also compares the performance of LDA and pLSA, highlighting LDA\u2019s superiority in topic coherence and generalizability. By leveraging these methods, we aim to demonstrate their efficacy in processing large volumes of text, facilitating enhanced information retrieval and understanding in the realm of scientific literature.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/INISTA62901.2024.10683818?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/INISTA62901.2024.10683818, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "271957005",
+      "paperId": "a00a142b6393b9f83383fb9831992c88946b9128",
+      "title": "CodeRefine: A Pipeline for Enhancing LLM-Generated Code Implementations of Research Papers",
+      "abstract": "This paper presents CodeRefine, a novel framework for automatically transforming research paper methodologies into functional code using Large Language Models (LLMs). Our multi-step approach first extracts and summarizes key text chunks from papers, analyzes their code relevance, and creates a knowledge graph using a predefined ontology. Code is then generated from this structured representation and enhanced through a proposed retrospective retrieval-augmented generation approach. CodeRefine addresses the challenge of bridging theoretical research and practical implementation, offering a more accurate alternative to LLM zero-shot prompting. Evaluations on diverse scientific papers demonstrate CodeRefine's ability to improve code implementation from the paper, potentially accelerating the adoption of cutting-edge algorithms in real-world applications.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.13366, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "274791453",
+      "paperId": "c059ad6a98ef5292b93829e33ab6db382edca073",
+      "title": "Methodology for AI-Based Search Strategy of Scientific Papers: Exemplary Search for Hybrid and Battery Electric Vehicles in the Semantic Scholar Database",
+      "abstract": "The rapid development of artificial intelligence (AI) has significantly enhanced productivity, particularly in repetitive tasks. In the scientific domain, literature review stands out as a key area where AI-based tools can be effectively applied. This study presents a methodology for developing a search strategy for systematic reviews using AI tools. The Semantic Scholar database served as the foundation for the search process. The methodology was tested by searching for scientific papers related to batteries and hydrogen vehicles with the aim of enabling an evaluation for their potential applications. An extensive list of vehicles and their operational environments based on international standards and literature reviews was defined and used as the main input for the exemplary search. The AI-supported search yielded approximately 60,000 results, which were subjected to an initial relevance assessment. For the relevant papers, a neighbourhood analysis based on citation and reference networks was conducted. The final selection of papers, covering the period from 2013 to 2023, included 713 papers assessed after the initial review. An extensive discussion of the results is provided, including their categorisation based on search terms, publication years, and cluster analysis of powertrains, as well as operational environments of the vehicles involved. This case study illustrates the effectiveness of the proposed methodology and serves as a starting point for future research. The results demonstrate the potential of AI-based tools to enhance productivity when searching for scientific papers.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/publications12040049?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/publications12040049, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "191724138",
+      "paperId": "cb864f4e7f32bbd08f7fcad118ec53da88daac49",
+      "title": "A diachronic keyword analysis in research article titles and cited article titles in applied linguistics from 1990 to 2016",
+      "abstract": "\nDue to the competitiveness in academic publication and the emerging heavy reliance on Internet search engines to expand visibility and readership and to promote publications, writing an attractive and appropriate research article title is essential. In addition, titles may be the first aspect of papers evaluated by journal editors in their screening of submissions in order to meet the requirements of the target audience. These demands call for the use of various academic writing skills, and thus make writing titles challenging. Research on structuring journal article titles has been extensively conducted across disciplines, but what keywords (i.e. lexical items highly distinctive of the titles) are employed to reflect current knowledge and receive high citations is still under-researched. To bridge this gap, the present corpus-driven research collected and investigated titles written in leading applied linguistics journals over 25 years to identify their keywords. These were compared to different time spans to study the significance and relevance of the domain knowledge. The most frequently cited articles were also selected to study how their titles relate to keyword use and to investigate their impact on the domain knowledge. The results reveal that keywords vary in accordance with the research trends over time. In addition, while titles are becoming longer, more keywords are employed by authors in order to expand the paper\u2019s visibility and enhance the citations. The pedagogical implications for teaching academic writing, and suggestions for researching this appendant genre are provided.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1075/ETC.00019.YAN?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1075/ETC.00019.YAN, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0], [1], and [5] focus on retrieval and relevance ranking, and [6] uses summarization, none propose an intelligent skimming interface that highlights key sections and provides contextualized relevance summaries. The proposed system uniquely integrates these features into a cohesive user interface designed to improve skimming efficiency, a specific application not covered by the related works. Furthermore, the plan to conduct usability and diary studies for evaluation introduces a user-centered methodology not present in the provided papers."
+}

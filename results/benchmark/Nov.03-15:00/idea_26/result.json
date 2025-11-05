@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a dynamic prompt learning mechanism to enhance text-based image editing by addressing cross-attention leakage. This approach will update dynamic tokens for nouns in text prompts using leakage repairment losses, ensuring precise modifications to targeted objects while preventing unintended changes to other regions. Evaluate the method through quantitative metrics like CLIP score and qualitative user evaluations, demonstrating improved performance in complex multi-object scenes.",
+  "papers": [
+    {
+      "corpusId": "263151874",
+      "paperId": "8d531cb8cf51eec3b8f1106d189295fa3c81c02a",
+      "title": "Dynamic Prompt Learning: Addressing Cross-Attention Leakage for Text-Based Image Editing",
+      "abstract": "Large-scale text-to-image generative models have been a ground-breaking development in generative AI, with diffusion models showing their astounding ability to synthesize convincing images following an input text prompt. The goal of image editing research is to give users control over the generated images by modifying the text prompt. Current image editing techniques are susceptible to unintended modifications of regions outside the targeted area, such as on the background or on distractor objects which have some semantic or visual relationship with the targeted object. According to our experimental findings, inaccurate cross-attention maps are at the root of this problem. Based on this observation, we propose Dynamic Prompt Learning (DPL) to force cross-attention maps to focus on correct noun words in the text prompt. By updating the dynamic tokens for nouns in the textual input with the proposed leakage repairment losses, we achieve fine-grained image editing over particular objects while preventing undesired changes to other image regions. Our method DPL, based on the publicly available Stable Diffusion, is extensively evaluated on a wide range of images, and consistently obtains superior results both quantitatively (CLIP score, Structure-Dist) and qualitatively (on user-evaluation). We show improved prompt editing results for Word-Swap, Prompt Refinement, and Attention Re-weighting, especially for complex multi-object scenes.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2309.15664",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2309.15664, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "251252882",
+      "paperId": "04e541391e8dce14d099d00fb2c21dbbd8afe87f",
+      "title": "Prompt-to-Prompt Image Editing with Cross Attention Control",
+      "abstract": "Recent large-scale text-driven synthesis models have attracted much attention thanks to their remarkable capabilities of generating highly diverse images that follow given text prompts. Such text-based synthesis methods are particularly appealing to humans who are used to verbally describe their intent. Therefore, it is only natural to extend the text-driven image synthesis to text-driven image editing. Editing is challenging for these generative models, since an innate property of an editing technique is to preserve most of the original image, while in the text-based models, even a small modification of the text prompt often leads to a completely different outcome. State-of-the-art methods mitigate this by requiring the users to provide a spatial mask to localize the edit, hence, ignoring the original structure and content within the masked region. In this paper, we pursue an intuitive prompt-to-prompt editing framework, where the edits are controlled by text only. To this end, we analyze a text-conditioned model in depth and observe that the cross-attention layers are the key to controlling the relation between the spatial layout of the image to each word in the prompt. With this observation, we present several applications which monitor the image synthesis by editing the textual prompt only. This includes localized editing by replacing a word, global editing by adding a specification, and even delicately controlling the extent to which a word is reflected in the image. We present our results over diverse images and prompts, demonstrating high-quality synthesis and fidelity to the edited prompts.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2208.01626",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2208.01626, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "269502109",
+      "paperId": "95b2af9d5583c2ec78a09aaa7c8bda739ba48465",
+      "title": "LocInv: Localization-aware Inversion for Text-Guided Image Editing",
+      "abstract": "Large-scale Text-to-Image (T2I) diffusion models demonstrate significant generation capabilities based on textual prompts. Based on the T2I diffusion models, text-guided image editing research aims to empower users to manipulate generated images by altering the text prompts. However, existing image editing techniques are prone to editing over unintentional regions that are beyond the intended target area, primarily due to inaccuracies in cross-attention maps. To address this problem, we propose Localization-aware Inversion (LocInv), which exploits segmentation maps or bounding boxes as extra localization priors to refine the cross-attention maps in the denoising phases of the diffusion process. Through the dynamic updating of tokens corresponding to noun words in the textual input, we are compelling the cross-attention maps to closely align with the correct noun and adjective words in the text prompt. Based on this technique, we achieve fine-grained image editing over particular objects while preventing undesired changes to other regions. Our method LocInv, based on the publicly available Stable Diffusion, is extensively evaluated on a subset of the COCO dataset, and consistently obtains superior results both quantitatively and qualitatively.The code will be released at https://github.com/wangkai930418/DPL",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.01496, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "281842426",
+      "paperId": "e3e4404f79148fe76baa67da8ed660eeb193093c",
+      "title": "Prompt-to-Prompt: Text-Based Image Editing Via Cross-Attention Mechanisms -- The Research of Hyperparameters and Novel Mechanisms to Enhance Existing Frameworks",
+      "abstract": "Recent advances in image editing have shifted from manual pixel manipulation to employing deep learning methods like stable diffusion models, which now leverage cross-attention mechanisms for text-driven control. This transition has simplified the editing process but also introduced variability in results, such as inconsistent hair color changes. Our research aims to enhance the precision and reliability of prompt-to-prompt image editing frameworks by exploring and optimizing hyperparameters. We present a comprehensive study of the\"word swap\"method, develop an\"attention re-weight method\"for better adaptability, and propose the\"CL P2P\"framework to address existing limitations like cycle inconsistency. This work contributes to understanding and improving the interaction between hyperparameter settings and the architectural choices of neural network models, specifically their attention mechanisms, which significantly influence the composition and quality of the generated images.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.04034, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "257771440",
+      "paperId": "ce13af4d467c4b01c4af570bd154317ae25ec892",
+      "title": "StyleDiffusion: Prompt-Embedding Inversion for Text-Based Editing",
+      "abstract": "A significant research effort is focused on exploiting the amazing capacities of pretrained diffusion models for the editing of images.They either finetune the model, or invert the image in the latent space of the pretrained model. However, they suffer from two problems: (1) Unsatisfying results for selected regions and unexpected changes in non-selected regions.(2) They require careful text prompt editing where the prompt should include all visual objects in the input image.To address this, we propose two improvements: (1) Only optimizing the input of the value linear network in the cross-attention layers is sufficiently powerful to reconstruct a real image. (2) We propose attention regularization to preserve the object-like attention maps after reconstruction and editing, enabling us to obtain accurate style editing without invoking significant structural changes. We further improve the editing technique that is used for the unconditional branch of classifier-free guidance as used by P2P. Extensive experimental prompt-editing results on a variety of images demonstrate qualitatively and quantitatively that our method has superior editing capabilities compared to existing and concurrent works. See our accompanying code in Stylediffusion: \\url{https://github.com/sen-mao/StyleDiffusion}.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.15649, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "274469558",
+      "paperId": "9ea76bdbffd52632dbe73d3512b691f1e43bedbc",
+      "title": "Text-Driven Image Editing Based on Diffusion Models",
+      "abstract": "In recent years, large-scale text-driven image synthesis models have garnered widespread attention for their ability to generate highly diverse images from textual prompts. Techniques like DALL.E2 and CLIP have shown significant success in producing high-quality images from descriptions. However, the challenge of achieving precise and creative image editing while preserving the original content persists. This study proposes a novel image editing method based on the Prompt-to-Prompt approach combined with large language models. The method aims to provide an intuitive and efficient editing experience, allowing users to perform detailed modifications without needing professional expertise in image processing. By leveraging advanced diffusion models, this approach enhances the flexibility of text-driven image editing, making it more accessible to a broader audience.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICISCAE62304.2024.10761137?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICISCAE62304.2024.10761137, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "265466876",
+      "paperId": "606f236b88fa79cadd3e5e0b87f73ae5705621d4",
+      "title": "Text-Driven Image Editing via Learnable Regions",
+      "abstract": "Language has emerged as a natural interface for image editing. In this paper, we introduce a method for region- based image editing driven by textual prompts, without the need for user-provided masks or sketches. Specifically, our approach leverages an existing pre-trained text-to-image model and introduces a bounding box generator to iden-tify the editing regions that are aligned with the textual prompts. We show that this simple approach enables flex-ible editing that is compatible with current image generation models, and is able to handle complex prompts featuring multiple objects, complex sentences, or lengthy para- graphs. We conduct an extensive user study to compare our method against state-of-the-art methods. The experiments demonstrate the competitive performance of our method in manipulating images with high fidelity and realism that correspond to the provided language descriptions. Our project webpage can be found at: https://yuanzelin.me/LearnableRegions_page.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2311.16432",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2311.16432, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "258959425",
+      "paperId": "a08e36ca94f702a6916010dabb09d8e8235ba6b7",
+      "title": "InstructEdit: Improving Automatic Masks for Diffusion-based Image Editing With User Instructions",
+      "abstract": "Recent works have explored text-guided image editing using diffusion models and generated edited images based on text prompts. However, the models struggle to accurately locate the regions to be edited and faithfully perform precise edits. In this work, we propose a framework termed InstructEdit that can do fine-grained editing based on user instructions. Our proposed framework has three components: language processor, segmenter, and image editor. The first component, the language processor, processes the user instruction using a large language model. The goal of this processing is to parse the user instruction and output prompts for the segmenter and captions for the image editor. We adopt ChatGPT and optionally BLIP2 for this step. The second component, the segmenter, uses the segmentation prompt provided by the language processor. We employ a state-of-the-art segmentation framework Grounded Segment Anything to automatically generate a high-quality mask based on the segmentation prompt. The third component, the image editor, uses the captions from the language processor and the masks from the segmenter to compute the edited image. We adopt Stable Diffusion and the mask-guided generation from DiffEdit for this purpose. Experiments show that our method outperforms previous editing methods in fine-grained editing applications where the input image contains a complex object or multiple objects. We improve the mask quality over DiffEdit and thus improve the quality of edited images. We also show that our framework can accept multiple forms of user instructions as input. We provide the code at https://github.com/QianWangX/InstructEdit.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2305.18047",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.18047, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "274642786",
+      "paperId": "ed76046d4803c572ada026f53d0e7dd93573eef5",
+      "title": "Octopus: A Latent Diffusion Model for Enhanced Text-Driven Manipulation in Image Synthesis",
+      "abstract": "By combining user interactivity and precise control over image attributes, the applications of text-based image synthesis can be vastly expanded. Thanks to recent advancements in developing state-of-the-art text-to-image models, we can now generate images with high fidelity and diversity. While a plethora of research focuses on improving the fidelity and diversity of images generated using text prompts, less focus is given to controlling the attributes or characteristics of the generated images. On the other hand, there have been advancements in image editing through text prompts, but most of these models lack the understanding of spatial knowledge and precise control over the objects present in the image, which makes the edited images lose much of their characteristics. To address these challenges, this study proposes a three-step methodology to introduce our text-driven image editing conditional diffusion model called \u201cOctopus,\u201d which has precise control over image attributes. To bring in control over image attributes, this study uses a similar methodology proposed in a recent study, which uses rich text to control image attributes while exploring different formats, including bold, footnotes, font size, and font color. Then this model is used along with a fine-tuned Large Language Model (Gemma), to create a dataset of image editing examples to train Octopus, which, given an input image and edit instructions, generates the precise edited image during inference. This study demonstrates the potential of this approach with a variety of compelling results.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CVMI61877.2024.10782008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CVMI61877.2024.10782008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "266998977",
+      "paperId": "c50facdc9daa8234fc9fd37f588ed2db97ce0995",
+      "title": "Towards Efficient Diffusion-Based Image Editing with Instant Attention Masks",
+      "abstract": "Diffusion-based Image Editing (DIE) is an emerging research hot-spot, which often applies a semantic mask to control the target area for diffusion-based editing. However, most existing solutions obtain these masks via manual operations or off-line processing, greatly reducing their efficiency. In this paper, we propose a novel and efficient image editing method for Text-to-Image (T2I) diffusion models, termed Instant Diffusion Editing (InstDiffEdit). In particular, InstDiffEdit aims to employ the cross-modal attention ability of existing diffusion models to achieve instant mask guidance during the diffusion steps. To reduce the noise of attention maps and realize the full automatics, we equip InstDiffEdit with a training-free refinement scheme to adaptively aggregate the attention distributions for the automatic yet accurate mask generation. Meanwhile, to supplement the existing evaluations of DIE, we propose a new benchmark called Editing-Mask to examine the mask accuracy and local editing ability of existing methods. To validate InstDiffEdit, we also conduct extensive experiments on ImageNet and Imagen, and compare it with a bunch of the SOTA methods. The experimental results show that InstDiffEdit not only outperforms the SOTA methods in both image quality and editing results, but also has a much faster inference speed, i.e., +5 to +6 times. Our code available at https://anonymous.4open.science/r/InstDiffEdit-C306",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2401.07709, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because it is a direct replication of the method and contributions described in [0]. Both the proposed idea and [0] introduce \"Dynamic Prompt Learning\" to address cross-attention leakage in text-based image editing by updating dynamic tokens for nouns using leakage repairment losses. The evaluation methodology, including quantitative metrics like CLIP score and qualitative user evaluations on complex multi-object scenes, is also identical to the approach and results presented in [0]."
+}

@@ -1,0 +1,137 @@
+{
+  "idea": "Create an enhanced paper alert system that **improves paper recommendation relevance** by using an **intelligent skimming interface**. This system would highlight key sections of recommended papers and provide contextualized summaries that explain their relevance to the user's research interests. **Usability and diary studies** could be conducted to evaluate the system's effectiveness in helping researchers quickly identify and understand the most pertinent papers, measuring improvements in relevance detection and skimming efficiency.",
+  "papers": [
+    {
+      "corpusId": "254591867",
+      "paperId": "903b3afd316837ffdf46f0cea7ee242d897d7956",
+      "title": "Scim: Intelligent Skimming Support for Scientific Papers",
+      "abstract": "Scholars need to keep up with an exponentially increasing flood of scientific papers. To aid this challenge, we introduce Scim, a novel intelligent interface that helps experienced researchers skim \u2013 or rapidly review \u2013 a paper to attain a cursory understanding of its contents. Scim supports the skimming process by highlighting salient paper contents in order to direct a reader\u2019s attention. The system\u2019s highlights are faceted by content type, evenly distributed across a paper, and have a density configurable by readers at both the global and local level. We evaluate Scim with both an in-lab usability study and a longitudinal diary study, revealing how its highlights facilitate the more efficient construction of a conceptualization of a paper. We conclude by discussing design considerations and tensions for the design of future intelligent skimming tools.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3581641.3584034",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2205.04561, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "270028515",
+      "paperId": "937aa9229358b0c19ad3b9d224eb0599e0552986",
+      "title": "Accelerating Scientific Paper Skimming with Augmented Intelligence Through Customizable Faceted Highlights",
+      "abstract": "Scholars need to keep up with an exponentially increasing flood of scientific papers. To aid this challenge, we introduce Scim, a novel intelligent interface that helps scholars skim papers to rapidly review and gain a cursory understanding of its contents. Scim supports the skimming process by highlighting salient content within a paper, directing a scholar\u2019s attention. These automatically-extracted highlights are faceted by content type, evenly-distributed across a paper, and have a density configurable by scholars. We evaluate Scim with an in-lab usability study and a longitudinal diary study, revealing how its highlights facilitate the more efficient construction of a conceptualization of a paper. Finally, we describe the process of scaling highlights from their conception within Scim, a research prototype, to production on over 521,000 papers within the Semantic Reader, a publicly-available augmented reading interface for scientific papers. We conclude by discussing design considerations and tensions for the design of future skimming tools with augmented intelligence.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3665648",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3665648?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3665648, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "279003069",
+      "paperId": "a4cf84d428004694fd89e787279a9dcd81ded8bd",
+      "title": "Personalized Book Recommendation Engine with Emotional Understanding and Contextual Relevance Based on Hybrid Filtering - A Novel Method Providing Recommendation Explanation",
+      "abstract": "This paper introduces a novel personalized book recommendation system that integrates emotional understanding and contextual relevance to enhance the accuracy and personalization of suggestions. The system employs a hybrid filtering method, combining content-based and collaborative filtering, to address the limitations of traditional recommendation systems. By incorporating Explainable AI (XAI), the system provides transparent justifications for each recommendation, enhancing user trust and engagement. Additionally, sentiment analysis and contextual factors, such as weather, time of day, and the user's emotional state, are considered to ensure that the recommended books align with the user's current circumstances. Our findings show that the integration of Explainable AI significantly improved user satisfaction and engagement. Testing with 100 participants resulted in a high level of satisfaction, with 55% reporting that they found the recommendations more trustworthy due to explanations. The system makes a significant contribution to improving emotional well-being by providing personalized recommendations.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CSECS64665.2025.11009793?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CSECS64665.2025.11009793, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "276993905",
+      "paperId": "ff3aa3e1688adbd4f0756883cf82f9c9fec9687b",
+      "title": "Book Recommendation Through Sentiment Analysis Using Machine Learning",
+      "abstract": "The rapid increase of digital content in today\u2019s technological age calls for the creation of accurate and individualized book recommendation systems (BRS) to improve user interaction and satisfaction. This paper presents a unique recommendation system that merges traditional collaborative filtering methods with sophisticated sentiment analysis. The objective is to provide customized book recommendations based on user interests and emotional state. The methodology involves analyzing user interactions, historical data, and emotional feedback extracted from user-generated content. By using machine learning and natural language processing, the proposed system effectively captures user sentiment nuances, resulting in improved recommendation accuracy and relevance. The results indicate that including sentiment analysis provides a deeper understanding of user preferences in context, with an observed accuracy improvement of approximately 15% over conventional recommendation methods. This work not only contributes to existing knowledge on recommendation systems but also provides valuable insights for developers and researchers looking to enhance user experiences on digital reading platforms. The findings highlight a significant advancement in customizing book recommendations through the integration of emotional and contextual signals, laying a foundation for future studies in this domain.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICAICCIT64383.2024.10912302?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICAICCIT64383.2024.10912302, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "275847231",
+      "paperId": "b67c152ea6c8ff57571a07f558fd7892d6fa14d4",
+      "title": "Cross-Community Question Relevance Prediction for Stack Overflow and GitHub",
+      "abstract": "As the open-source community has evolved, Stack Overflow (SO) has gained extensive usage. The question-and-answer community\u2019s mechanism for recommending related questions helps users discover more content relevant to their current problems, expediting issue resolution. However, the recommendation of relevant questions in a single community context limits the amount of available content and the diversity of content, and the recommendation results rely heavily on the existing knowledge of the community. Stack Overflow still harbors a substantial number of unresolved questions. To address this situation, this paper proposes a cross-community question relevance prediction model, CCQRP, to predict the relevance of Stack Overflow ques-tions and GitHub(GH) issues, and recommend relevant GitHub issues. CCQRP aims to assist developers in effectively resolving problems and enhancing development efficiency. We design an embedding layer incorporating BERTOverflow and Bi-LSTM and devise a weighted attention matrix based on named entity types of tokens. This matrix assigns different weights to tokens of varying named entity types during the prediction process, capturing critical information to predict the relevance of SO questions and GH issues. Due to the lack of existing datasets, we construct a dataset named Question-Issue dataset (QI), consisting of Stack Overflow questions, GitHub issues, and the corresponding question-issue relevance, containing 240,000 related SO question-GH issue pairs and 470,000 unrelated pairs. We evaluate the effectiveness of CCQRP on QI. Compared to the latest models (MQDD, CodeBERT, ASIM), CCQRP demonstrates an improvement in F1-score ranging from 0.60% to 10.86% and exhibits robust generalization capabilities.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3897/jucs.119772?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3897/jucs.119772, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "271974713",
+      "paperId": "4772df95a893061e0fedc9a09c56f95d8926fb9d",
+      "title": "Temporal Graph Neural Network-Powered Paper Recommendation on Dynamic Citation Networks",
+      "abstract": "Due to the rapid growth of scientific publications, identifying all related reference articles in the literature has become increasingly challenging yet highly demanding. Existing methods primarily assess candidate publications from a static perspective, focusing on the content of articles and their structural information, such as citation relationships. There is a lack of research regarding how to account for the evolving impact among papers on their embeddings. Toward this goal, this paper introduces a temporal dimension to paper recommendation strategies. The core idea is to continuously update a paper's embedding when new citation relationships appear, enhancing its relevance for future recommendations. Whenever a citation relationship is added to the literature upon the publication of a paper, the embeddings of the two related papers are updated through a Temporal Graph Neural Network (TGN). A learnable memory update module based on a Recurrent Neural Network (RNN) is utilized to study the evolution of the embedding of a paper in order to predict its reference impact in a future timestamp. Such a TGN-based model learns a pattern of how people's views of the paper may evolve, aiming to guide paper recommendations more precisely. Extensive experiments on an open citation network dataset, including 313,278 articles from https://paperswithcode.com/about PaperWithCode, have demonstrated the effectiveness of the proposed approach.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.15371, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "277313621",
+      "paperId": "d5fde1bddb17fbc3a3209fb20ae5512dad043c1c",
+      "title": "Beyond Relevance: An Adaptive Exploration-Based Framework for Personalized Recommendations",
+      "abstract": "Recommender systems must balance personalization, diversity, and robustness to cold-start scenarios to remain effective in dynamic content environments. This paper introduces an adaptive, exploration-based recommendation framework that adjusts to evolving user preferences and content distributions to promote diversity and novelty without compromising relevance. The system represents items using sentence-transformer embeddings and organizes them into semantically coherent clusters through an online algorithm with adaptive thresholding. A user-controlled exploration mechanism enhances diversity by selectively sampling from under-explored clusters. Experiments on the MovieLens dataset show that enabling exploration reduces intra-list similarity from 0.34 to 0.26 and increases unexpectedness to 0.73, outperforming collaborative filtering and popularity-based baselines. A/B testing with 300 simulated users reveals a strong link between interaction history and preference for diversity, with 72.7% of long-term users favoring exploratory recommendations. Computational analysis confirms that clustering and recommendation processes scale linearly with the number of clusters. These results demonstrate that adaptive exploration effectively mitigates over-specialization while preserving personalization and efficiency.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.19525, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "273295645",
+      "paperId": "0881beb320e03bbfe2ec0cb3ed190690c5f0612f",
+      "title": "Enhancing News Recommendation with Transformers and Ensemble Learning",
+      "abstract": "News recommendation is an important task in the digital media landscape, challenged by the rapid decline of article relevance and the need for personalized content delivery. The RecSys Challenge 2024, organized by Ekstra Bladet, focuses on this problem using the EB-NeRD dataset. This paper presents the solution developed by team \u201c:D\u201d, which secured the first place in the challenge. Our approach combines Transformers, Gradient Boosting Decision Trees (GBDT), and ensemble techniques in a three-stage recommendation pipeline. We introduce time-aware feature engineering methods and effective data-splitting strategies to address the temporal nature of news articles and improve model generalization. Through extensive experiments and ablation studies, we evaluated our system\u2019s performance, achieving an Area Under the ROC Curve (AUC) of 0.8924. Our analysis also examines the effects of data leakage, offering considerations for the practical implementation of news recommendation systems.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3687151.3687160?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3687151.3687160, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "281422466",
+      "paperId": "2adcd46fb15b4cb9f3bcf3a8440c1aecc09a2f70",
+      "title": "Machine Learning Based Personalized Recommendation Engine for Book Rent using Collaborative Filterings",
+      "abstract": "In the digital era, recommender systems have become essential tools for providing users with personalized content tailored to their preferences. This paper presents a machine learning\u2013based book recommendation system leveraging Collaborative Filtering (CF) techniques to enhance the reading experience by suggesting books aligned with users\u2019 interests. The proposed system implements both User-Based and Item-Based Collaborative Filtering, as well as similarity-based measures such as Jaccard Similarity, to identify patterns in user ratings and generate accurate recommendations. By analyzing users\u2019 past interactions and comparing them with the preferences of similar readers, the system overcomes challenges related to sparsity, cold start, and scalability inherent in traditional recommendation methods. Experimental evaluation demonstrates that the proposed approach improves recommendation accuracy and relevance, thereby providing an effective and personalized pathway for literary discovery. This work contributes to the field by integrating advanced CF techniques into book recommendation platforms, offering readers a seamless and insightful selection process.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.63363/aijfr.2025.v06i05.1365?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.63363/aijfr.2025.v06i05.1365, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "258333734",
+      "paperId": "8d133d785d7ecebfdc57a46c1cd325f8b62ba633",
+      "title": "Communicative MARL-based Relevance Discerning Network for Repetition-Aware Recommendation",
+      "abstract": "The repeated user-item interaction now is becoming a common phenomenon in the e-commerce scenario. Due to its potential economic profit, various models are emerging to predict which item will be re-interacted based on the user-item interactions. In this specific scenario, item relevance is a critical factor that needs to be concerned, which tends to have different effects on the succeeding re-interacted one (i.e., stimulating or delaying its emergence). It is necessary to make a detailed discernment of item relevance for a better repetition-aware recommendation. Unfortunately, existing works usually mixed all these types, which may disturb the learning process and result in poor performance. In this paper, we introduce a novel Communicative MARL-based Relevance Discerning Network (CARDfor short) to automatically discern the item relevance for a better repetition-aware recommendation. Specifically, CARDformalizes the item relevance discerning problem into a communication selection process in MARL. CARDtreats each unique interacted item as an agent and defines three different communication types over agents, which are stimulative, inhibitive, and noisy respectively. After this, CARDutilizes a Gumbel-enhanced classifier to distinguish the communication types among agents, and an attention-based Reactive Point Process is further designed to transmit the well-discerned stimulative and inhibitive incentives separately among all agents to make an effective collaboration for repetition decisions. Experimental results on two real-world e-commerce datasets show that our proposed method outperforms the state-of-the-art recommendation methods in terms of both sequential and repetition-aware recommenders. Furthermore, CARDis also deployed in the online sponsored search advertising system in Meituan, obtaining a performance improvement of over 1.5% and 1.2% in CTR and effective Cost Per Mille (eCPM) respectively, which is significant to the business.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3543507.3583459?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3543507.3583459, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because its core components are directly replicated from existing work. The proposed \"intelligent skimming interface\" with highlighting and configurable density is identical to the Scim system described in [0] and [1], which also used usability and diary studies for evaluation. While the idea applies this to a paper alert system, the fundamental skimming mechanism and evaluation methodology show minimal differentiation from these prior publications. The recommendation aspect, while present, does not introduce new technical approaches beyond what exists in established recommendation literature."
+}

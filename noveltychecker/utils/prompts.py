@@ -266,3 +266,4 @@ def prompt_RankGPT_prefixRankingPriority(query, idea_priority_facets, num):
             "content": "Okay, please provide the passages which I have to compare with **Query** Idea",
         },
     ]
+

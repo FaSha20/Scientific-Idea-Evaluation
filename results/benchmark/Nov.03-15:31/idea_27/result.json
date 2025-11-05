@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a hybrid gamification intervention that combines digital and tabletop game elements to enhance health education among adolescents. This intervention could be designed using a framework that incorporates game mechanics, dynamics, aesthetics, and emotional engagement tailored to the adolescent demographic. Pilot testing in schools could assess the impact on health parameters such as food consumption, sleep quality, and physical activity. The study would compare the efficacy of hybrid games versus purely digital or tabletop games in promoting sustained health behavior changes.",
+  "papers": [
+    {
+      "corpusId": "274468509",
+      "paperId": "02d3e79fc9927ae9bea5f3bc04c0ea5f40c3e090",
+      "title": "Design Mechanics and Gameplay using LM-GM of a Serious Game for Preventing Smoking in Teenagers",
+      "abstract": "Serious games are a potential medium for health promotion, especially for preventing smoking in adolescents. One aspect that is important to design is game mechanics and game play that are effective for the target user. This study evaluates the design mechanics and gameplay effectiveness of a serious game, \u201cSmoverse 2,\u201d developed to enhance preventive education on the dangers of smoking among adolescents aged 13\u201315 years. Utilizing the Learning Mechanics-Game Mechanics (LM-GM) model, the game was designed to balance educational content with engaging gameplay to improve learning outcomes. \u201cSmoverse 2,\u201d a role-playing game, was compared to \u201cSmoverse 1,\u201d an action-adventure game, to assess their impacts on player engagement and knowledge retention. The study involved 90 middle school students, divided into control and experimental groups, using A/B testing methodology. The Game Experience Questionnaire (GEQ) was employed to measure various dimensions of the player experience, including immersion, flow, competence, positive and negative affect, tension, and challenge. Results indicate that \u201cSmoverse 2\u201d significantly improves player engagement and educational effectiveness by effectively integrating entertainment aspects, thereby demonstrating the value of balancing educational content with engaging game mechanics in serious games.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICITCOM62788.2024.10762370?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICITCOM62788.2024.10762370, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "259928028",
+      "paperId": "16ae82fdb6524d8894c24c1a9a6e7a79a71e11e4",
+      "title": "The Development of Game-Based Digital Mental Health Interventions: Bridging the Paradigms of Health Care and Entertainment",
+      "abstract": "Game elements are increasingly used to improve user engagement in digital mental health interventions, and specific game mechanics may yield therapeutic effects per se and thereby contribute to digital mental health intervention efficacy. However, only a few commercial game\u2013based interventions are available. We suggest that the key challenge in their development reflects the tension between the 2 underlying paradigms, health care and entertainment, which have disparate goals and processes in digital development. We describe 3 approaches currently used to negotiate the 2 paradigms: the gamification of health care software, designing serious games, and purpose shifting existing entertainment games. We advanced an integrative framework to focus attention on 4 key themes in intervention development: target audience, engagement, mechanisms of action, and health-related effectiveness. On each theme, we show how the 2 paradigms contrast and can complement each other. Finally, we consider the 4 interdependent themes through the new product development phases from concept to production. Our viewpoint provides an integrative synthesis that facilitates the research, design, and development of game-based digital mental health interventions.",
+      "openAccessPdf": {
+        "url": "https://games.jmir.org/2023/1/e42173/PDF",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10507521, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "267756911",
+      "paperId": "782e51c4cfb294d8f69278b8863de472fd6e3b06",
+      "title": "Effects of game-based physical education program on enjoyment in children and adolescents: a systematic review and meta-analysis",
+      "abstract": "Objective The objective of this study was to conduct a systematic review to summarize and assess the advancements lately made on the enjoyable impacts of game-based physical education interventions on children and adolescents. Additionally, it attempted to identify the effects and variables influencing the enjoyable outcomes of children and adolescents\u2019 engagement in physical education games, through meta-analysis. Methods This study involves a comprehensive search of different databases like Web of Science, PubMed, Embase, EBSCOhost, Cochrane, and Scopus. Specific criteria are established for the selection process to make sure the relevant literature included. The quality assessment of the included researches is conducted based on the guidelines outlined in the Cochrane 5.1 handbook. Review Manager 5.3 software is employed to synthesis the effect sizes. Additionally, bias is assessed using funnel plots, and to identify potential sources of heterogeneity, subgroup analyses are performed. Results A total of 1907 academic papers, out of which 2 articles were identified via other data sources. The present study examined the impact of a pedagogical intervention involving physical education games on the enjoyment experienced by children and adolescents. The results indicated a significant positive effect (MD\u2009=\u20090.53, 95%CI:[0.27,0.79], P\u2009<\u20090.05) of this intervention on enjoyment. Subgroup analyses further revealed that both boys (MD\u2009=\u20090.31, 95%CI:[0.13,0.50], P\u2009<\u20090.05) and girls (MD\u2009=\u20090.28, 95%CI:[0.05,0.51], P\u2009<\u20090.05) experienced increased pleasure compared to traditional physical education. Additionally, children under 12\u2009years of age (MD\u2009=\u20090.41, 95%CI:[0.17,0.64], P\u2009<\u20090.05) benefited from sessions lasting at least 30\u2009minutes or more per session (MD\u2009=\u20090.40, 95%CI:[0.19,0.60], P\u2009<\u20090.05), occurring 1 to 3 times per week (MD\u2009=\u20090.28, 95%CI:[0.16,0.40], P\u2009<\u20090.05), and lasting for more than 3\u2009weeks (MD\u2009=\u20090.81, 95%CI:[0.29,1.34], P\u2009<\u20090.05). These findings suggest that the implementation of physical education games can be an effective approach to teaching this subject. Conclusions 1) Interventions using physical games have been shown to yield beneficial outcomes in terms of enhancing the enjoyment experienced by children and adolescents. 2) The effectiveness of treatments aimed at promoting enjoyment among children and adolescents is influenced by several aspects, including gender, age, duration and frequency of physical activity, as well as the specific cycle of activity used.",
+      "openAccessPdf": {
+        "url": "https://bmcpublichealth.biomedcentral.com/counter/pdf/10.1186/s12889-024-18043-6",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10875794, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "269381523",
+      "paperId": "6a4b76586f538498801eb8c8caa0b12b8cdd5be5",
+      "title": "Exploring Common Game Elements in Serious Game Interventions for Health and Obesity Awareness in Children: A Systematic Review",
+      "abstract": "Obesity is a growing health challenge. Serious game interventions can increase awareness of health and obesity, especially among children, and the effectiveness of these interventions depends on specific game elements. This review aimed to identify the most common game elements in serious game interventions for raising awareness about obesity in children. We conducted a literature search in the ACM digital library, IEEE Xplore, and Scopus databases for serious games designed and developed for obesity or health awareness. The extracted game elements are based on a pyramid with three categories: components, mechanics, and dynamics, according to Werbach and Hunter (2012). Each dimension, or category, consisted of various game elements. 1349 articles were identified. We found 27 game elements distributed across the 17 selected studies. The most common game elements were \u2018Points,\u2019 \u2018Quests,\u2019 \u2018Challenges,\u2019 \u2018Feedbacks,\u2019 \u2018Constraints,\u2019 \u2018Progression,\u2019 \u2018Avatar,\u2019 \u2018Win States,\u2019 \u2018Achievement,\u2019 and \u2018Rewards.\u2019 Serious game interventions for health promotion in children include multiple game elements that are crucial in designing and developing a game. The inclusion of these game elements depends on the learning outcomes and the purpose of the game.",
+      "openAccessPdf": {
+        "url": "https://online-journals.org/index.php/i-jet/article/download/48005/14873",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3991/ijet.v19i04.48005?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3991/ijet.v19i04.48005, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "278430887",
+      "paperId": "fd74d34ec77c8521371460a782ce4d99b4077a13",
+      "title": "Review of Game Features to Develop a Serious Game Model for Mental Health Awareness",
+      "abstract": "The increasing prevalence of mental health challenges, such as anxiety and depression, necessitates innovative strategies for effective intervention. Despite the potential of digital games to enhance mental health awareness, many existing designs lack the integration of essential features to achieve educational and medical goals. This study addresses this gap by reviewing and identifying appropriate features in serious game design model to increase mental health awareness. By analysing research from 2016 to 2023, the study integrates important game features, including mechanics, dynamics, aesthetics, and educational content. The resulting serious game design model combines the Mechanics-Dynamics-Aesthetics (MDA) framework and the Serious Game Design Assessment (SGDA) framework, ensuring a balance between education and entertainment. Critical sub features include technical accessibility, rules, goals, feedback mechanisms, rewards, levels, challenges, narrative elements, social connections, and cognitive-behavioural therapy (CBT) principles. This comprehensive model supports the creation of an effective tool that educates and engages users, significantly enhancing mental health awareness. The findings suggest that well-structured game designs are powerful mental health education and advocacy tools, opening new avenues for research and application across various demographic groups and settings.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/CIITE62244.2024.10987762?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/CIITE62244.2024.10987762, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "52293941",
+      "paperId": "ee5e48b64ce25019b850d77320a5a8f2d262058e",
+      "title": "Improving Sexual Health Education Programs for Adolescent Students through Game-Based Learning and Gamification",
+      "abstract": "An effective innovative pedagogy for sexual health education is required to meet the demands of technology savvy digital natives. This study investigates the extent to which game-based learning (GBL) and gamification could improve the sexual health education of adolescent students. We conducted a randomized control trial of GBL and gamification experimental conditions. We made a comparison with traditional teaching as a control condition in order to establish differences between the three teaching conditions. The sexual health education topics were delivered in a masked fashion, 40-min a week for five weeks. A mixed-method research approach was uses to assess and analyze the results for 120 students from a secondary school in Dar Es Salaam, Tanzania. Students were divided into groups of 40 for each of the three teaching methods: GBL, gamification, and the control group (the traditional teaching method). The average post-test scores for GBL (Mean = 79.94, SD = 11.169) and gamification (Mean = 79.23, SD = 9.186) were significantly higher than the control group Mean = 51.93, SD = 18.705 (F (2, 117) = 54.75, p = 0.001). Overall, statistically significant differences (p \u2264 0.05) were found for the constructs of Motivation, Attitude, Knowledge, and Engagement (MAKE). This study suggests that the two innovative teaching approaches can be used to improve the sexual health education of adolescent students. The methods can potentially contribute socially, particularly in improving sexual health behaviour and adolescents\u2019 knowledge in regions plagued by years of sexual health problems, including HIV/AIDS.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/1660-4601/15/9/2027/pdf?version=1537177923",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC6163657, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "270331475",
+      "paperId": "54397d360dbdeabf7b63f2fc03dedd2240c818c2",
+      "title": "Efficacy of a Mental Health Game-Board Intervention for Adolescents in Remote Areas: Reducing Stigma and Encouraging Peer Engagement",
+      "abstract": "\n \n A good understanding of health-related information is crucial for people to make informed decisions about their well-being. Mental health disorders like depression and anxiety can have a significant impact on one's quality of life. Unfortunately, not everyone has equal access to resources and health education, hindering their health literacy. Adolescents in remote areas with mental health issues have more difficulties in addressing their disorder due to the limited resources available, which can have long-term consequences. Peer support interventions have successfully promoted behavioral changes and addressed mental health problems. Digital and online game-based learning has widely been used in mental health education. Board games have several advantages over digital game-based learning in improving the effectiveness of game-based learning in mental health education among adolescents in remote areas.\n \n \n \n This study examined the effectiveness of game-based learning using a board game called \u201cCarpe Diem\u201d in adolescent mental health intervention. Our focus was to assess the effect of board games on awareness, peer involvement, and stigma about adolescent mental health.\n \n \n \n \n We used a mixed-methods approach with an embedded experimental model involving 45 senior high-school students chosen using cluster random sampling to represent the variety of school characteristics in Kupang City, Indonesia, in January 2020. Quantitative data were collected through a non-control group quasi-experimental design using pre- and post-tests with open-ended and post-exposure questionnaires. Qualitative data were collected through a focus group discussion and further analyzed using content analysis.\n \n \n \n \n The quantitative pre-post test results showed an increased average score with significant differences in stigma and awareness of mental health problems. The content analysis showed that the Carpe Diem board game could help decrease stigma, increase awareness of mental health problems, and encourage peer engagement in health-seeking behavior. However, we also discovered that the board game needed improvements in its integration with the formal curriculum and real-life situations.\n \n \n \n \n Adding adjuvant interventions, such as game-based learning, to conventional psychoeducation strategies can improve awareness, decreasing stigma and positive peer involvement in health-seeking behaviors for adolescents' mental health in similar characteristics regions. Further improvement is still needed to improve the efficacy of the Carpe Diem.\n \n",
+      "openAccessPdf": {
+        "url": "https://openpublichealthjournal.com/VOLUME/17/ELOCATOR/e18749445310785/PDF/",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2174/0118749445310785240603045859?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2174/0118749445310785240603045859, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "20511555",
+      "paperId": "d574f21b49492e16340b3ee9f3d86fe82917caac",
+      "title": "Adolescent pregnancy prevention by health education computer games: computer-assisted instruction of knowledge and attitudes.",
+      "abstract": "Adolescents enjoy animated-action computer games that capture and hold attention. In this study, the use of computer-assisted instruction in improving knowledge and attitudes in favor of decreased teenage pregnancy is evaluated. Computer-assisted health education is an interactive process and simulates reality. Teenagers explore alternatives and outcomes, and experience consequences of behavioral choices. Two games were designed to promote understanding of the impact and cost of sexual behaviors and parenthood, as well as provide sexual survival skills. Educational evaluation in high schools showed improvements in knowledge and attitudes in these sensitive areas. Test instruments based on the content of each game were developed to assess the impact of the two interventions. Half of the 718 teenagers used the educational programs, and half served as matched control subjects who did not use computer games. Players rated the games highly and evaluated them positively. Measures of 19 factual and psychologic factors associated with pregnancy and parenting were separately made for control and experimental groups. Teenagers who played the games gained knowledge and positive attitude changes to a significantly greater extent than did the comparison group. \"The Baby Game!\" users increased their knowledge of costs of birth and of costs in money and time of child rearing. \"Romance!\" users would seek more professional help, had a better understanding of risk of pregnancy, learned more effective means of contraception, and had greater acceptance of oral contraceptives. Teachers and teenagers found the computer games acceptable and fun, and the games reduced counseling time in physician's offices. Computer-assisted instruction is a useful means of providing health education and a promising intervention for adolescent pregnancy.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1542/peds.83.5.742?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1542/peds.83.5.742, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "277922585",
+      "paperId": "b486cfda6b623a8b896bf9453861e4bd83d4945b",
+      "title": "The impact of online games on changing children's behavior at SMP Muhammadiyah",
+      "abstract": "This research aims impact of online gaming on changes in children's behavior, focusing on its negative impact on social and emotional development at SMP Muhammadiyah 1 Berbah. The method used was descriptive qualitative, this study involved six parents, six students, and one teacher, using observation, interviews, and documentation for data collection. The results showed that online gaming positively improved technological understanding, but negatively impacted social interaction, emotional stability, and eye health. Factors contributing to gaming addiction include lack of self-control and parental attention. This study underscores the important role of parents and teachers in managing students' use of technology to reduce adverse impacts, such as antisocial behavior and decreased academic performance. Additionally, the study highlights the need for balanced digital engagement strategies to help children develop healthier gaming habits. Future research could explore intervention programs that promote responsible gaming while enhancing students' social and emotional well-being.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.63617/jipe.v2i1.32?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.63617/jipe.v2i1.32, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "272119502",
+      "paperId": "2a49c9c928262d8ca978cfb984e59c2b7671f835",
+      "title": "How to Play a Game Properly \u2013 Enhancing Obstetrics and Gynecology Education through Gamification: A Scoping Review",
+      "abstract": "Abstract Background Effective healthcare relies on well-trained professionals, and the quality of their training is dependent on appropriate learning methods and assessment techniques. Gamification, the use of game mechanics in non-game environments, has emerged as a promising strategy in medical education. This review explores the applicability and effectiveness of gamification in obstetrics and gynecology education. Methods Adhering to PRISMA guidelines, a comprehensive search was conducted on PubMed, Google Scholar, Embase, and Medline databases from January to March 2023. The search terms included \u201cmedical students OR residents OR physicians OR midwives AND games OR educational games OR serious games AND gynecology OR obstetrics\u201d. The inclusion criteria encompassed studies published in English or German from 1990 to March 2023, focusing on gamification in gynecology and obstetrics education. Data extraction and analysis were structured using the PICOS framework. Results The review identified various studies demonstrating the effectiveness of gamification in obstetrics and gynecology education. Gaming shows like Jeopardy significantly boosted knowledge retention and engagement. VR technologies, such as Second Life, enhanced emergency and surgical training. Improvisational games improved empathy skills, though requiring reinforcement. Video games and laparoscopy trainers showed promise in enhancing surgical skills, with gamers performing better in initial tasks. Custom-developed games like Play and Learn for Surgeons significantly improved procedural skills. Discussion Gamification in obstetrics and gynecology education boosts learner engagement, knowledge retention, and practical skills. VR technologies and video games are effective for surgical training, while custom games can enhance specific procedural skills. Further research is needed to optimize and integrate gamification strategies into standard curricula, offering a modern approach to equip healthcare professionals with essential skills and knowledge.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1055/a-2379-8729",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11623999, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while the related papers extensively cover digital serious games [0, 1, 5, 7] and tabletop games [6] for adolescent health education, none propose a hybrid intervention that uniquely combines digital and physical tabletop elements. Papers like [1] discuss integrating paradigms and [4] uses the MDA framework, but the specific comparative efficacy study of a hybrid format versus purely digital or tabletop versions for health parameters like food consumption, sleep, and physical activity is not addressed in the provided literature. This combination and direct comparison represent a new approach."
+}

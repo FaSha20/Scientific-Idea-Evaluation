@@ -1,19 +1,65 @@
 import asyncio
 from typing import List, Dict, Any
-from transformers import AutoTokenizer
-from adapters import AutoAdapterModel
+# from transformers import AutoTokenizer
+# from adapters import AutoAdapterModel
+from sentence_transformers import SentenceTransformer
 import torch
 
-tokenizer = AutoTokenizer.from_pretrained("allenai/specter2_base")
-model = AutoAdapterModel.from_pretrained("allenai/specter2_base")
-model.load_adapter("allenai/specter2", source="hf", load_as="specter2", set_active=True)
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-model.to(device)
+# tokenizer = AutoTokenizer.from_pretrained("allenai/specter2_base")
+# model = AutoAdapterModel.from_pretrained("allenai/specter2_base")
+# model.load_adapter("allenai/specter2", source="hf", load_as="specter2", set_active=True)
+# device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+# model.to(device)
 
+model = SentenceTransformer('all-MiniLM-L6-v2')
 
-class Specter2Embedding:
+# class Specter2Embedding:
+#     def __init__(self):
+#         self.tokenizer = tokenizer
+#         self.model = model
+
+#     async def embed_batch(
+#         self, batch_keys: List[str], idea_papers: Dict[str, Any]
+#     ) -> List[Dict[str, Any]]:
+#         texts = []
+#         corpus_ids = []
+#         for corpus_id in batch_keys:
+#             paper_data = idea_papers.get(corpus_id, {})
+#             title = (
+#                 " " if paper_data.get("title", None) is None else paper_data["title"]
+#             )
+#             abstract = (
+#                 " "
+#                 if paper_data.get("abstract", None) is None
+#                 else paper_data["abstract"]
+#             )
+#             text = title + self.tokenizer.sep_token + abstract
+#             texts.append(text)
+#             corpus_ids.append(corpus_id)
+
+#         loop = asyncio.get_running_loop()
+#         embeddings = await loop.run_in_executor(None, self._encode_texts, texts)
+#         return [
+#             {"corpusId": cid, "embedding": {"vector": emb}}
+#             for cid, emb in zip(corpus_ids, embeddings)
+#         ]
+
+#     def _encode_texts(self, texts: List[str]) -> List[List[float]]:
+#         inputs = self.tokenizer(
+#             texts,
+#             padding=True,
+#             truncation=True,
+#             return_tensors="pt",
+#             return_token_type_ids=False,
+#             max_length=512,
+#         ).to(device)
+#         with torch.no_grad():
+#             output = self.model(**inputs)
+#         embeddings_tensor = output.last_hidden_state[:, 0, :]
+#         return embeddings_tensor.detach().cpu().numpy().tolist()
+
+class Specter2Embedding:  # Rename class if desired, e.g., CpuFriendlyEmbedding
     def __init__(self):
-        self.tokenizer = tokenizer
         self.model = model
 
     async def embed_batch(
@@ -23,15 +69,9 @@ class Specter2Embedding:
         corpus_ids = []
         for corpus_id in batch_keys:
             paper_data = idea_papers.get(corpus_id, {})
-            title = (
-                " " if paper_data.get("title", None) is None else paper_data["title"]
-            )
-            abstract = (
-                " "
-                if paper_data.get("abstract", None) is None
-                else paper_data["abstract"]
-            )
-            text = title + self.tokenizer.sep_token + abstract
+            title = paper_data.get("title", "") or " "
+            abstract = paper_data.get("abstract", "") or " "
+            text = title + " " + abstract  # Simplified concatenation
             texts.append(text)
             corpus_ids.append(corpus_id)
 
@@ -43,18 +83,9 @@ class Specter2Embedding:
         ]
 
     def _encode_texts(self, texts: List[str]) -> List[List[float]]:
-        inputs = self.tokenizer(
-            texts,
-            padding=True,
-            truncation=True,
-            return_tensors="pt",
-            return_token_type_ids=False,
-            max_length=512,
-        ).to(device)
-        with torch.no_grad():
-            output = self.model(**inputs)
-        embeddings_tensor = output.last_hidden_state[:, 0, :]
-        return embeddings_tensor.detach().cpu().numpy().tolist()
+        # Sentence-BERT encodes directly
+        embeddings = self.model.encode(texts, convert_to_numpy=True)
+        return embeddings.tolist()
 
 
 async def get_embeddings_ideapapers(

@@ -1,0 +1,137 @@
+{
+  "idea": "Design and implement a gamified crowdsourcing application to collect data on student learning behaviors in science education, and analyze how Computational Thinking (CT) principles can be applied to improve educational strategies.",
+  "papers": [
+    {
+      "corpusId": "258650261",
+      "paperId": "8b64ef3cc981cf4168cd64bf47401296ad1eae48",
+      "title": "Exploring Gamification Approaches for Enhancing Computational Thinking in Young Learners",
+      "abstract": "The integration of computational thinking (CT) in mathematics education is increasingly important due to its intersections with mathematical thinking and its role in the 21st century. Recent years have seen a growing interest in the use of innovative tools to enhance mathematics education, including the exploration of gamification techniques to improve student engagement. While previous research suggests that the inclusion of CT activities at an early age can positively impact students\u2019 motivation and CT skills, the potential benefits of incorporating gamification techniques into CT instruction remain unexplored. In this study, we investigated the impact of shallow and deep gamification techniques on the CT skills and the intrinsic and extrinsic motivation of second-grade students in a blended teaching sequence that combined both unplugged and plugged CT activities. A quasi-experimental design was used with a control group and an experimental group. The findings suggest that both shallow and deep gamification techniques can be effective in improving CT skills in young students, but deep gamification may have a stronger impact on motivation. These results contribute to the growing body of literature on the integration of gamification techniques in CT instruction.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2227-7102/13/5/487/pdf?version=1683796620",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/educsci13050487?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/educsci13050487, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "245706584",
+      "paperId": "a3f025c995de2c4e77c470e472272a4a3a7c761c",
+      "title": "Exploring the Concept of Computational Thinking in STEM Education",
+      "abstract": "Computational thinking (CT) term came into extensive use as an accepted term in recent years between practitioners and researchers in the educational field. It was predicted that CT would be a primary ability which would harmonize reading, writing and arithmetic intended for Science Technology Engineering and Medicine (STEM) students and educators to sustain scientific revolution. The incorporation at earlier stages of CT and related concepts to students' education has gained significance and is paramount evidenced by the changes in policy, curriculum and practice. This work deals with the computational education considerations for the Freshman Engineering Course learners, a step further than teaching with programming and employing CT elements for enhancing student's problem-solving abilities and logical thoughts which benefit to a great extent throughout the student's learning expedition. Finally, the outcomes achieved have been presented and suggesting what should be done on bringing computational thinking into classes",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/WEEF/GEDC53299.2021.9657230?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/WEEF/GEDC53299.2021.9657230, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "271564862",
+      "paperId": "42d94df5f2241647b7a851938efc62a5b0b43342",
+      "title": "Integration of Computational Thinking in Learning Computer Programming with Gamification Elements to Foster Student Programming Skill and Student Performance",
+      "abstract": "The integration of computational thinking with gamification elements has emerged as a promising approach to enhancing students' programming skills in computer programming education. However, the current state of learning computer programming with computational thinking remains unclear and confusing, leading to a lack of understanding and a decrease in performance among students. Therefore, this study aims to address this issue by investigating the integration of computational thinking in learning computer programming with gamification elements to foster students' programming skills. This research assesses the effects of these learning activities on students' programming skills and performance. Using a quasiexperimental design, the study focuses on designing computer programming learning activities based on computational thinking strategies with gamification elements. The research methodology includes expert validation, pre-activity and postactivity assessments, as well as pre-tests and post-tests. The expert validation process yielded positive feedback, indicating a good understanding of the learning activities. The pre-activity and post-activity assessments demonstrated a significant improvement in students' programming skills, with post-activity scores being higher than pre-activity scores, as confirmed by paired sample t-test analysis. Furthermore, the pre-test and post-test results showed a significant difference, indicating that the learning activities had a significant impact on students' performance. This research study provides valuable insights into the integration of computational thinking and gamification in learning computer programming. The findings support the effectiveness of this approach in fostering students' programming skills and improving the performance of the learning experience.",
+      "openAccessPdf": {
+        "url": "https://itlj.utm.my/index.php/itlj/article/download/156/139",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.11113/itlj.v8.156?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.11113/itlj.v8.156, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "262602057",
+      "paperId": "57b417319e1153178c375a8ed8eb0d091f66a10b",
+      "title": "Enhancing Student Motivation and Engagement through a Gamified Learning Environment",
+      "abstract": "Gamification is a viable strategy used to enhance motivation and engagement in programming classes among students. However, automated evaluation capabilities, which are crucial for giving students fast and correct feedback, are frequently lacking in currently available gamification technologies. This study proposes a novel web-based application that combines automated programming assessment features with gamification concepts; the aim is to provide students taking a programming course with an engaging learning environment. A survey conducted with 215 undergraduate students assessed how the tool affected the motivation and engagement of students. The findings show that the tool had a beneficial impact on students\u2019 willingness to participate in class, study, increase their self-confidence, engage in healthy competition with peers, and learn from their mistakes. The qualitative feedback that students offered regarding the features of the tool that they liked best is also covered in the study. This paper contributes to the field of programming education by presenting a detailed gamified tool, incorporating automated evaluation and gamification in a web-based platform.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2071-1050/15/19/14119/pdf?version=1695537344",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/su151914119?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/su151914119, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "268442734",
+      "paperId": "d78d8f85659f1f8f62123da228c6b9905c36c9f9",
+      "title": "Enhancing Computational and Data Science Thinking Skills for K-12 Education",
+      "abstract": "During the period of the digital revolution, computational thinking (CT) has become a crucial skill that is not only important in the fields of programming and computer science, but also in developing problem-solving abilities, designing systems, and understanding human behavior, all of which are essential for success in the contemporary world. This research examines the crucial significance of CT in K-12 education by doing a thorough assessment and analysis of existing material. The argument posits that CT surpasses conventional educational limitations by equipping students with vital skills to navigate and actively participate in an ever-expanding digital society. This research illustrates practical methods for improving students' computational and statistical thinking abilities through the analysis of two real-life case studies. The aforementioned case studies offer valuable insights into successful approaches to incorporating CT into educational curricula. Furthermore, they underscore the favorable effects of such integration on students' cognitive development. The report additionally examines the difficulties associated with the implementation of CT instruction and puts forth suggestions for educators and policymakers. The primary objective is to emphasize the imperative nature of CT within the K-12 educational framework, establishing it as a fundamental element in equipping young individuals with the cognitive tools required to navigate the intricate challenges of the contemporary, technology-driven society.",
+      "openAccessPdf": {
+        "url": "https://lnep.ewapublishing.org/media/fb0cc621b9444209bc7273b326db8b15.marked_LEX1dPt.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.54254/2753-7048/43/20240609?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.54254/2753-7048/43/20240609, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "255966981",
+      "paperId": "77a7d4e234c42c41471e38d2b74dd72d5fe78574",
+      "title": "A gamified approach for improving the learning performance of K-6 students using Easter eggs",
+      "abstract": "Gamification is mainly used to increase user engagement and motivation, hence increasing the user base and user activity. Defined by applying game elements to non-gaming contexts, gamification is mostly integrated with software applications in order to provide a gameful experience for users. Education has been one of the areas where gamification studies have focused a lot during the last decade. Young students with the age range of 7\u201312\u00a0years old (K-6) require different teaching methods to use their full potential. However, the methods and principles presented in studies on gamification and its application in education are not dedicated to K-6 students. Furthermore, the evolution of video games has brought new opportunities to develop new gamification elements and principles. In this research, the easter egg element has been implemented as a gamification element. Easter eggs can trigger children\u2019s curiosity by encouraging them to find all the Easter eggs, promising special rewards and perks. Additionally, a gamified approach is proposed for implementing a gamified software application for K-6 students. Based on the proposed approach, Science Island is implemented as an online gamified web application for K-6 students. In order to assess the proposed approach, a group of 47 sixth-grade students was selected to use the application for an observation period of 2\u00a0months. Feedbacks from students showed that more than 82% of the students agreed with the effectiveness of gamification in their educational performance. Additionally, the results from the data analysis revealed that students\u2019 learning performance was improved significantly after applying gamification elements; showing an increase of 0.63 in average quiz score from the second month compared to the first month. Furthermore, the user activity rate at the end of the observation period showed increased motivation among students for using the software application.",
+      "openAccessPdf": {
+        "url": "https://link.springer.com/content/pdf/10.1007/s11042-023-14356-7.pdf",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC9843660, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "270599362",
+      "paperId": "22f4b3f84db2e0af01a39d9247a3759e81f24c7c",
+      "title": "The Impact and Reconstruction of Computational Thinking on Educational Models in the Era of Artificial Intelligence",
+      "abstract": "This paper explores the impact and reconstruction of computational thinking on educational models in the era of artificial intelligence. With the rapid advancement of artificial intelligence technologies, the importance of computational thinking in the field of education is becoming increasingly prominent. The paper first introduces the concept of computational thinking and its significance in the era of artificial intelligence, then discusses the evolution of traditional educational models in the context of artificial intelligence and the need for adaptation. It further analyzes the influence of computational thinking on education, including integrating computational thinking into the curriculum, developing problem-solving skills, and fostering creativity and innovation. Lastly, strategies for restructuring educational models are proposed, such as promoting technology-driven learning, encouraging collaborative and project-based learning, and enhancing teacher training and professional development. The paper also discusses challenges and considerations, such as addressing equity and access issues and ensuring ethical use of artificial intelligence in education. Finally, future prospects and recommendations are provided, emphasizing leveraging computational thinking for enhanced educational outcomes and advocating for a holistic approach to educational transformation.",
+      "openAccessPdf": {
+        "url": "https://drpress.org/ojs/index.php/ijeh/article/download/22444/21998",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.54097/e2s41q04?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.54097/e2s41q04, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "281135636",
+      "paperId": "f8286d93edeaea02d3dc14af4a41d06c37f4e0f9",
+      "title": "Integrating Energy Literacy and Computational Thinking in Secondary Education: A Rasch-Based Analysis to Support Game-Based Physics Learning",
+      "abstract": "The urgency of global energy and environmental challenges underscores the importance of integrating energy literacy and computational thinking (CT) in secondary science education. This study investigates the impact of a digital game-based learning intervention aimed at enhancing these competencies within the physics curriculum. Using a static-group pretest-posttest design, 72 senior high school students were divided into an experimental group receiving game-based instruction and a control group experiencing conventional teaching. A 20-item multiple-choice test was developed and analyzed using the Rasch model. Findings revealed that the experimental group achieved significantly higher post-test ability scores (1.66 logits) than the control group (0.97 logits), indicating a shift toward higher ability levels. Students exposed to the game demonstrated stronger capabilities in integrating conceptual understanding of energy systems with systematic problem-solving strategies, as well as in tasks requiring advanced reasoning, pattern recognition, and abstraction. However, some high-level competencies\u2014particularly those involving the synthesis of conceptual knowledge with algorithmic thinking\u2014remained challenging. The results suggest that digital game-based learning can effectively foster deeper, multidimensional competencies in physics education, yet further refinements in game design, especially in scaffolding complex problem scenarios and promoting structured reflection, are essential to maximize its educational impact.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.29303/jppipa.v11i8.11703?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.29303/jppipa.v11i8.11703, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "278183322",
+      "paperId": "ff5b62db038349cfa1cc4f5c257a8437e69910b6",
+      "title": "Enhancing Learning Creativity and Computational Thinking through Coding-Based Flipbook Media in Elementary Education",
+      "abstract": "This study addresses the issue of low learning motivation, limited student understanding of science concepts, and the lack of diverse instructional media in fifth-grade elementary classrooms. These conditions necessitate solutions through interactive and innovative learning approaches. The research aims to design, evaluate the validity, practicality, and effectiveness of coding-based flipbook learning media to enhance students\u2019 learning creativity and computational thinking skills. This study employs a quantitative design using a pretest-posttest control group model. The research subjects consist of 36 fifth-grade students. Data were collected through a learning creativity questionnaire and a computational thinking test. Data analysis was conducted using inferential t-tests to determine significant differences between experimental and control groups. The findings reveal that coding-based flipbook media exhibit high validity and practicality levels and are significantly effective in improving students\u2019 learning creativity and computational thinking skills. These findings provide a relevant solution to the issues of low learning motivation, limited concept understanding, and inadequate instructional media in the classroom. In conclusion, coding-based flipbook media represent an effective and innovative approach to supporting science education in elementary schools.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.23887/jet.v1i1.91520",
+        "status": "GOLD",
+        "license": "CCBYSA",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.23887/jet.v1i1.91520?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.23887/jet.v1i1.91520, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "256221129",
+      "paperId": "68235ee71473e4d5730b069968d3f5bc52266b4e",
+      "title": "Biological evolution learning and computational thinking: Enhancing understanding through integration of disciplinary core knowledge and scientific practice",
+      "abstract": "ABSTRACT The purpose of this study was to quantitatively assess the integration of computational thinking with learning about biological evolution. Specifically, we investigated the effectiveness of a framework from a recently developed learning progression that emphasises the complex nature of teaching both computational thinking and biological evolution. Computational thinking is a concept introduced by relatively recent science education reform efforts. For many educators, the notion of computational thinking is unclear making it difficult to integrate into instruction. High school student participants engaged in a quasi-experimental design study. Interventions integrating computational thinking and evolution concepts were used synonymously with assessments to identify change in both student biological evolution knowledge and computational knowledge over time. Students deepened their knowledge in both areas; however, one intervention was more robust in increasing both knowledge of computational thinking and biological evolution. The results warrant future research in these areas and suggest that computational thinking deserves a much greater emphasis within biology classrooms. It also supports the learning progression\u2019s model of weaving disciplinary core ideas with scientific practices to deepen students\u2019 science learning.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/09500693.2022.2160221?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/09500693.2022.2160221, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0], [2], and [5] explore gamification for education and CT, and [7] and [9] apply CT to science and biology, no single paper proposes a crowdsourcing application to collect student behavior data specifically for analyzing how CT can improve science education strategies. This combination of a gamified crowdsourcing platform for data collection with the analytical goal of refining educational strategy through CT principles represents a unique synthesis not found in the provided literature."
+}

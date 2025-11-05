@@ -1,0 +1,137 @@
+{
+  "idea": "Using reinforcement learning for optimizing neural network architectures.",
+  "papers": [
+    {
+      "corpusId": "268692053",
+      "paperId": "2826f270ac114fdfe328684f5a2d7dfdf8a4b8c2",
+      "title": "Evolution and Efficiency in Neural Architecture Search: Bridging the Gap Between Expert Design and Automated Optimization",
+      "abstract": "The paper provides a comprehensive overview of Neural Architecture Search (NAS), emphasizing its evolution from manual design to automated, computationally driven approaches. It covers the inception and growth of NAS, highlighting its application across various domains, including medical imaging and natural language processing. The document details the shift from expert-driven design to algorithm-driven processes, exploring initial methodologies like reinforcement learning and evolutionary algorithms. It also discusses the challenges of computational demands and the emergence of efficient NAS methodologies, such as Differentiable Architecture Search and hardware-aware NAS. The paper further elaborates on NAS's application in computer vision, NLP, and beyond, demonstrating its versatility and potential for optimizing neural network architectures across different tasks. Future directions and challenges, including computational efficiency and the integration with emerging AI domains, are addressed, showcasing NAS's dynamic nature and its continued evolution towards more sophisticated and efficient architecture search methods.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.33140/jmtcm.03.03.01",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "146120824",
+      "paperId": "9c919f435d6a27706e1c55ca180b96ee7c122609",
+      "title": "A Survey on Neural Architecture Search",
+      "abstract": "The growing interest in both the automation of machine learning and deep learning has inevitably led to the development of a wide variety of automated methods for neural architecture search. The choice of the network architecture has proven to be critical, and many advances in deep learning spring from its immediate improvements. However, deep learning techniques are computationally intensive and their application requires a high level of domain knowledge. Therefore, even partial automation of this process helps to make deep learning more accessible to both researchers and practitioners. With this survey, we provide a formalism which unifies and categorizes the landscape of existing methods along with a detailed analysis that compares and contrasts the different approaches. We achieve this via a comprehensive discussion of the commonly adopted architecture search spaces and architecture optimization algorithms based on principles of reinforcement learning and evolutionary algorithms along with approaches that incorporate surrogate and one-shot models. Additionally, we address the new research directions which include constrained and multi-objective architecture search as well as automated data augmentation, optimizer and activation function search.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1905.01392, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "245817957",
+      "paperId": "760ca2fa55c968a07b4e2a7a31b34079fd3895dd",
+      "title": "Automated Model Generation for Machinery Fault Diagnosis Based on Reinforcement Learning and Neural Architecture Search",
+      "abstract": "In recent years, deep learning (DL)-based fault diagnosis methods have demonstrated significant success in various domains due to their high accuracy. Similar to other data-driven techniques, DL models are application-specific and strongly depend on the data which they are developed upon. Different DL models need to be designed for different tasks. In addition, manual-tuning of the DL structures and associated parameters as part of the model design is a trial-and-error optimization process, which is time-consuming and sensitive to changes. To address these limitations, this article presents a reinforcement learning (RL) and neural architecture search (NAS)-based automatic modeling framework (RL-NAS) for fault diagnosis of machinery. The RL-NAS method can adaptively and automatically design high-accuracy network models according to the intended diagnosis tasks. A weight-sharing mechanism has been developed to alleviate the bottleneck of NAS where the computation time increases exponentially with the expansion of the search space and the deepening of the model structure. To evaluate its effectiveness, efficiency, and reproducibility, the proposed framework is validated on five datasets from different institutes, spanning the applications of rolling element bearings, gears, and ball screws. The results show that for all five applications, the RL-NAS method successfully searched out diagnostics models with over 97% accuracy within a short time, from 40 s to 30 min depending on the complexity of the diagnosis task, showing good performance of the proposed method.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/tim.2022.3141166?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/tim.2022.3141166, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "255942448",
+      "paperId": "3a2ce70ff9854a354006b5ea63aaa28b8a553dcb",
+      "title": "DQNAS: Neural Architecture Search using Reinforcement Learning",
+      "abstract": "\u2014 Convolutional Neural Networks have been used in a variety of image related applications after their rise in popularity due to ImageNet competition. Convolutional Neural Networks have shown remarkable results in applications including face recognition, moving target detection and tracking, classification of food based on the calorie content and many more. Designing of Convolutional Neural Networks requires experts having a cross domain knowledge and it is laborious, which requires a lot of time for testing different values for different hyperparameter along with the consideration of different configurations of existing architectures. Neural Architecture Search is an automated way of generating Neural Network architectures which saves researchers from all the brute-force testing trouble, but with the drawback of consuming a lot of computational resources for a prolonged period. In this paper, we propose an automated Neural Architecture Search framework DQNAS, guided by the principles of Reinforcement Learning along with One-shot Training which aims to generate neural network architectures that show superior performance and have minimum scalability problem.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2301.06687",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2301.06687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "279410187",
+      "paperId": "cefb8b72dc03e534d7011913e0efdf02ebc755b2",
+      "title": "MARCO: Hardware-Aware Neural Architecture Search for Edge Devices with Multi-Agent Reinforcement Learning and Conformal Prediction Filtering",
+      "abstract": "This paper introduces MARCO (Multi-Agent Reinforcement learning with Conformal Optimization), a novel hardware-aware framework for efficient neural architecture search (NAS) targeting resource-constrained edge devices. By significantly reducing search time and maintaining accuracy under strict hardware constraints, MARCO bridges the gap between automated DNN design and CAD for edge AI deployment. MARCO's core technical contribution lies in its unique combination of multi-agent reinforcement learning (MARL) with Conformal Prediction (CP) to accelerate the hardware/software co-design process for deploying deep neural networks. Unlike conventional once-for-all (OFA) supernet approaches that require extensive pretraining, MARCO decomposes the NAS task into a hardware configuration agent (HCA) and a Quantization Agent (QA). The HCA optimizes high-level design parameters, while the QA determines per-layer bit-widths under strict memory and latency budgets using a shared reward signal within a centralized-critic, decentralized-execution (CTDE) paradigm. A key innovation is the integration of a calibrated CP surrogate model that provides statistical guarantees (with a user-defined miscoverage rate) to prune unpromising candidate architectures before incurring the high costs of partial training or hardware simulation. This early filtering drastically reduces the search space while ensuring that high-quality designs are retained with a high probability. Extensive experiments on MNIST, CIFAR-10, and CIFAR-100 demonstrate that MARCO achieves a 3-4x reduction in total search time compared to an OFA baseline while maintaining near-baseline accuracy (within 0.3%). Furthermore, MARCO also reduces inference latency. Validation on a MAX78000 evaluation board confirms that simulator trends hold in practice, with simulator estimates deviating from measured values by less than 5%.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.13755, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "257720397",
+      "paperId": "94560de6c3090354b8172430e68badc1184c0225",
+      "title": "Recent Trends in Neural Architecture Search Systems",
+      "abstract": "Explosive research has been done on Neural Architecture Search (NAS) to automatically create high- performing neural architectures. The majority of the architectures in use today have been created manually, by human specialists, which is a labor-intensive and fault-prone procedure. This has sparked a rise in interest among researchers in automated neural architecture search methods, which has unavoidably led to the development of a wide variety of automated neural architecture search methods. Choosing the right architecture design has been found to be crucial, and many deep learning advancements result from its direct benefits. On the basis of various search strategies employed in NAS, we offer an insight into the literature on the subject and divide the current NAS works into three primary categories with an emphasis on recent trends in each category. The performance comparison of these categories is performed. Challenges and some future research directions in neural architecture search are outlined.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICMLA55696.2022.00272?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICMLA55696.2022.00272, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "272089528",
+      "paperId": "dc28aaf98b0aaf6ccff371bd63febf8aadc7c626",
+      "title": "Advances in neural architecture search",
+      "abstract": "ABSTRACT Automated machine learning (AutoML) has achieved remarkable success in automating the non-trivial process of designing machine learning models. Among the focal areas of AutoML, neural architecture search (NAS) stands out, aiming to systematically explore the complex architecture space to discover the optimal neural architecture configurations without intensive manual interventions. NAS has demonstrated its capability of dramatic performance improvement across a large number of real-world tasks. The core components in NAS methodologies normally include (i) defining the appropriate search space, (ii) designing the right search strategy and (iii) developing the effective evaluation mechanism. Although early NAS endeavors are characterized via groundbreaking architecture designs, the imposed exorbitant computational demands prompt a shift towards more efficient paradigms such as weight sharing and evaluation estimation, etc. Concurrently, the introduction of specialized benchmarks has paved the way for standardized comparisons of NAS techniques. Notably, the adaptability of NAS is evidenced by its capability of extending to diverse datasets, including graphs, tabular data and videos, etc., each of which requires a tailored configuration. This paper delves into the multifaceted aspects of NAS, elaborating on its recent advances, applications, tools, benchmarks and prospective research directions.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1093/nsr/nwae282",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11389615, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "268541196",
+      "paperId": "de94c9cad94f0045d1d6e4873ef51f632faf8904",
+      "title": "Auto ML and Neural Architecture Search for Deep Learning Model Optimization",
+      "abstract": "This study digs into the ever-changing environment of Neural Architecture Search (NAS) and Atom (Automated Machine Learning) for the purpose of deep learning model optimization. We take a methodical look at these methods to see whether they can really bring about a sea change in the way AI is created and used. Our studies are based on a comprehensive process that covers issue statements, data cleaning, Atom and NAS algorithm selection, optimization goals, model training, and ethical concerns. We offer simulated experimental findings that demonstrate the effectiveness of these techniques, focusing on the dramatic improvements to model performance and the time savings from automation. Importantly, our research highlights the need for justice, accountability, and openness in the context of automated model optimization. Our results have important implications for the field of artificial intelligence and for society at general, which we explain as part of our conclusion. We conclude by outlining potential avenues for further study, such as the use of transfer learning, scalability, hybrid techniques, and self-adaptive algorithms. A thorough introduction to Atom and NAS, this study provides valuable ideas that may promote growth, accessibility, and ethical responsibility in AI.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSES60034.2023.10465350?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSES60034.2023.10465350, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "253098067",
+      "paperId": "7b96b8be2d77b259d5d8326207e9dd3f16fa78c2",
+      "title": "NASA: Neural Architecture Search and Acceleration for Hardware Inspired Hybrid Networks",
+      "abstract": "Multiplication is arguably the most cost-dominant operation in modern deep neural networks (DNNs), limiting their achievable efficiency and thus more extensive deployment in resource-constrained applications. To tackle this limitation, pioneering works have developed handcrafted multiplication-free DNNs, which require expert knowledge and time-consuming manual iteration, calling for fast development tools. To this end, we propose a Neural Architecture Search and Acceleration framework dubbed NASA, which enables automated multiplication-reduced DNN development and integrates a dedicated multiplication-reduced accelerator for boosting DNNs\u2019 achievable efficiency. Specifically, NASA adopts neural architecture search (NAS) spaces that augment the state-of-the-art one with hardware inspired multiplication-free operators, such as shift and adder, armed with a novel progressive pretrain strategy (PGP) together with customized training recipes to automatically search for optimal multiplication-reduced DNNs; On top of that, NASA further develops a dedicated accelerator, which advocates a chunk-based template and auto-mapper dedicated for NASA-NAS resulting DNNs to better leverage their algorithmic properties for boosting hardware efficiency. Experimental results and ablation studies consistently validate the advantages of NASA\u2019s algorithm-hardware co-design framework in terms of achievable accuracy and efficiency tradeoffs. Codes are available at https://github.com/shihuihong214/NASA.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2210.13361",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2210.13361, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "279126272",
+      "paperId": "fdbff449f587a65929d449595c9a86277177eab5",
+      "title": "Differentiable Neural Architecture Search Based on Hybrid Attention for Classification",
+      "abstract": "In recent years, the rapid development of deep learning has highlighted the growing challenge of high computational costs in traditional neural architecture design. This has spurred significant research interest in efficient automated neural architecture search methods, particularly the gradientbased Differentiable Architecture Search (DARTS) known for its computational efficiency. This paper presents a novel hybrid attention-enhanced differentiable neural architecture search method by integrating channel attention and spatial attention mechanisms. The proposed approach not only improves classification accuracy but also significantly reduces computational resource requirements. Experimental results demonstrate that our method achieves architecture search within 0.28 GPU-days while attaining error rates of $\\mathbf{2. 5 0 \\%}$ and $\\mathbf{1 7. 4 1 \\%}$ on CIFAR-10 and CIFAR-100 datasets respectively, outperforming both traditional neural architecture search methods and the baseline DARTS model.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ISCAIT64916.2025.11010350?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ISCAIT64916.2025.11010350, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because the use of reinforcement learning (RL) for neural architecture search (NAS) is a well-established and extensively documented approach. Multiple provided papers explicitly detail this methodology. For instance, [1] and [6] survey RL as a core NAS optimization algorithm, while [2], [3], and [4] are specific implementations of RL-NAS frameworks, demonstrating its application across various domains from fault diagnosis to edge devices. The proposed idea replicates this existing concept without introducing a new element."
+}

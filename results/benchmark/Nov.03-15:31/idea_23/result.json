@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a gamified platform that integrates AI to personalize Computational Thinking (CT) exercises in science education, and evaluate its impact on student engagement and learning outcomes.",
+  "papers": [
+    {
+      "corpusId": "281508443",
+      "paperId": "bb38443959ed787d9e70a2755c2205f001c7bc64",
+      "title": "AI-Driven Personalized Learning Paths: Enhancing Student Engagement Through Gamification and Interdisciplinary Integration",
+      "abstract": "Today, artificial intelligence (AI) is increasingly being used in education to create a more personalized learning experience. This study focuses on how personalized learning with the help of AI can increase student engagement, especially by combining gamification elements and a cross-disciplinary approach. In this study, we used a mixed method, combining quantitative and qualitative analysis. On the quantitative side, we collected data on how students interact with AI-based learning platforms, such as engagement levels, quiz results, and task completion rates. Meanwhile, on the qualitative side, we analyzed conversations in discussion forums, student reflections, and feedback from educators to understand more deeply how their learning experiences were shaped. The results show that when learning is personalized with the help of AI, students are more motivated and have better learning outcomes. In particular, gamification features such as reward systems, challenges, and difficulty level adjustments have been shown to increase their engagement. In addition, connecting different disciplines in a single learning process helps students develop a more critical mindset and problem-solving skills. This research provides new insights into how AI technology can be effectively applied in education. We hope these findings can guide educators in creating more engaging, inclusive, and effective learning experiences for students in this digital age.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICAIE64856.2025.11158040?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICAIE64856.2025.11158040, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "275774857",
+      "paperId": "7906803b5a4dfae7712b5aec4005fd3690f54113",
+      "title": "Review on AI Assistant Systems for Programming Language Learning in Learning Environments",
+      "abstract": "Artificial intelligence (AI) has made it possible to improve student engagement in the learning environment in many ways, including fusing the adaptive, individualized support of AI assistants with the motivating elements of gamification. The study examined the range of AI-powered platforms and tools that include gamification components, including AI-powered code generation aids, adaptive feedback mechanisms, and intelligent tutoring systems. These technologies meet the varied needs of students, which improves retention and comprehension, in addition to making learning more engaging and participatory. The paper also emphasizes how an AI-enabled gamified environment may facilitate group learning and help students gain a deeper comprehension of challenging programming concepts. However, it also discusses the difficulties and moral issues surrounding the application of AI in education such as loneliness, less student interaction, low motivation, etc, highlighting the necessity of cautious application and ongoing assessment. The review\u2019s conclusions indicate that gamified learning environments with AI capabilities have great potential to transform programming education and give students a more effective, customized, and interesting learning experience.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SLAAI-ICAI63667.2024.10844969?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SLAAI-ICAI63667.2024.10844969, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "276459230",
+      "paperId": "6c33cea6d6d8636c80db1330ca07c5b8f290cb8b",
+      "title": "Customize Your Class for Anyone: An AI-Aristotelian Gamified Approach to Embrace Neurodiversity",
+      "abstract": "The landscape of education is shifting rapidly. Recent trends reveal declining student numbers and rising learner neurodiversity, leading to historically high college dropout rates, especially in computer science. Educators face challenges of a tech-driven era, shorter attention spans, and changing demographics, where students expect meaningful, discovery-based learning. In computer science, abstract concepts require focus, and traditional methods often fall short. Gamified learning apps, blending game design with education, have emerged as a promising solution. However, gamification must be carefully tailored to resonate with diverse learners. Aristotle's three unities of classic drama-action, place, and time-offer a fresh way to reshape teaching strategies, creating immersive experiences for classrooms and homework. The Aristotelian Way was first introduced at ACM MoDELS'22 Educators Symposium. A digital remake can be watched https://youtu.be/fLoV7TiLIew. This approach now pairs with AI tools to help educators craft personalized teaching paths. The tutorial explores how classic drama principles and AI-via the LightCode platform-can create compelling gamified learning experiences. This method addresses today's diverse student needs, ensuring education stays engaging and relevant. The LightCode Erasmus+ Project (Nr. 2022-1-FR01-KA220-HED-00086863) is co-funded by the European Union. More than a traditional pedagogical shift, this approach exemplifies what passionate educators can achieve through focused efforts while embracing a universal perspective. By overcoming the curse of knowledge, educators can guide students through the knowledge maze using a compass grounded in three simple metrics: action, space, and time.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3641555.3704768?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3641555.3704768, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "269841962",
+      "paperId": "9bd78fe9f831c65f9852fedfa15120a32c585beb",
+      "title": "Fostering students' AI literacy development through educational games: AI knowledge, affective and cognitive engagement",
+      "abstract": "As the significance of artificial intelligence (AI) continues to increase, there is a need for effective scaffolding and support for novice learners. Educators have encountered challenges in effectively scaffolding novice learners AI concepts, and providing appropriate motivational support. Research evidence has shown the potential of game\u2010based approaches to fostering secondary school students' AI literacy and motivation to learn AI.This study developed an online platform TreasureIsland to gamify ebooks and investigated whether and how students playing with it can effectively enhance their AI literacy. This study aims to contribute an empirical and theoretical basis for AI literacy education and promote the use of gamification that would be broadly applied in other schools.A quasi\u2010experiment was conducted to evaluate the effects of the proposed gamified approach, which included a control group using an ebook with playful resources. To triangulate the quantitative results obtained from the pre and post\u2010test, focus group interviews were also conducted.The platform was effective in improving students' motivation, self\u2010efficacy, career interest, and understanding of AI concepts and ethics, but did not enhance their confidence of using AI, and high cognition of applying, evaluating and creating AI. TreasureIsland players demonstrated significant improvement in all affective and cognitive domains, except for the ability to apply, evaluate, and create AI. Interviews revealed that the gamified approach could promote students' AI literacy by adhering to guidelines, including (1) creating a competitive and motivating learning environment through game mechanics, (2) providing scaffolding modules and feedback, and (3) visualising complex AI concepts via simulations. Feedback collected from the study suggested adding pedagogical elements such as flipped classrooms and project\u2010based learning in future research to improve the instructional design, and enable students to reach a higher level of cognition.This study concludes that the use of gamification can provide affective and cognitive support and an enjoyable experience for fostering learners' AI literacy. It helps instructional designers and teachers enrich the pedagogical knowledge related to gamified platform and AI literacy.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1111/jcal.13009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/jcal.13009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "280993027",
+      "paperId": "6576a7efd5a7a4216ef330c9277240ff44300410",
+      "title": "Edge\u2010AI Driven Gamification in Engineering Education for Improving Student Engagement",
+      "abstract": "Improving student engagement in engineering education is crucial for better learning outcomes. Engineering education integrates the latest technologies with gamification that fosters student engagement in innovative learning. Gamification involves incorporating game design elements, making learning more interactive and motivating. This paper explores gamification to transform engineering education, improving students' participation, understanding, and overall learning outcomes. Combining Edge computing with artificial intelligence will enhance the gamification of education by addressing two primary challenges: real\u2010time interaction and personalized service. An Edge\u2010AI\u2010driven gamification framework is proposed for improving student engagement through interactive tools like educational games, quizzes, and competitive learning environments. An algorithm related to the Edge\u2010AI Gamification Optimizer is proposed to improve the overall performance. Results show that the proposed framework improves student engagement by nearly 51%, performance by 30.7% and reduces cognitive load by 57%. A comparative study with traditional learning approaches shows that AI\u2010based gamification significantly enhances knowledge retention, boosts collaborative learning, increases student motivation, and, through statistical analysis, demonstrates a validated increase in student engagement over conventional methods. Future studies will investigate the extendability of this framework to different fields of engineering and learning environments. The proposed framework has the potential to transform educational practices by providing personalized, interactive, and motivating learning experiences, leading to better educational outcomes. Future research could explore broader applications and long\u2010term impacts of Edge\u2010AI\u2010driven gamification.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1002/cae.70076?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1002/cae.70076, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "277119791",
+      "paperId": "cad047bf5cc0c0f91f28541cedd6c0a673a80805",
+      "title": "Gamified learning and NLP: Enhancing student engagement through AI-driven interactive education models",
+      "abstract": "The combined approach of gamified learning and Natural Language Processing (NLP) establishes an innovative educational technology-pedagogical connection that boosts student involvement in the learning process. Educational content infused with game mechanics permits students to actively participate in their learning experiences while increasing their desire to learn. Our tool incorporates NLP capabilities that produce automated feedback while offering personalized assessment protocols and real-time language analysis. This research investigates AI-based educational models that utilize gamification and NLP to maximize educational results in teaching and learning. Researchers use three primary research methodologies to study traditional classrooms with AI-enhanced education, including large-scale surveys, controlled test settings, and direct classroom comparison studies. AI-based educational tools deliver flexible pathways for different student needs, which generates deeper overall satisfaction in addition to student engagement. The results hold important value because they open the opportunity for developing more inclusive educational methods. The expanding capabilities of artificial intelligence are expected to strengthen its influence on educational systems in the future. Gamified learning operates as a powerful educational disruptive technology. Outcomes remain promising.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.30574/ijsra.2023.9.1.0496?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.30574/ijsra.2023.9.1.0496, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "274470181",
+      "paperId": "8c69def83915fe6ecb08b9e28694bcefdfe45848",
+      "title": "Impact of an Interactive Learning Platform on Programming Student Outcomes: A Case Study of Teloprogramo",
+      "abstract": "Teloprogramo is an innovative web platform that enhances programming education by leveraging artificial intelli-gence to improve student outcomes. Built on prior technological advancements and research, the platform offers auto-graded exercises for immediate feedback and integrates an AI model trained on introductory Python materials to assist with error detection and correction. A key feature is its gamified approach, where students earn points by solving exercises, which can be used to access AI-based help, fostering engagement. Teloprogramo also provides performance analytics, allowing students and instructors to track progress and refine learning strategies. Users can filter exercises by difficulty, review their attempt history, and tailor their learning. Pilot tests with university students and instructors have shown high success rates and a significant reduction in attempts per problem, demonstrating the platform's effectiveness. With AI-driven personalized feedback and adaptive learning, Teloprogramo offers a powerful solution to transform programming education.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SCCC63879.2024.10767622?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SCCC63879.2024.10767622, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "272027772",
+      "paperId": "add8b1f1bb637d69c6b2cbc520366695bc7ab77a",
+      "title": "The Role of AI in Fostering Computational Thinking and Self-Efficacy in Educational Settings: A Systematic Review",
+      "abstract": "This systematic review explores the impact of artificial intelligence (AI) on the development of computational thinking and self-efficacy within educational environments. Computational thinking, a foundational skill in problem-solving, is increasingly recognized as essential for navigating a technology-driven world. AI tools and methodologies have been integrated into educational practices to enhance learning experiences and outcomes. This review synthesizes current literature to examine how AI technologies contribute to the cultivation of computational thinking skills among students of various ages and educational levels. Furthermore, it investigates the role of AI in bolstering students' self-efficacy confidence in one's ability to achieve goals in learning computational concepts. By analyzing empirical studies and educational interventions, this review identifies key mechanisms through which AI supports the development of these critical skills. Insights from this synthesis underscore the potential of AI to transform educational paradigms, providing opportunities for personalized learning, adaptive feedback, and collaborative problem-solving. The findings highlight implications for educators, policymakers, and researchers aiming to leverage AI effectively in educational settings to foster computational thinking and enhance students' self-efficacy, thereby preparing them for future challenges in a digital age.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.20961/ijie.v8i1.89596?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.20961/ijie.v8i1.89596, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "278612717",
+      "paperId": "33d08eba806e8daead0bf65d6aeed2515eb6bf1c",
+      "title": "Enhancing Problem-solving Skills in AI Game-based Learning Environment through Structural Equation Modelling and Artificial Neural Network",
+      "abstract": "This investigation explored the role of artificial intelligence (AI)-powered gamification on mathematics cognition through a mixed-methods design, blending an intervention with a gamified learning application (app) and a survey to evaluate student engagement and performance. The study explores the nexus of gamification, AI, and mathematics cognition through 71 students participating in an intervention using gamified app. It was designed to enhance both computational thinking and mathematical skills. Both multi-group partial least squares (MGA-PLS) as well as artificial neural networks (ANN) through multilayer perceptron (MLP) were employed for data analysis. The findings showed a significant positive influence on not just class engagement, attitudes toward mathematics, but overall student performance. The developed model discerned indirect gender-related variations, which affirmed a transformative potential of gamification, particularly in preparing teachers for the AI-driven digital society. Consequently, the implication validates the transformative potential of gamification, teacher preparation for an AI-driven digital society. The implications concurrently emphasise integrating gamified elements into educational strategies. Such incorporations tend to benefit not just educators, curriculum developers, but policymakers as well. Thus, resonating the demands of the 21st-century teaching landscape.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.46328/ijte.1114?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.46328/ijte.1114, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "277566622",
+      "paperId": "4d954e88513d33e89d0f3433ab1f0a6478d2abfe",
+      "title": "Gamification and Chatbots in Education: A Study on the Impact on Student Interaction and Engagement",
+      "abstract": "Educational management continues to face substantial challenges in addressing student disengagement, particularly when relying on traditional pedagogical approaches. This study explores the impact of gamification, integrating game-based elements and AI-driven technologies such as chatbots, on fostering intrinsic motivation, enhancing student engagement, and improving academic performance. Employing a mixed-method approach that combines AI-based simulations and real-world field research, the findings demonstrate a notable increase in user interaction metrics, with average interaction time and click rates rising by up to 66.7% on a gamified platform. Participants reported heightened engagement and attentiveness, with gamification progressively capturing their focus during routine educational activities. Despite these positive results, the study did not establish a direct correlation between gamification and reduced dropout rates, nor did it conclusively link increased interaction with improved knowledge retention. Nonetheless, the findings underscore the potential of gamification as a transformative educational strategy, particularly in subjects requiring high interactivity, such as mathematics and sciences. This research highlights the need for further investigation into the long-term effects of gamification on knowledge retention and its role in addressing dropout rates across diverse educational contexts. The study contributes to the ongoing discourse on the integration of innovative digital tools in education, providing valuable insights into the capabilities and limitations of gamification within the teaching-learning process.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.52783/jisem.v10i27s.4525?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.52783/jisem.v10i27s.4525, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0], [4], and [5] explore AI-driven gamification for general student engagement, and [7] reviews AI's role in fostering Computational Thinking (CT), no single paper proposes a platform that specifically personalizes CT exercises for science education. The idea uniquely combines the application domain (science education) with the specific skill development goal (CT) using a personalized, gamified AI approach, a combination not found in the provided literature. Its proposed evaluation of impact on both engagement and learning outcomes also provides a distinct, comprehensive research angle."
+}

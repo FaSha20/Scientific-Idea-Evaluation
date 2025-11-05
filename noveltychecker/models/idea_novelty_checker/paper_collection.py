@@ -69,9 +69,16 @@ async def get_query_based_papers(idea, seed_papers, max_papers_specter=100):
     input_papers.update(input_paper_similar)
     input_papers.update(idea_papers)
 
+    num_idea_papers = len(idea_papers)
+    num_input_papers = len(input_papers) - num_idea_papers
+    num_total = len(input_papers)
+    print(f"  Total retrieved: {num_total} papers ({num_idea_papers} from query, {num_input_papers} from input)")
+    print("[3/5] Filtering by embeddings...")
     most_similar_documents = await embeddingFiltering(
         idea, input_papers, max_papers_specter
     )
+    
+    print("[4/5] Re-ranking with RankGPT...")
 
     query_retrieval_trace.update({"embedding_ranked": most_similar_documents})
 
@@ -90,6 +97,13 @@ async def get_most_relevant_papers(idea, seed_papers, max_papers_specter=100):
     most_similar_documents_filtered = query_retrieval_trace["embedding_ranked"].dropna(
         subset=["title", "abstract"]
     )
+
+    # DIAGNOSTIC
+    removed_count = len(query_retrieval_trace["embedding_ranked"]) - len(
+        most_similar_documents_filtered
+    )
+    print(f"  Papers removed due to missing title/abstract: {removed_count}")
+    print(f"  Remaining papers for LLM ranking: {len(most_similar_documents_filtered)}")
 
     if len(most_similar_documents_filtered) != len(
         query_retrieval_trace["embedding_ranked"]

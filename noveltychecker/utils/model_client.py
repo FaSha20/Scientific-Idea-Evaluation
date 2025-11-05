@@ -21,8 +21,10 @@ class OpenaiClient(BaseLLMClient):
         else:
             self.keys = keys
         self.key_id = 0
-        self.api_key = self.keys[self.key_id]
-        self.client = OpenAI(api_key=self.api_key)
+        self.api_key = os.getenv("AVALAI_API_KEY")
+        if not self.api_key:
+            raise ValueError("AVALAI_API_KEY not found in environment")
+        self.client = OpenAI(api_key=self.api_key, base_url="https://api.avalai.ir/v1")
 
     def chat(
         self,
@@ -37,42 +39,64 @@ class OpenaiClient(BaseLLMClient):
     ):
         completion = ""
         new_msg = []
-        try:
-            if len(msg_history) != 0:
+        max_retries = 3
+        retry_count = 0
+        base_wait_time = 1
+        
+        while retry_count < max_retries:
+            try:
+                if len(msg_history) != 0:
 
-                new_msg = (
-                    msg_history + [{"role": "assistant", "content": messages}]
-                    if isinstance(messages, str)
-                    else msg_history + messages
-                )
-
-                completion = self.client.chat.completions.create(
-                    messages=[
-                        {"role": "system", "content": system_message},
-                        *new_msg,
-                    ],
-                    *args,
-                    **kwargs,
-                    timeout=60,
-                )
-            else:
-                if system_message:
                     new_msg = (
-                        [{"role": "assistant", "content": messages}]
+                        msg_history + [{"role": "assistant", "content": messages}]
                         if isinstance(messages, str)
-                        else messages
+                        else msg_history + messages
                     )
-                    messages = [
-                        {"role": "system", "content": system_message},
-                        *new_msg,
-                    ]
-                completion = self.client.chat.completions.create(
-                    messages=messages, *args, **kwargs, timeout=60
-                )
-        except Exception as e:
-            if "This model's maximum context length is" in str(e):
-                return "ERROR::reduce_length"
-            print(e)
+
+                    completion = self.client.chat.completions.create(
+                        messages=[
+                            {"role": "system", "content": system_message},
+                            *new_msg,
+                        ],
+                        *args,
+                        **kwargs,
+                        timeout=60,
+                    )
+                else:
+                    if system_message:
+                        new_msg = (
+                            [{"role": "assistant", "content": messages}]
+                            if isinstance(messages, str)
+                            else messages
+                        )
+                        messages = [
+                            {"role": "system", "content": system_message},
+                            *new_msg,
+                        ]
+                    completion = self.client.chat.completions.create(
+                        messages=messages, *args, **kwargs, timeout=60
+                    )
+                break  # Success, exit retry loop
+                
+            except Exception as e:
+                error_str = str(e)
+                if "This model's maximum context length is" in error_str:
+                    return "ERROR::reduce_length"
+                elif "rate_limit_exceeded" in error_str or "429" in error_str:
+                    retry_count += 1
+                    if retry_count < max_retries:
+                        wait_time = base_wait_time * (2 ** (retry_count - 1))
+                        print(f"Rate limited. Retrying in {wait_time}s (attempt {retry_count}/{max_retries})")
+                        time.sleep(wait_time)
+                    else:
+                        print(f"Rate limit: Max retries ({max_retries}) exceeded")
+                        print(e)
+                        if return_history:
+                            return "ERROR::rate_limit_exceeded", msg_history
+                        return "ERROR::rate_limit_exceeded", None
+                else:
+                    print(e)
+                    break
 
         if return_text:
             if completion != "":
@@ -192,8 +216,9 @@ def get_llm_client(model_name):
         model_name.startswith("gpt")
         or model_name.startswith("o3-mini")
         or model_name.startswith("o1")
+        or model_name.startswith("deepseek")
     ):
-        api_key = os.getenv("OPENAI_API_KEY")
+        api_key = os.getenv("AVALAI_API_KEY")
         return OpenaiClient(api_key)
     elif model_name.startswith("claude"):
         api_key = os.getenv("ANTHROPIC_API_KEY")

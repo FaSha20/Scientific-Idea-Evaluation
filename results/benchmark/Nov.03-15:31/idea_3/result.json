@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a tool that integrates **<b style=\"background-color:#FFFACD;\">personalized visual augmentations</b>** to **<b style=\"background-color:#F0FFF0;\">enhance citation data retrieval</b>** during literature reviews. The tool would automatically scrape and display citation data relevant to the user's research interests and historical activities. Conduct a **<b style=\"background-color:#E6E6FA;\">feasibility study</b>** to determine the effectiveness of this approach in improving researchers' ability to quickly and accurately gather citation information related to their work.",
+  "papers": [
+    {
+      "corpusId": "256868353",
+      "paperId": "81f7eb73883a559e39a5ab7754c77371488c4c7e",
+      "title": "CiteSee: Augmenting Citations in Scientific Papers with Persistent and Personalized Historical Context",
+      "abstract": "When reading a scholarly article, inline citations help researchers contextualize the current article and discover relevant prior work. However, it can be challenging to prioritize and make sense of the hundreds of citations encountered during literature reviews. This paper introduces CiteSee, a paper reading tool that leverages a user\u2019s publishing, reading, and saving activities to provide personalized visual augmentations and context around citations. First, CiteSee connects the current paper to familiar contexts by surfacing known citations a user had cited or opened. Second, CiteSee helps users prioritize their exploration by highlighting relevant but unknown citations based on saving and reading history. We conducted a lab study that suggests CiteSee is significantly more effective for paper discovery than three baselines. A field deployment study shows CiteSee helps participants keep track of their explorations and leads to better situational awareness and increased paper discovery via inline citation when conducting real-world literature reviews.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2302.07302",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.07302, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "265010690",
+      "paperId": "fbd04a9b23c1843b8d13168de94df4af05e4b991",
+      "title": "Cited by: automating citation counts for monographs using Google Scholar",
+      "abstract": "\nPurpose\nThe purpose of this paper is to investigate the feasibility of automating Google Scholar searching to harvest citation data of monographs for collection analysis.\n\n\nDesign/methodology/approach\nThis study discusses the creation and refinement of a Scraper application programming interface query structure created to match library collection inventories to their Google Scholar listings to retrieve citation counts.\n\n\nFindings\nThis paper indicates that Google Scholar is a feasible and usable tool for retrieving monograph citation data.\n\n\nOriginality/value\nThis study shows that Google Scholar citation data can be harvested for monographs in an automated fashion to serve as a source of bibliographic data, something not typically done outside of individual academics and writers tracking their personal academic impact factors.\n",
+      "openAccessPdf": {
+        "url": "https://scholarsphere.psu.edu/resources/1edd8297-a5e2-448e-bf83-a914c03ee938/downloads/32280",
+        "status": "GREEN",
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/lhtn-10-2023-0188?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/lhtn-10-2023-0188, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "272705873",
+      "paperId": "426a2db9d0c96b1d43a948be7e827c9eb3a3b0b5",
+      "title": "LitFM: A Retrieval Augmented Structure-aware Foundation Model For Citation Graphs",
+      "abstract": "With the advent of large language models (LLMs), managing scientific literature via LLMs has become a promising direction of research. However, existing approaches often overlook the rich structural and semantic relevance among scientific literature, limiting their ability to discern the relationships between pieces of scientific knowledge, and suffer from various types of hallucinations. These methods also focus narrowly on individual downstream tasks, limiting their applicability across use cases. We propose LitFM, the first literature foundation model designed for a wide variety of practical downstream tasks on domain-specific literature, with a focus on citation information. At its core, LitFM contains a novel graph retriever that can provide accurate and diverse recommendations for LLM to integrate graph structure information and relevant literature. LitFM also leverages a knowledge-infused LLM, fine-tuned through a well-developed instruction paradigm. It enables LitFM to extract domain-specific knowledge from literature and reason relationships among them. By integrating citation graphs during both training and inference, LitFM can generalize to unseen papers and accurately assess their relevance within existing literature. Additionally, we introduce new large-scale literature citation benchmark datasets on three academic fields, featuring sentence-level citation information and local context. Extensive experiments validate the superiority of LitFM, achieving 28.1% improvement on retrieval task in precision, and an average improvement of 7.52% over state-of-the-art across six downstream literature-related tasks.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2409.12177, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "237514850",
+      "paperId": "9e393c67ebfa606aaaaddd08dde036192a1f815d",
+      "title": "Association Between Twitter Mentions and Academic Citations in Otolaryngology Literature",
+      "abstract": "Objective To evaluate the relationship between Twitter mentions and academic citations in otolaryngology literature. Study Design Retrospective cross-sectional analysis. Setting Altmetric Twitter mention and Google Scholar citation rosters. Methods Original research articles from 10 leading otolaryngology journals were assessed 26 months after print publication. Article Twitter mentions were tracked through the Altmetric Bookmarklet, and article citation data were determined through the Google Scholar search engine. Twitter mentions and citation metrics of articles were compared through 2-tailed t test analysis (P < .05). Results Of all articles, 50.7% (152/300) had at least 1 Twitter mention. Of all article Twitter mentions, 25% (432/1758) happened within the first week of online publication dates, while 64% (1130/1758) occurred between online and print publication dates. Articles mentioned on Twitter had 1.6-fold more Google Scholar citations (8.6 \u00b1 0.7, mean \u00b1 SD) than articles with no Twitter mentions (5.4 \u00b1 0.4, P < .01). A total of 8% (24/300) of publications were tweeted by their authors. Articles self-tweeted by authors were associated with an 8.4-citation increase (14.8 \u00b1 3.1) for Google Scholar when compared with articles not shared by their authors on Twitter (6.4 \u00b1 0.4; 2.3-fold increase, P < .01). Conclusion Most otolaryngology articles are disseminated over Twitter, with greatest Twitter activity occurring before print publication date of articles. Citations within 2 years of release are positively associated with the number of mentions on Twitter. Article Twitter mentions may augment the academic influence of otolaryngology publications.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1177/01945998211044680?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1177/01945998211044680, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "282068275",
+      "paperId": "a8c90a53b80dad4a6106bafdf5a2d54ed40182dd",
+      "title": "A method of ranking scientific publications according to their degree of importance",
+      "abstract": "Scientific publications play a crucial role in the exchange of information among scientists. Due to ongoing technological progress and digitalization in all fields, the already large volume of scientific information, both in the form of publications and research data, continues to grow exponentially and demands advanced tools and methods for its efficient and reliable selection, analysis, and structuring. At the same time, new approaches are needed to assess the importance of scientific publications. In this article, in order to obtain a deeper and more objective understanding of the relationships between different publications and to assess their impact within a selected field of study, an innovative approach to ranking scientific publications based on analysis of citation networks was proposed. The approach was successfully applied to analyze the publications of researchers from the Institute of Information Technology and Intelligent Systems of Kazan Federal University, thereby confirming its feasibility and prospects for broader use. All citation metrics were retrieved from the OpenAlex database of scientific literature (https://openalex.org/).",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.26907/2541-7746.2025.3.468-490?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.26907/2541-7746.2025.3.468-490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "254609",
+      "paperId": "cb56a685918efea4524b39aa976b7687080ae8c7",
+      "title": "How to search and harvest the medical literature: let the citations come to you, and how to proceed when they do",
+      "abstract": "Background:\u2002 There is a virtual avalanche of medical information available to clinicians and researchers. The traditional \u2018search\u2019 can be substantially augmented by proactive \u2018harvesting.\u2019",
+      "openAccessPdf": {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1742-1241.2009.02164.x",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1111/j.1742-1241.2009.02164.x?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/j.1742-1241.2009.02164.x, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "9259479",
+      "paperId": "3fd9e39b8f0dc8839d9bf50f4826002d847c41b5",
+      "title": "Feasibility of common bibliometrics in evaluating translational science",
+      "abstract": "Introduction A pilot study by 6 Clinical and Translational Science Awards (CTSAs) explored how bibliometrics can be used to assess research influence. Methods Evaluators from 6 institutions shared data on publications (4202 total) they supported, and conducted a combined analysis with state-of-the-art tools. This paper presents selected results based on the tools from 2 widely used vendors for bibliometrics: Thomson Reuters and Elsevier. Results Both vendors located a high percentage of publications within their proprietary databases (>90%) and provided similar but not equivalent bibliometrics for estimating productivity (number of publications) and influence (citation rates, percentage of papers in the top 10% of citations, observed citations relative to expected citations). A recently available bibliometric from the National Institutes of Health Office of Portfolio Analysis, examined after the initial analysis, showed tremendous potential for use in the CTSA context. Conclusion Despite challenges in making cross-CTSA comparisons, bibliometrics can enhance our understanding of the value of CTSA-supported clinical and translational research.",
+      "openAccessPdf": {
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1B6C8A3A5ABACE5D9B89A01CA5EC622C/S205986611600008Xa.pdf/div-class-title-feasibility-of-common-bibliometrics-in-evaluating-translational-science-div.pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5408837, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "280561503",
+      "paperId": "7477bccbe3683c49a9d6c50f901569d87ca07ce5",
+      "title": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+      "abstract": "This systematic review of the research literature on retrieval-augmented generation (RAG) provides a focused analysis of the most highly cited studies published between 2020 and May 2025. A total of 128 articles met our inclusion criteria. The records were retrieved from ACM Digital Library, IEEE Xplore, Scopus, ScienceDirect, and the Digital Bibliography and Library Project (DBLP). RAG couples a neural retriever with a generative language model, grounding output in up-to-date, non-parametric memory while retaining the semantic generalisation stored in model weights. Guided by the PRISMA 2020 framework, we (i) specify explicit inclusion and exclusion criteria based on citation count and research questions, (ii) catalogue datasets, architectures, and evaluation practices, and (iii) synthesise empirical evidence on the effectiveness and limitations of RAG. To mitigate citation-lag bias, we applied a lower citation-count threshold to papers published in 2025 so that emerging breakthroughs with naturally fewer citations were still captured. This review clarifies the current research landscape, highlights methodological gaps, and charts priority directions for future research.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.06401, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "264350130",
+      "paperId": "7031506190d629c5ab73726498422401fe437d9c",
+      "title": "Living Papers: A Language Toolkit for Augmented Scholarly Communication",
+      "abstract": "Computing technology has deeply shaped how academic articles are written and produced, yet article formats and affordances have changed little over centuries. The status quo consists of digital files optimized for printed paper\u2014ill-suited to interactive reading aids, accessibility, dynamic figures, or easy information extraction and reuse. Guided by formative discussions with scholarly communication researchers and publishing tool developers, we present Living Papers, a language toolkit for producing augmented academic articles that span print, interactive, and computational media. Living Papers articles may include formatted text, references, executable code, and interactive components. Articles are parsed into a standardized document format from which a variety of outputs are generated, including static PDFs, dynamic web pages, and extraction APIs for paper content and metadata. We describe Living Papers\u2019 architecture, document model, and reactive runtime, and detail key aspects such as citation processing and conversion of interactive components to static content. We demonstrate the use and extension of Living Papers through examples spanning traditional research papers, explorable explanations, information extraction, and reading aids such as enhanced citations, cross-references, and equations. Living Papers is available as an extensible, open source platform intended to support both article authors and researchers of augmented reading and writing experiences.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3586183.3606791",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3586183.3606791?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3586183.3606791, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "264093732",
+      "paperId": "48c753bf1e471117c7e1df2eb9622a799a13fc2f",
+      "title": "Measuring the Uptake of Pharmacoepidemiologic Research Through Qualitative Analysis of Citations: A Case Study from a Canadian Network of Researchers",
+      "abstract": "ABSTRACT Health research, including drug safety research, is communicated, in part, by being cited; understanding these citations can help determine its reach and impact. We analyzed the uptake of a Canadian Network for Observational Drug Effect Studies study of the heart failure risk of incretin-based drugs using quantitative and qualitative bibliometric approaches. A Scopus\u00ae search (2016\u20132020) returned 127 citing articles, mostly single studies and review articles. Many were also high impact journals, with intended audiences of other researchers, policy makers, and practitioners. Using the Becker Model, 93% contributed to \u201cadvancing knowledge.\u201d Research impact can be difficult to establish. We have demonstrated one comprehensive approach that can be further adapted and automated; researchers and funders need to determine the best indicators, tools, and frameworks to use that are feasible and context relevant.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/0194262X.2023.2242430?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/0194262X.2023.2242430, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because it is directly and comprehensively implemented by [0] (CiteSee). [0] is a paper reading tool that provides personalized visual augmentations based on a user's historical activities (publishing, reading, saving) to enhance the discovery and contextualization of citations during literature reviews. The proposed idea's core components\u2014personalized visual augmentations to enhance citation data retrieval\u2014are the central contribution of [0], which also conducted studies to determine the effectiveness of its approach."
+}

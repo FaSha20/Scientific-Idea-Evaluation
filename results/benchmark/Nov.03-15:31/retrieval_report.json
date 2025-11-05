@@ -1,0 +1,272 @@
+{
+  "total": 32,
+  "successful": 32,
+  "failed": 0,
+  "metrics": {
+    "recall_avg": 0.043750000000000004,
+    "recall_min": 0.0,
+    "recall_max": 0.2,
+    "precision_avg": 0.043750000000000004,
+    "precision_min": 0.0,
+    "precision_max": 0.2,
+    "total_matches": 14
+  },
+  "results": [
+    {
+      "status": "success",
+      "recall": 0.2,
+      "precision": 0.2,
+      "matches": 2,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 5,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.2,
+      "precision": 0.2,
+      "matches": 2,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.2,
+      "precision": 0.2,
+      "matches": 2,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 7,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 9
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    },
+    {
+      "status": "success",
+      "recall": 0.0,
+      "precision": 0.0,
+      "matches": 0,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    }
+  ]
+}

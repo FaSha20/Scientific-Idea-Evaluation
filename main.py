@@ -5,7 +5,6 @@ import warnings
 import argparse
 from noveltychecker.utils.load_env import load_env
 from noveltychecker.models.idea_novelty_checker.pipeline import run_ideanoveltychecker
-from noveltychecker.models.ai_scientist.pipeline import run_aiscientist
 from noveltychecker.utils.s2_api import get_paper_data
 import pandas as pd
 
@@ -13,9 +12,7 @@ warnings.filterwarnings("ignore")
 
 
 async def get_result(idea, paperIds, use_retrieval, ablation, save_path):
-
     base_path = f"results/{save_path}"
-    aisci_path = f"{base_path}/aiscientist/metadata.json"
     ideanoveltychecker_path = f"{base_path}/idea-novelty-checker/metadata.json"
     result_path = f"{base_path}/result.json"
 
@@ -28,59 +25,15 @@ async def get_result(idea, paperIds, use_retrieval, ablation, save_path):
         except (FileNotFoundError, json.JSONDecodeError):
             return None
 
-    input_papers = await get_paper_data(paperIds, id_type="paper_id", batch_wise=True)
-    input_papers = pd.DataFrame(input_papers)
+    paper_list = [i.strip() for i in paperIds.split(",")] if paperIds else []
 
-    if not os.path.exists(aisci_path):
-        category, chat_history, iteration_metadata = await run_aiscientist(
-            idea,
-            use_retrieval=use_retrieval,
-            input_papers=input_papers,  # has to be a df..
-        )
-
-        aiscientist_papers = []
-        for i in list(iteration_metadata.keys())[::-1]:
-            papers = iteration_metadata[i].get("papers", None)
-            if papers is not None and papers.get("data", None) is not None:
-                for paper in papers["data"]:
-                    temp = {
-                        k: paper.get(k)
-                        for k in [
-                            "paperId",
-                            "corpusId",
-                            "url",
-                            "title",
-                            "abstract",
-                            "venue",
-                            "year",
-                            "citationCount",
-                            "fieldsOfStudy",
-                            "authors",
-                        ]
-                    }
-                    aiscientist_papers.append(temp)
-                break
-
-        os.makedirs(f"{base_path}/aiscientist", exist_ok=True)
-        with open(aisci_path, "w") as f:
-            json.dump(
-                {
-                    "chat_history": chat_history,
-                    "iteration_metadata": iteration_metadata,
-                },
-                f,
-            )
-
-        output["output"]["aiscientist"] = {
-            "category": category,
-            "review": chat_history[-1]["content"],
-            "evaluation_papers": aiscientist_papers,
-        }
-        with open(result_path, "w") as f:
-            json.dump(output, f)
+    if paper_list and os.getenv("S2_API_KEY"):
+        input_papers = await get_paper_data(paper_list, id_type="paper_id", batch_wise=True)
+        input_papers = pd.DataFrame(input_papers)
     else:
-        output["output"]["aiscientist"] = load_json(aisci_path)
+        input_papers = pd.DataFrame()  # Empty DataFrame if no papers or no key
 
+    # Run idea novelty checker and save outputs/trace
     if not os.path.exists(ideanoveltychecker_path):
         ideanc_output = await run_ideanoveltychecker(
             idea,
@@ -89,8 +42,46 @@ async def get_result(idea, paperIds, use_retrieval, ablation, save_path):
             ablation=ablation,
         )
         output["output"]["idea-novelty-checker"] = ideanc_output["output"]
+        
+        # Create compact results.json with only essential info
+        compact_output = {
+            "idea": idea,
+            "papers": []
+        }
+        
+        # Extract novelty evaluation results
+        default_output = ideanc_output["output"].get("default", {})
+        if default_output:
+            compact_output["category"] = default_output.get("category")
+            compact_output["review"] = default_output.get("review")
+        
+        # Extract top 10 papers from most_relevant_papers
+        most_relevant = ideanc_output["trace"]["most_relevant_papers"]
+        if isinstance(most_relevant, pd.DataFrame):
+            # Take top 10, keep original order (already ranked by RankGPT)
+            top_papers = most_relevant.head(10)
+            
+            for _, paper in top_papers.iterrows():
+                paper_compact = {
+                    "corpusId": paper.get("corpusId"),
+                    "paperId": paper.get("paperId"),
+                    "title": paper.get("title"),
+                    "abstract": paper.get("abstract"),
+                    "openAccessPdf": paper.get("openAccessPdf"),
+                }
+                
+                # Add ranking score if available
+                rankgpt_col = f'rankGPT_{os.getenv("RANKGPT_VARIANT")}'
+                if rankgpt_col in paper:
+                    paper_compact["ranking_score"] = paper[rankgpt_col]
+                
+                compact_output["papers"].append(paper_compact)
+        
+        # Ensure the base directory exists before writing result.json
+        os.makedirs(base_path, exist_ok=True)
+        
         with open(result_path, "w") as f:
-            json.dump(output, f)
+            json.dump(compact_output, f, indent=2)
 
         os.makedirs(f"{base_path}/idea-novelty-checker", exist_ok=True)
 
@@ -141,15 +132,13 @@ def main():
     )
     parser.add_argument(
         "--use_retrieval",
-        type=bool,
         default=True,
-        help="Use the retrieve-then-rerank step.",
+        help="Use the retrieve-then-rerank step. Accepts True/False (string) or boolean.",
     )
     parser.add_argument(
         "--ablation",
-        type=bool,
         default=False,
-        help="Run in ablation mode to test different novelty checker components.",
+        help="Run in ablation mode to test different novelty checker components. Accepts True/False (string) or boolean.",
     )
     parser.add_argument(
         "--save_path",
@@ -159,6 +148,29 @@ def main():
     )
 
     args = parser.parse_args()
+
+    def str2bool(v):
+        if isinstance(v, bool):
+            return v
+        if v is None:
+            return False
+        s = str(v).strip().lower()
+        if s in ("true", "t", "yes", "y", "1"):
+            return True
+        if s in ("false", "f", "no", "n", "0"):
+            return False
+        # Fallback: raise an error for unexpected values
+        raise ValueError(f"Invalid boolean value: {v}")
+
+    # Normalize boolean-like args to proper booleans (handles strings like "False")
+    try:
+        args.use_retrieval = str2bool(args.use_retrieval)
+    except ValueError:
+        args.use_retrieval = True
+    try:
+        args.ablation = str2bool(args.ablation)
+    except ValueError:
+        args.ablation = False
 
     input_papers = []
     if args.papers is not None:

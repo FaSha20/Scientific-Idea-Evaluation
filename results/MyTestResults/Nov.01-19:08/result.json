@@ -1,0 +1,137 @@
+{
+  "idea": "Using reinforcement learning for optimizing neural network architectures.",
+  "papers": [
+    {
+      "corpusId": "268692053",
+      "paperId": "2826f270ac114fdfe328684f5a2d7dfdf8a4b8c2",
+      "title": "Evolution and Efficiency in Neural Architecture Search: Bridging the Gap Between Expert Design and Automated Optimization",
+      "abstract": "The paper provides a comprehensive overview of Neural Architecture Search (NAS), emphasizing its evolution from manual design to automated, computationally driven approaches. It covers the inception and growth of NAS, highlighting its application across various domains, including medical imaging and natural language processing. The document details the shift from expert-driven design to algorithm-driven processes, exploring initial methodologies like reinforcement learning and evolutionary algorithms. It also discusses the challenges of computational demands and the emergence of efficient NAS methodologies, such as Differentiable Architecture Search and hardware-aware NAS. The paper further elaborates on NAS's application in computer vision, NLP, and beyond, demonstrating its versatility and potential for optimizing neural network architectures across different tasks. Future directions and challenges, including computational efficiency and the integration with emerging AI domains, are addressed, showcasing NAS's dynamic nature and its continued evolution towards more sophisticated and efficient architecture search methods.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.33140/jmtcm.03.03.01",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.17012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "257687376",
+      "paperId": "e860aa41247873978efdd213107c4d1e7aa39999",
+      "title": "RLOR: A Flexible Framework of Deep Reinforcement Learning for Operation Research",
+      "abstract": "Reinforcement learning has been applied in operation research and has shown promise in solving large combinatorial optimization problems. However, existing works focus on developing neural network architectures for certain problems. These works lack the flexibility to incorporate recent advances in reinforcement learning, as well as the flexibility of customizing model architectures for operation research problems. In this work, we analyze the end-to-end autoregressive models for vehicle routing problems and show that these models can benefit from the recent advances in reinforcement learning with a careful re-implementation of the model architecture. In particular, we re-implemented the Attention Model and trained it with Proximal Policy Optimization (PPO) in CleanRL, showing at least 8 times speed up in training time. We hereby introduce RLOR, a flexible framework for Deep Reinforcement Learning for Operation Research. We believe that a flexible framework is key to developing deep reinforcement learning models for operation research problems. The code of our work is publicly available at https://github.com/cpwan/RLOR.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2303.13117",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2303.13117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "233351946",
+      "paperId": "b4de6162d9d9fb79f24f76eed07f7db790180723",
+      "title": "A CNN identified by reinforcement learning-based optimization framework for EEG-based state evaluation",
+      "abstract": "Objective. Electroencephalogram (EEG) data, as a kind of complex time-series, is one of the most widely-used information measurements for evaluating human psychophysiological states. Recently, numerous works applied deep learning techniques, especially the convolutional neural network (CNN), into EEG-based research. The design of the hyper-parameters of the CNN model has a great influence on the performance of the model. Therefore, automatically designing these hyper-parameters can save the time and labor of experts. This leads to the appearance of the neural architecture search technique. In this paper, we propose a reinforcement learning (RL)-based step-by-step framework to efficiently search for CNN models. Approach. Specifically, the deep Q network in RL is first used to determine the depth of convolutional layers and the connection modes among layers. Then particle swarm optimization algorithm is used to fine-tune the number and size of convolution kernels. Through this step-by-step strategy, the search space can be narrowed in each step for saving the overall time cost. This framework is employed for both EEG-based sleep stage classification and driver drowsiness evaluation tasks. Main results. The results show that compared with state-of-the-art methods, the high-performance CNN models identified by the proposed optimization framework, can achieve high overall accuracy and better root mean squared error in the two tasks. Significance. Therefore, the proposed optimization framework has a great potential to provide high-performance results for other kinds of classification and prediction tasks. In this way, it can greatly save researchers\u2019 time cost and promote broader applications of CNNs.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/1741-2552/abfa71?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/1741-2552/abfa71, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "247778568",
+      "paperId": "ea918e9002b0f18ae59f05b6ed959acd7b699f4f",
+      "title": "AutoCoMet: Smart Neural Architecture Search via Co-Regulated Shaping Reinforcement",
+      "abstract": "Designing suitable deep model architectures for AI-driven on-device apps and features, at par with evolving mobile hardware and complex target scenarios, is difficult. Though Neural Architecture Search (NAS/AutoML) has made this easier by automated architecture learning from data saving substantial manual effort, yet it has major limitations, in context of mobile devices, including model-hardware alignment, prohibitive search times and divergence from primary target objective(s). So, we propose AUTOCOMET that can learn the most suitable DNN architecture optimized for varied types of device hardware and task contexts, \u2248 3\u00d7 faster. Our novel co-regulated shaping reinforcement controller together with the high fidelity hardware meta-behavior predictor produces a smart, fast NAS framework that adapts to context via a generalized formalism for any kind of multi-criteria optimization.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2203.15408",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2203.15408, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "257720397",
+      "paperId": "94560de6c3090354b8172430e68badc1184c0225",
+      "title": "Recent Trends in Neural Architecture Search Systems",
+      "abstract": "Explosive research has been done on Neural Architecture Search (NAS) to automatically create high- performing neural architectures. The majority of the architectures in use today have been created manually, by human specialists, which is a labor-intensive and fault-prone procedure. This has sparked a rise in interest among researchers in automated neural architecture search methods, which has unavoidably led to the development of a wide variety of automated neural architecture search methods. Choosing the right architecture design has been found to be crucial, and many deep learning advancements result from its direct benefits. On the basis of various search strategies employed in NAS, we offer an insight into the literature on the subject and divide the current NAS works into three primary categories with an emphasis on recent trends in each category. The performance comparison of these categories is performed. Challenges and some future research directions in neural architecture search are outlined.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICMLA55696.2022.00272?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICMLA55696.2022.00272, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "268456535",
+      "paperId": "7490a2329fd3fea8d232a7a7122671d7bed0ac30",
+      "title": "A Review of Evolutionary Deep Neural Architecture Search with Performance Predictor",
+      "abstract": "Automated design of deep neural networks using performance predictor has become a hot topic in current research. Neural architecture search (NAS) methods can be used to enable automatic design of neural network structures by defining different search spaces, search strategies, or optimization strategies. Evolutionary computation by many researchers as the search strategy for NAS, which is called evolutionary NAS (ENAS) . However, ENAS is time-consuming in evaluating the performance of network structures, which hinders the development of ENAS. Therefore, predicting network architecture performance using performance predictor can improve ENAS search speed and save computational resources. This paper summarizes several ENAS methods that utilize performance predictor, and discusses an outlook on search space, search strategies, and the future directions of ENAS assisted by performance predictor.",
+      "openAccessPdf": {
+        "url": "http://www.scifootprint.com/Contribution/download.aspx?filetype=PeriodicalDirectoryFile&muLuId=e64965a8-d2c5-4e5d-9014-0b31a218311d",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.48014/bcam.20230822002?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.48014/bcam.20230822002, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "260888317",
+      "paperId": "6f3c8da343377abe40496d1424d971c8d2a76d9d",
+      "title": "Quantum Reinforcement Learning for Quantum Architecture Search",
+      "abstract": "This paper presents a quantum architecture search (QAS) framework using quantum reinforcement learning (QRL) to generate quantum gate sequences for multi-qubit GHZ states. The proposed framework employs the asynchronous advantage actor-critic (A3C) algorithm to optimize the QRL agent, which has access to Pauli-X, Y, Z expectation values and a predefined set of quantum operations. Our approach does not require any prior knowledge of quantum physics. The framework can be used with other QRL architectures or optimization methods to explore gate synthesis and compilation for various quantum states.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3588983.3596692?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3588983.3596692, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "258840977",
+      "paperId": "d40a8d2f8b71c0dbd1b41addcd39b3599b9a9502",
+      "title": "Combining Multi-Objective Bayesian Optimization with Reinforcement Learning for TinyML",
+      "abstract": "Deploying deep neural networks (DNNs) on microcontrollers (TinyML) is a common trend to process the increasing amount of sensor data generated at the edge, but in practice, resource and latency constraints make it difficult to find optimal DNN candidates. Neural architecture search (NAS) is an excellent approach to automate this search and can easily be combined with DNN compression techniques commonly used in TinyML. However, many NAS techniques are not only computationally expensive, especially hyperparameter optimization (HPO), but also often focus on optimizing only a single objective, e.g., maximizing accuracy, without considering additional objectives such as memory requirements or computational complexity of a DNN, which are key to making deployment at the edge feasible. In this article, we propose a novel NAS strategy for TinyML based on multi-objective Bayesian optimization (MOBOpt) and an ensemble of competing parametric policies trained using augmented random search (ARS) reinforcement learning (RL) agents. Our methodology aims at efficiently finding tradeoffs between a DNN\u2019s predictive accuracy, memory requirements on a given target system, and computational complexity. Our experiments show that we consistently outperform existing MOBOpt approaches on different datasets and architectures such as ResNet-18 and MobileNetv3.",
+      "openAccessPdf": {
+        "url": "http://arxiv.org/pdf/2305.14109",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2305.14109, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "277822796",
+      "paperId": "51fc1bc8507b70e396128a39b20005fee112f1ce",
+      "title": "Reinforcement Learning-Driven Autonomous Optimization of Multi-Parameter Power Efficiency in High-Dimensional VLSI Circuit Design Architectures",
+      "abstract": "The study focuses on the use of one RL method to minimize power consumption in VLSI circuits. In this paper, the RL model is trained with DQN algorithm where the VLSI circuit design is optimized in terms of power consumption by controlling certain parameters without compromising performance. The RL agent communicates with a developed simulated environment utilizing open-source VLSI design tools in order to utilize the DQNs optimization capability in design spaces that are dynamic. It is important to point out that the entire process of power consumption forecasting, utilizing the proposed architecture, is validated using a single, standardized power consumption dataset. TensorFlow is used for modeling while simulating and validating the circuits would require Magic VLSI tool. This approach has shown the usage of the RL-based optimization for arriving energy-efficient the VLSI design.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IC363308.2025.10957700?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IC363308.2025.10957700, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "253805068",
+      "paperId": "def2306176d28d40db346226fc68217b8de9b6d5",
+      "title": "Deterministic Policy Gradient-based Reinforcement Learning for DDR5 Memory Signaling Architecture Optimization considering Signal Integrity",
+      "abstract": "In this paper, we propose the deterministic policy gradient-based reinforcement learning for DDR5 memory signaling architecture optimization considering signal integrity. We convert the complex DDR5 memory signaling architecture optimization to the Markov decision process (MDP). The key limitation factor was found through the analysis of the hierarchical channel, and MDP was configured to solve it. The deterministic policy is essential for optimizing high-dimensional problems that have many continuous design parameters. For verification, we compare the proposed method with conventional methods such as random search (RS) and Bayesian optimization (BO) and other reinforcement learning algorithms such as the advantage actor-critic (A2C) and proximal policy optimization (PPO). RS and BO could not be properly optimized even after 10000 iterations of 1000 times, respectively, and A2C and PPO failed to optimize. As a result of comparison, the proposed method has the highest optimality, low computing time, and reusability.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EPEPS53828.2022.9947119?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EPEPS53828.2022.9947119, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea closely replicates existing work, particularly addressing neural architecture search through reinforcement learning. Similar approaches are explored in papers like [0] and [3], which employ reinforcement learning specifically for optimizing neural network architectures. Additionally, frameworks in [2] also apply step-by-step RL optimization in CNN design. Thus, the contribution does not introduce a new concept or strategy beyond the established research in RL-based NAS."
+}

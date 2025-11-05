@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a tool that integrates **<b style=\"background-color:#FFFACD;\">personalized visual augmentations</b>** to **<b style=\"background-color:#F0FFF0;\">enhance citation data retrieval</b>** during literature reviews. The tool would automatically scrape and display citation data relevant to the user's research interests and historical activities. Conduct a **<b style=\"background-color:#E6E6FA;\">feasibility study</b>** to determine the effectiveness of this approach in improving researchers' ability to quickly and accurately gather citation information related to their work.",
+  "papers": [
+    {
+      "corpusId": "256868353",
+      "paperId": "81f7eb73883a559e39a5ab7754c77371488c4c7e",
+      "title": "CiteSee: Augmenting Citations in Scientific Papers with Persistent and Personalized Historical Context",
+      "abstract": "When reading a scholarly article, inline citations help researchers contextualize the current article and discover relevant prior work. However, it can be challenging to prioritize and make sense of the hundreds of citations encountered during literature reviews. This paper introduces CiteSee, a paper reading tool that leverages a user\u2019s publishing, reading, and saving activities to provide personalized visual augmentations and context around citations. First, CiteSee connects the current paper to familiar contexts by surfacing known citations a user had cited or opened. Second, CiteSee helps users prioritize their exploration by highlighting relevant but unknown citations based on saving and reading history. We conducted a lab study that suggests CiteSee is significantly more effective for paper discovery than three baselines. A field deployment study shows CiteSee helps participants keep track of their explorations and leads to better situational awareness and increased paper discovery via inline citation when conducting real-world literature reviews.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2302.07302",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.07302, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "265010690",
+      "paperId": "fbd04a9b23c1843b8d13168de94df4af05e4b991",
+      "title": "Cited by: automating citation counts for monographs using Google Scholar",
+      "abstract": "\nPurpose\nThe purpose of this paper is to investigate the feasibility of automating Google Scholar searching to harvest citation data of monographs for collection analysis.\n\n\nDesign/methodology/approach\nThis study discusses the creation and refinement of a Scraper application programming interface query structure created to match library collection inventories to their Google Scholar listings to retrieve citation counts.\n\n\nFindings\nThis paper indicates that Google Scholar is a feasible and usable tool for retrieving monograph citation data.\n\n\nOriginality/value\nThis study shows that Google Scholar citation data can be harvested for monographs in an automated fashion to serve as a source of bibliographic data, something not typically done outside of individual academics and writers tracking their personal academic impact factors.\n",
+      "openAccessPdf": {
+        "url": "https://scholarsphere.psu.edu/resources/1edd8297-a5e2-448e-bf83-a914c03ee938/downloads/32280",
+        "status": "GREEN",
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/lhtn-10-2023-0188?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/lhtn-10-2023-0188, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "251402552",
+      "paperId": "fa1e4d2cc397affeb8816bc98f0d1ef38a5ee8fb",
+      "title": "Threddy: An Interactive System for Personalized Thread-based Exploration and Organization of Scientific Literature",
+      "abstract": "Reviewing the literature to understand relevant threads of past work is a critical part of research and vehicle for learning. However, as the scientific literature grows the challenges for users to find and make sense of the many different threads of research grow as well. Previous work has helped scholars to find and group papers with citation information or textual similarity using standalone tools or overview visualizations. Instead, in this work we explore a tool integrated into users\u2019 reading process that helps them with leveraging authors\u2019 existing summarization of threads, typically in introduction or related work sections, in order to situate their own work\u2019s contributions. To explore this we developed a prototype that supports efficient extraction and organization of threads along with supporting evidence as scientists read research articles. The system then recommends further relevant articles based on user-created threads. We evaluate the system in a lab study and find that it helps scientists to follow and curate research threads without breaking out of their flow of reading, collect relevant papers and clips, and discover interesting new articles to further grow threads.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3526113.3545660",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2208.03455, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "270818799",
+      "paperId": "942c347ceace6f6b862beadb42a7780d06ad456d",
+      "title": "Beyond Bibliographies: Examining the Impact of Citation Generators on Undergraduate Education Majors",
+      "abstract": "Abstract The column examined the impact of citation generators like Google Scholar, Zotero, Grammarly, ChatGPT, and Gemini on undergraduate education majors\u2019 academic experiences. The findings highlighted usability issues, reliability concerns, and the tools\u2019 role in the research and writing process. While participants appreciated the user-friendly interfaces, occasional errors underscored the need for caution. Integrating additional tools was seen as crucial for improving efficiency. The results emphasized the need for enhancements to address issues and maximize the tools\u2019 value in academic settings. Comprehensive training and support were also essential for fully leveraging citation generators in undergraduate teacher education and research.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/10875301.2024.2371797?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/10875301.2024.2371797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "213637114",
+      "paperId": "1713ea56ede52233e2628000c763af221da73cc2",
+      "title": "Towards an Integrative Approach for Automated Literature Reviews Using Machine Learning",
+      "abstract": "Due to a huge amount of scientific publications which are mostly stored as unstructured data, complexity and workload of the fundamental process of literature reviews increase constantly. Based on previous literature, we develop an artifact that partially automates the literature review process from collecting articles up to their evaluation. This artifact uses a custom crawler, the word2vec algorithm, LDA topic modeling, rapid automatic keyword extraction, and agglomerative hierarchical clustering to enable the automatic acquisition, processing, and clustering of relevant literature and subsequent graphical presentation of the results using illustrations such as dendrograms. Moreover, the artifact provides information on which topics each cluster addresses and which keywords they contain. We evaluate our artifact based on an exemplary set of 308 publications. Our findings indicate that the developed artifact delivers better results than known previous approaches and can be a helpful tool to support researchers in conducting literature reviews.",
+      "openAccessPdf": {
+        "url": "http://scholarspace.manoa.hawaii.edu/bitstream/10125/63834/1/0076.pdf",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.24251/hicss.2020.095?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.24251/hicss.2020.095, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "271310513",
+      "paperId": "13c1726e4be0b18a79f1629b782fe81946b968b2",
+      "title": "LLAssist: Simple Tools for Automating Literature Review Using Large Language Models",
+      "abstract": "This paper introduces LLAssist, an open-source tool designed to streamline literature reviews in academic research. In an era of exponential growth in scientific publications, researchers face mounting challenges in efficiently processing vast volumes of literature. LLAssist addresses this issue by leveraging Large Language Models (LLMs) and Natural Language Processing (NLP) techniques to automate key aspects of the review process. Specifically, it extracts important information from research articles and evaluates their relevance to user-defined research questions. The goal of LLAssist is to significantly reduce the time and effort required for comprehensive literature reviews, allowing researchers to focus more on analyzing and synthesizing information rather than on initial screening tasks. By automating parts of the literature review workflow, LLAssist aims to help researchers manage the growing volume of academic publications more efficiently.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.13993, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "267412619",
+      "paperId": "fd30d3189b3bc3295ddad05ac1f683ce41f5e9cb",
+      "title": "LitLLM: A Toolkit for Scientific Literature Review",
+      "abstract": "Conducting literature reviews for scientific papers is essential for understanding research, its limitations, and building on existing work. It is a tedious task which makes an automatic literature review generator appealing. Unfortunately, many existing works that generate such reviews using Large Language Models (LLMs) have significant limitations. They tend to hallucinate-generate non-factual information-and ignore the latest research they have not been trained on. To address these limitations, we propose a toolkit that operates on Retrieval Augmented Generation (RAG) principles, specialized prompting and instructing techniques with the help of LLMs. Our system first initiates a web search to retrieve relevant papers by summarizing user-provided abstracts into keywords using an off-the-shelf LLM. Authors can enhance the search by supplementing it with relevant papers or keywords, contributing to a tailored retrieval process. Second, the system re-ranks the retrieved papers based on the user-provided abstract. Finally, the related work section is generated based on the re-ranked results and the abstract. There is a substantial reduction in time and effort for literature review compared to traditional methods, establishing our toolkit as an efficient alternative. Our project page including the demo and toolkit can be accessed here: https://litllm.github.io",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.01788, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "282068275",
+      "paperId": "a8c90a53b80dad4a6106bafdf5a2d54ed40182dd",
+      "title": "A method of ranking scientific publications according to their degree of importance",
+      "abstract": "Scientific publications play a crucial role in the exchange of information among scientists. Due to ongoing technological progress and digitalization in all fields, the already large volume of scientific information, both in the form of publications and research data, continues to grow exponentially and demands advanced tools and methods for its efficient and reliable selection, analysis, and structuring. At the same time, new approaches are needed to assess the importance of scientific publications. In this article, in order to obtain a deeper and more objective understanding of the relationships between different publications and to assess their impact within a selected field of study, an innovative approach to ranking scientific publications based on analysis of citation networks was proposed. The approach was successfully applied to analyze the publications of researchers from the Institute of Information Technology and Intelligent Systems of Kazan Federal University, thereby confirming its feasibility and prospects for broader use. All citation metrics were retrieved from the OpenAlex database of scientific literature (https://openalex.org/).",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.26907/2541-7746.2025.3.468-490?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.26907/2541-7746.2025.3.468-490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "280153865",
+      "paperId": "483d28aa4ac94826ba54dd0599e59e0f7bbc805f",
+      "title": "Metadata Extraction From Scholarly Document Using Deep Learning",
+      "abstract": "The research investigates deep learning algorithm applications to extract scholarly document metadata where code snippets play a vital role in addition to relevant information retrieval. Research articles contain multiple layers of text elements together with mathematical expressions and tables alongside embedded code that make traditional detection methods ineffective in accurately identifying code and metadata. PyMuPDF (Fitz) represents a recent advancement in PDF file processing which allows users to extract both inline and blocklevel code from their documents thus creating new possibilities for content analysis. The data extraction process for metadata elements (including author information and abstracts and citations together with references) from online repositories through BeautifulSoup4 with Requests becomes much more efficient. Brilliant Metadata comes from NLP transformer models like BERT and GPT through their effective understanding of document context within the text. The models achieve maximum precision by detecting text that originates from natural language and programming syntax and program structures. The combination of these technologies enables systematic large-scale automatic processing of scholarly content which drives systems for code search and citation analysis and produces knowledge graphs and detects plagiarism. Researchers gain essential advantages through this approach because they receive vital programming-related information from academic documents which increases the potential for reproducibility and interdisciplinary connections. Deep learning integrated with specialized document processing alongside web-scraping techniques delivers an effective solution for large-scale aggregation of fundamental research metadata.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICI65870.2025.11069873?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICI65870.2025.11069873, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "9259479",
+      "paperId": "3fd9e39b8f0dc8839d9bf50f4826002d847c41b5",
+      "title": "Feasibility of common bibliometrics in evaluating translational science",
+      "abstract": "Introduction A pilot study by 6 Clinical and Translational Science Awards (CTSAs) explored how bibliometrics can be used to assess research influence. Methods Evaluators from 6 institutions shared data on publications (4202 total) they supported, and conducted a combined analysis with state-of-the-art tools. This paper presents selected results based on the tools from 2 widely used vendors for bibliometrics: Thomson Reuters and Elsevier. Results Both vendors located a high percentage of publications within their proprietary databases (>90%) and provided similar but not equivalent bibliometrics for estimating productivity (number of publications) and influence (citation rates, percentage of papers in the top 10% of citations, observed citations relative to expected citations). A recently available bibliometric from the National Institutes of Health Office of Portfolio Analysis, examined after the initial analysis, showed tremendous potential for use in the CTSA context. Conclusion Despite challenges in making cross-CTSA comparisons, bibliometrics can enhance our understanding of the value of CTSA-supported clinical and translational research.",
+      "openAccessPdf": {
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1B6C8A3A5ABACE5D9B89A01CA5EC622C/S205986611600008Xa.pdf/div-class-title-feasibility-of-common-bibliometrics-in-evaluating-translational-science-div.pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5408837, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because its core components are directly implemented in existing work. The proposed tool, which uses personalized visual augmentations to enhance citation data retrieval during literature reviews, is the exact function of CiteSee [0]. This paper describes a system that leverages a user's activities to provide personalized visual context around citations to aid discovery and prioritization. The idea to conduct a feasibility study on this approach's effectiveness also mirrors the lab and field studies already performed and reported for CiteSee [0]. Therefore, the idea closely replicates this existing work."
+}

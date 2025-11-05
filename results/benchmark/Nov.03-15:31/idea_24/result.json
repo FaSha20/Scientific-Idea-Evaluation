@@ -1,0 +1,137 @@
+{
+  "idea": "To enhance the discovery of novel research directions across diverse scientific fields, develop an interactive system that integrates Bridger with a cross-disciplinary knowledge graph. This system would map connections between different scientific domains and highlight potential interdisciplinary collaborations. Evaluate the system through a longitudinal study involving researchers from various fields, measuring the impact on the generation of interdisciplinary research projects and publications.",
+  "papers": [
+    {
+      "corpusId": "51871258",
+      "paperId": "d2c2905dcc80f4dfa5de49aedfadb3aa97cd97cc",
+      "title": "Automatic Detection of Cross-Disciplinary Knowledge Associations",
+      "abstract": "Detecting interesting, cross-disciplinary knowledge associations hidden in scientific publications can greatly assist scientists to formulate and validate scientifically sensible novel research hypotheses. This will also introduce new areas of research that can be successfully linked with their research discipline. Currently, this process is mostly performed manually by exploring the scientific publications, requiring a substantial amount of time and effort. Due to the exponential growth of scientific literature, it has become almost impossible for a scientist to keep track of all research advances. As a result, scientists tend to deal with fragments of the literature according to their specialisation. Consequently, important and hidden associations among these fragmented knowledge that can be linked to produce significant scientific discoveries remain unnoticed. This doctoral work aims to develop a novel knowledge discovery approach that suggests most promising research pathways by analysing the existing scientific literature.",
+      "openAccessPdf": {
+        "url": "https://www.aclweb.org/anthology/P18-3007.pdf",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://aclanthology.org/P18-3007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "16249719",
+      "paperId": "00ea6b42975306f04a15dac0147da8eb7160f5e0",
+      "title": "Mapping Interdisciplinary Fields: Efficiencies, Gaps and Redundancies in HIV/AIDS Research",
+      "abstract": "While interdisciplinarity continues to increase in popularity among funders and other scientific organizations, its potential to promote scientific advances remains under-examined. For HIV/AIDS research, we examine the dynamics of disciplinary integration (or lack thereof) providing insight into a field's knowledge base and those questions that remain unresolved. Drawing on the complete histories of two interdisciplinary journals, we construct bibliographic coupling networks based on overlapping citations to identify segregation into research clusters and estimate topic models of research content. We then compare how readily those bibliographic coupling clusters account for the structuring of topics covered within the field as it evolves over two decades. These comparisons challenge one-dimensional and/or cross-sectional approaches to interdisciplinarity. Some topics are increasingly coordinated across disciplinary boundaries (e.g., vaccine development); others remain relatively segmented into disconnected disciplinary domains for the full period (e.g., drug resistance). This divergence indicates heterogeneity in interdisciplinarity and emphasizes the need for critical approaches to studying the organization of science.",
+      "openAccessPdf": {
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0115092&type=printable",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4266665, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "209336187",
+      "paperId": "6e185cffe01b91f5cedfb76597c681e15e39b5fd",
+      "title": "Discovering Scientific Collaboration Activities using Social Network Analysis. A Case Study: Faculty of Computer Science Universitas Indonesia",
+      "abstract": "Research collaboration is needed to accomplish the University\u2019s targets: improve quality, collaboration, and partnerships in research. Identifying research collaboration is required as located research elements to facilitate research and encourage interdisciplinary collaboration. This research is aimed to discover scientific collaboration activities in the computer science domain on the Faculty of Computer Science, Universitas Indonesia. Using metadata as research data is a solution for embedded knowledge in unstructured documents. The information was collected online publications metadata from Scopus that published from 1988 to 2018. We used social network analysis (SNA) to map and measure scientific actors\u2019 relationships to understand collaboration activities from various views of different elements and to build the author\u2019s research profile. Based on the data, we can get information about the expertise of institution researchers and their relationships with other collaborators. Moreover, we can get information about the most popular actor, influenced actors, the bridge actors based on the relation map. The methodology in this research can be used to discover knowledge in other research domains and organizations, and the analysis of this research can be used for research management.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICITEED.2019.8929957?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICITEED.2019.8929957, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "280975970",
+      "paperId": "b4c7781a63a5ffbe1a0ebec091349a7ee1ce8c9e",
+      "title": "Analysis of Research Fronts and Trends in Economics and Management Disciplines Based on Big Data Visualization",
+      "abstract": "This paper proposes to employ CiteSpace, a scientometric analysis software, to examine research hotspots and emerging trends in big data applications across economics and management disciplines during the 2010-2024 period. Through bibliometric analysis and visual mapping techniques, this study elucidates the thematic evolution, temporal dynamics of research hotspots, and emerging collaboration networks among institutions and key contributors within the domain. Through constructing knowledge graphs for big data research in economics and management, this study reveals a triphasic evolutionary pattern characterized by technology introduction, application extension, and ecosystem reconstruction. The analysis demonstrates a clear transition in research focus from purely technology-driven approaches to cross-domain collaborative innovation. The paper concludes by proposing an optimization scheme for resource allocation and cross-institutional collaboration, providing conceptual references to address disciplinary research bottlenecks and advance technology integration across domains.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/BDPC63545.2025.11135772?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/BDPC63545.2025.11135772, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "257249427",
+      "paperId": "25564966b98b8946b7929230e2f5a4590d8dc317",
+      "title": "Symmetry in Scientific Collaboration Networks: A Study Using Temporal Graph Data Science and Scientometrics",
+      "abstract": "This article proposes a novel approach that leverages graph theory, machine learning, and graph embedding to evaluate research groups comprehensively. Assessing the performance and impact of research groups is crucial for funding agencies and research institutions, but many traditional methods often fail to capture the complex relationships between the evaluated elements. In this sense, our methodology transforms publication data into graph structures, allowing the visualization and quantification of relationships between researchers, publications, and institutions. By incorporating symmetry properties, we offer a more in-depth evaluation of research groups cohesiveness and structure over time. This temporal evaluation methodology bridges the gap between unstructured scientometrics networks and the evaluation process, making it a valuable tool for decision-making procedures. A case study is defined to demonstrate the potential to provide valuable insights into the dynamics and limitations of research groups, which ultimately reinforces the feasibility of the proposed approach when supporting decision making for funding agencies and research institutions.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2073-8994/15/3/601/pdf?version=1677482282",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/sym15030601?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/sym15030601, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "275533926",
+      "paperId": "f04f6fc65c25572019e4ff64e6b03e7ebd3c7024",
+      "title": "Quantifying Interdisciplinarity in Scientific Articles Using Deep Learning Toward a TRIZ-Based Framework for Cross-Disciplinary Innovation",
+      "abstract": "Interdisciplinary research (IDR) is essential for addressing complex global challenges that surpass the capabilities of any single discipline. However, measuring interdisciplinarity remains challenging due to conceptual ambiguities and inconsistent methodologies. To overcome these challenges, we propose a deep learning approach that quantifies interdisciplinarity in scientific articles through semantic analysis of titles and abstracts. Utilizing the Semantic Scholar Open Research Corpus (S2ORC), we leveraged metadata field tags to categorize papers as either interdisciplinary or monodisciplinary, establishing the foundation for supervised learning in our model. Specifically, we preprocessed the textual data and employed a Text Convolutional Neural Network (Text CNN) architecture to identify semantic patterns indicative of interdisciplinarity. Our model achieved an F1 score of 0.82, surpassing baseline machine learning models. By directly analyzing semantic content and incorporating metadata for training, our method addresses the limitations of previous approaches that rely solely on bibliometric features such as citations and co-authorship. Furthermore, our large-scale analysis of 136 million abstracts revealed that approximately 25% of the literature within the specified disciplines is interdisciplinary. Additionally, we outline how our quantification method can be integrated into a TRIZ-based (Theory of Inventive Problem Solving) methodological framework for cross-disciplinary innovation, providing a foundation for systematic knowledge transfer and inventive problem solving across domains. Overall, this approach not only offers a scalable measurement of interdisciplinarity but also contributes to a framework for facilitating innovation through structured cross-domain knowledge integration.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/make7010007?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/make7010007, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "216335707",
+      "paperId": "eddbf4eeaa75aa68197fc46c31e60a4e58415c61",
+      "title": "Bibliometrics approach to evaluating the research impact of CTSAs: A pilot study",
+      "abstract": "Abstract Introduction: To enhance the performance evaluation of Clinical and Translational Science Award (CTSA) hubs, we examined the utility of advanced bibliometric measures that go beyond simple publication counts to demonstrate the impact of translational research output. Methods: The sampled data included North Carolina Translational and Clinical Science Institute (NC TraCS)-supported publications produced between September 2008 and March 2017. We adopted advanced bibliometric measures and a state-of-the-art bibliometric network analysis tool to assess research productivity, citation impact, the scope of research collaboration, and the clusters of research topics. Results: Totally, 754 NC TraCS-supported publications generated over 24,000 citation counts by April 2017 with an average of 33 cites per article. NC TraCS-supported research papers received more than twice as many cites per year as the average National Institute of Health-funded research publications from the same field and time. We identified the top productive researchers and their networks within the CTSA hub. Findings demonstrated the impact of NC TraCS in facilitating interdisciplinary collaborations within the CTSA hub and across the CTSA consortium and connecting researchers with right peers and organizations. Conclusion: Both improved bibliometrics measures and bibliometric network analysis can bring new perspectives to CTSA evaluation via citation influence and the scope of research collaborations.",
+      "openAccessPdf": {
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5B9B1D1E2818F79A7AB4279B29466FD6/S2059866120000291a.pdf/div-class-title-bibliometrics-approach-to-evaluating-the-research-impact-of-ctsas-a-pilot-study-div.pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7681148, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "158247856",
+      "paperId": "fc4c539593ab95a981830c4dac921c3b59a152cd",
+      "title": "Connective knowledge: what we need to know about other fields to \u2018envision\u2019 cross-disciplinary collaboration",
+      "abstract": "This paper centralises the question of what academics in higher education settings need to know about other fields to stimulate cross-disciplinary collaborative work. The concept of \u2018knowledge\u2019, while recognised as important within cross-disciplinary studies, has failed to be properly problematized. Little attention has been paid to what cross-disciplinary knowledge actors should possess, the purposes that knowledge might serve and few pause to consider the concept of collaboration itself, as an inherent source of situated learning. The result is recommendations about what researchers should \u2018know\u2019 that cannot be operationalised in practice. Highlighting a distinction between \u2018Of-Knowledge\u2019, entailing a\u00a0detailed understanding of a field, and \u2018About-Knowledge\u2019, a rudimentary form of knowledge about fields, we explore two key points of the cross-disciplinary collaborative life-cycle to evaluate the needs, purposes, limits and possibilities of knowing. Noting that cross-disciplinary learning is a long process, and for which no pre-packaged \u2018knowledge\u2019 emerges to address the kinds of cognitive deficits that researchers typically identify, we argue that collaboration itself provides a non-substitutable venue for cross-disciplinary learning. In contrast, focusing on the point of \u2018envisioning\u2019 where specialisms are \u2018scoped out\u2019 and collaborative horizons \u2018mapped\u2019, we argue for efforts to be placed in enhancing researchers\u2019 \u2018About-Knowledge\u2019, a form of connective knowledge that extends researchers\u2019 basic knowledge about other fields prior to constructing collaborative projects. Critical for the aspirations of futures research, and the importance of fostering global, national, regional and local collaboration, we highlight how a little knowledge can go a long way.",
+      "openAccessPdf": {
+        "url": "https://eujournalfuturesresearch.springeropen.com/track/pdf/10.1186/s40309-018-0150-z",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1186/S40309-018-0150-Z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1186/S40309-018-0150-Z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "282223967",
+      "paperId": "aa3e79add4a7f0e64356a5c45cf8b11511145bba",
+      "title": "Interdisciplinary research collaboration in digital history: impact of classification on the evaluation of publications",
+      "abstract": "The interdisciplinary nature of digital history presents challenges in retrieving and evaluating publications within scholarly communities. This research investigates the impact of classification on the evaluation of digital history research, collaboration patterns, and barriers to interdisciplinary collaboration. The study employs a scoping review of 109 publications from academic online databases and interviews with fifteen experts from eleven countries. Findings reveal that\u202fdigital history can be identified within the academic landscape through distinct characteristics of scholarly communication, including publication venues, researcher affiliations, natural and controlled vocabularies, information-seeking behaviors, and publication practices. The study employs a pragmatist perspective, analyzing metadata to conceptualize digital history as the intersection of digital methods and historical scholarship. Interdisciplinary collaboration patterns are examined through geographic and disciplinary networks, highlighting digital history is\u202fcross-disciplinary collaboration involving both STEM and Non-STEM fields. Additionally, the research identifies key barriers to interdisciplinary collaboration, such as methodological differences, communication challenges, and organizational constraints.\u202fThis study addresses gaps in information retrieval for interdisciplinary research by highlighting how emerging fields like digital history are often underrepresented in controlled vocabularies due to their conceptual complexity and lack of established classification. Researchers help bridge this gap by using natural language through author keywords, which, while not intentionally designed for retrieval, play a crucial role in enhancing the discoverability of relevant publications beyond traditional subject classifications. Together, these findings underscore the evolving nature of digital history and the critical role of collaboration in advancing the field.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.58837/chula.the.2024.1117?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.58837/chula.the.2024.1117, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "235577762",
+      "paperId": "142c59dc3c9b352719806caffb5a6db3adf6b88e",
+      "title": "Encouraging Interdisciplinary Collaboration: A Study of Enablers and Inhibitors Across Silos in Higher Education",
+      "abstract": "Within UK Higher Education Institutions (HEIs) there is evidence of limited interdisciplinary communication and engagement (Macfarlane, 2006). The focus on discipline-based working practices has created a lack of awareness regarding research taking place elsewhere that may overlap with or bolster work being undertaken by the researcher (Bess & Dee, 2012). Teams that work across discipline-based boundaries acknowledge their differences and work to build trust through finding the strengths in researcher differences, and in so doing are more likely to succeed in collaboration (Johnston et al, 2011). This article builds upon the work of Siemens et al (2014) who developed a model for effective interdisciplinary collaboration. The research looked at the impact of, and engagement with, interdisciplinary collaboration on individual researchers and their differing needs. Through identifying the enablers and inhibitors of interdisciplinary activities in addition to the different needs and approaches of researchers at different stages of their careers, a framework for best practice has been developed.",
+      "openAccessPdf": {
+        "url": "https://pubs.lib.umn.edu/index.php/ijps/article/download/3687/2715",
+        "status": "GOLD",
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.24926/IJPS.V8I1.3687?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.24926/IJPS.V8I1.3687, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0] and [5] focus on detecting or quantifying interdisciplinary links, and [7] discusses the knowledge needed for collaboration, the proposed system uniquely integrates a specific tool (Bridger) with a cross-disciplinary knowledge graph to create an interactive platform for mapping connections and highlighting collaborations. Furthermore, the evaluation plan involving a longitudinal study to measure impact on project and publication generation is a distinct methodological contribution not found in the provided papers, which primarily analyze existing data or propose theoretical frameworks."
+}

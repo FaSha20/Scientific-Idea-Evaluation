@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a system that **integrates follow-on work into paper reading** by providing **contextualized text descriptions** for sections of a paper that have been cited by subsequent work. This system would automatically generate descriptions that explain how each section of the paper has been referenced or built upon in later research, enhancing the reader's understanding of the paper's impact. **A user study with scientists** could evaluate the effectiveness of this system by comparing it with traditional methods of reading follow-on work, assessing improvements in comprehension and efficiency.",
+  "papers": [
+    {
+      "corpusId": "268248445",
+      "paperId": "2cbdad900dda764efa362793765ec12cb5ae66f5",
+      "title": "PaperWeaver: Enriching Topical Paper Alerts by Contextualizing Recommended Papers with User-collected Papers",
+      "abstract": "With the rapid growth of scholarly archives, researchers subscribe to \u201cpaper alert\u2019\u2019 systems that periodically provide them with recommendations of recently published papers that are similar to previously collected papers. However, researchers sometimes struggle to make sense of nuanced connections between recommended papers and their own research context, as existing systems only present paper titles and abstracts. To help researchers spot these connections, we present PaperWeaver, an enriched paper alerts system that provides contextualized text descriptions of recommended papers based on user-collected papers. PaperWeaver employs a computational method based on Large Language Models (LLMs) to infer users\u2019 research interests from their collected papers, extract context-specific aspects of papers, and compare recommended and collected papers on these aspects. Our user study (N=15) showed that participants using PaperWeaver were able to better understand the relevance of recommended papers and triage them more confidently when compared to a baseline that presented the related work sections from recommended papers.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3613904.3642196",
+        "status": "HYBRID",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2403.02939, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "273346151",
+      "paperId": "7434fa1e8a54f5d923eb0153276c5ac7c6e70e15",
+      "title": "Automating Bibliometric Analysis with Sentence Transformers and Retrieval-Augmented Generation (RAG): A Pilot Study in Semantic and Contextual Search for Customized Literature Characterization for High-Impact Urban Research",
+      "abstract": "Bibliometric analysis is essential for understanding research trends, scope, and impact in urban science, especially in high-impact journals, such Nature Portfolios. However, traditional methods, relying on keyword searches and basic NLP techniques, often fail to uncover valuable insights not explicitly stated in article titles or keywords. These approaches are unable to perform semantic searches and contextual understanding, limiting their effectiveness in classifying topics and characterizing studies. In this paper, we address these limitations by leveraging Generative AI models, specifically transformers and Retrieval-Augmented Generation (RAG), to automate and enhance bibliometric analysis. We developed a technical workflow that integrates a vector database, Sentence Transformers, a Gaussian Mixture Model (GMM), Retrieval Agent, and Large Language Models (LLMs) to enable contextual search, topic ranking, and characterization of research using customized prompt templates. A pilot study analyzing 223 urban science-related articles published in Nature Communications over the past decade highlights the effectiveness of our approach in generating insightful summary statistics on the quality, scope, and characteristics of papers in high-impact journals. This study introduces a new paradigm for enhancing bibliometric analysis and knowledge retrieval in urban research, positioning an AI agent as a powerful tool for advancing research evaluation and understanding.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3681780.3697252",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.09090, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "195761105",
+      "paperId": "08a379477eb2b563ec27a3c3d2c6854ee09cdad1",
+      "title": "Journal impact factor: a bumpy ride in an open space",
+      "abstract": "The journal impact factor (IF) is the leading method of scholarly assessment in today\u2019s research world. An important question is whether or not this is still a constructive method. For a specific journal, the IF is the number of citations for publications over the previous 2 years divided by the number of total citable publications in these years (the citation window). Although this simplicity works to an advantage of this method, complications arise when answers to questions such as \u2018What is included in the citation window\u2019 or \u2018What makes a good journal impact factor\u2019 contain ambiguity. In this review, we discuss whether or not the IF should still be considered the gold standard of scholarly assessment in view of the many recent changes and the emergence of new publication models. We will outline its advantages and disadvantages. The advantages of the IF include promoting the author meanwhile giving the readers a visualization of the magnitude of review. On the other hand, its disadvantages include reflecting the journal\u2019s quality more than the author\u2019s work, the fact that it cannot be compared across different research disciplines, and the struggles it faces in the world of open access. Recently, alternatives to the IF have been emerging, such as the SCImago Journal & Country Rank, the Source Normalized Impact per Paper and the Eigenfactor Score, among others. However, all alternatives proposed thus far are associated with their own limitations as well. In conclusion, although IF contains its cons, until there are better proposed alternative methods, IF remains one of the most effective methods for assessing scholarly activity.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1136/jim-2019-001009?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1136/jim-2019-001009, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "203924990",
+      "paperId": "7144f29eb1e9daf9bb8f7c9705d656657a47c52e",
+      "title": "An Approach to Reading Assistance with Eye Tracking Data and Text Features",
+      "abstract": "Unknown words and long and difficult sentences with complex structures often cause difficulties in reading comprehension. This paper proposed a reading assistance approach based on analyzing the eye tracking data and the text features of the gazed area in the process of reading. This approach could automatically detect the user's intention in terms of word translation or long sentence summary, and then display the meaning of the word or the summary of the sentences in the form of annotations. The pilot study results showed that the average accuracy of this approach reached 80.6%\u00b16.3%, and the automatically generated annotation improved the user's reading efficiency and subjective experience.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3351529.3360659?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3351529.3360659, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "280271659",
+      "paperId": "1ef993283f3b596d89aae535aba551071c2dbc43",
+      "title": "Enhancing Technical Documentation through Intelligent Text Summarization Techniques",
+      "abstract": "In an era of fast digital transformation, technical documentation is more important than ever in aiding user\nknowledge, upkeep of systems, and operational efficiency across a variety of organizations. However, the ever-growing\ncomplexity of software platforms, enterprise applications, and IT infrastructures has resulted in a massive amount of technical\ncontent that is challenging to navigate and time-consuming to comprehend. Users, including developers, executives, end users,\nand support engineers, deserve accurate and easily accessible documentation. This study investigates the use of text summarizing\ntechniques in technical documentation workflows to address the issues and improve the overall quality, usability, and efficacy of\nsuch content. Text Summarization (TS) entails condensing extensive text into brief forms while preserving its basic meaning. In\ntechnical documentation, this feature promotes faster information extraction, comprehension, and user engagement. The study\ndefines two main summary techniques\u2014extractive and abstractive\u2014and assesses their efficacy in a documentation setting.\nExtractive summarization extracts essential lines or phrases straight from the source material while keeping the underlying\nstructure and vocabulary, which is especially useful in circumstances that need technical precision. In contrast, abstractive\nsummarization paraphrases and rewrites the text in a more reduced manner, resulting in greater fluidity and readability. This\nstudy proposes a hybrid model that combines these approaches to achieve a balance of clarity and accuracy. The process involves\nintegrating traditional and transformer-based models like BERT, T5, and PEGASUS to technical documentation datasets. Using\nsupervised fine-tuning and domain-specific corpora, the models are trained to provide summaries that are suited to different user\nneeds. Finally, using text summarizing algorithms in technical documentation is a significant step toward more efficient, userfriendly, and intelligent content delivery. This study establishes the groundwork for creating adaptable documentation systems\nthat match the changing needs of current users.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.22214/ijraset.2025.73052?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.22214/ijraset.2025.73052, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "1469942",
+      "paperId": "20fb1bb9664185079f30278028beea334d8bcaac",
+      "title": "Visualization of Publication Impact",
+      "abstract": "Measuring scholarly impact has been a topic of much interest in recent years. While many use the citation count as a primary indicator of a publications impact, the quality and impact of those citations will vary. Additionally, it is often difficult to see where a paper sits among other papers in the same research area. Questions we wished to answer through this visualization were: is a publication cited less than publications in the field?; is a publication cited by high or low impact publications?; and can we visually compare the impact of publications across a result set? In this work we address the above questions through a new visualization of publication impact. Our technique has been applied to the visualization of citation information in InspireHep (www.inspirehep.net), the largest high energy physics publication repository.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1605.06242, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "195346802",
+      "paperId": "667bff70d02e0ea354c32b5272c9d2710049490a",
+      "title": "Semantic approach to visualization of research front of scientific papers using web-based 3D graphic",
+      "abstract": "In this paper we describe a semantic approach to visualization of 3D cyberspace of scientific papers and their research front using web-based 3D graphic. The most cited and significant documents in this cyberspace are represented by spheres of a large size and the distance between documents is proportional to their semantic similarity. A new measure of semantic similarity of documents is proposed that is determined by the maximum correlation between explicit and implicit connectivity of the documents. A new science contextual citation index (SCCI) that is defined by a correlation maximum with a science citation index (SCI) is proposed and implemented. SCCI can more accurately measure scientific impact, find significant documents and evaluate new articles with zero SCI. Significant similar articles confirm each other and form clusters in the cyberspace. Research front exists as a set of such clusters. The proposed cyberspace implemented by WebVR and interactive 3D graphics can be considered as a dynamic learning environment that is convenient for discovering new significant articles, ideas and trends. It can be a powerful tool of information integration, because it allows you to visualize documents of different languages in a single space.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3208806.3208825?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3208806.3208825, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "10227763",
+      "paperId": "0bc4ba4ddbf9d249bb9ab931a4a786655b536ada",
+      "title": "Visualization of the citation impact environments of scientific journals: An online mapping exercise",
+      "abstract": "Aggregated journal-journal citation networks based on the Journal Citation Reports 2004 of the Science Citation Index (5968 journals) and the Social Science Citation Index (1712 journals) are made accessible from the perspective of any of these journals. The user is thus able to analyze the citation environment in terms of links and graphs. Furthermore, the local impact of a journal is defined as its share of the total citations in the specific journal's citation environments; the vertical size of the nodes is varied proportionally to this citation impact. The horizontal size of each node can be used to provide the same information after correction for within-journal (self)-citations. In the \"citing\" environment, the equivalents of this measure can be considered as a citation activity index which maps how the relevant journal environment is perceived by the collective of authors of a given journal. As a policy application, the mechanism of interdisciplinary developments among the sciences is elaborated for the case of nanotechnology journals.",
+      "openAccessPdf": {
+        "url": "https://repository.arizona.edu/bitstream/10150/105221/1/jcr2pajek.pdf",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/0911.2731, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "219592507",
+      "paperId": "f87c139cc80930f04a2559255f981f7380e368b9",
+      "title": "Data Visualization for Making Sense of Scientific Literature",
+      "abstract": "In order to solve the problem that it is difficult for beginners to obtain information effectively when facing the visual design of scientific literature, this paper puts forward a visual design and analysis framework of scientific literature. By analyzing the attributes of existing scientific literature visualization design, such as chart type, interactivity, layout and label, the framework obtains the potential impact of scientific literature visualization design on audience understanding. At the same time, this method also puts forward the corresponding design strategy by making use of the properties of visual design tools, combined with the current situation of literature co-citation network visualization design. The research results show that the existing visual design of scientific literature can improve the readability and interpretability of visual design through interactive visualization and adaptive layout adjustment.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICITBS49701.2020.00191?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICITBS49701.2020.00191, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "250039714",
+      "paperId": "45186180b0297a5f1567f387493187164532abcb",
+      "title": "VisualRPI: Visualizing Research Productivity and Impact",
+      "abstract": "Research productivity and impact (RPI) is commonly measured through citation analysis, such as the h-index. Despite the popularity and objectivity of this type of method, it is still difficult to effectively compare a number of related researchers in terms of various citation-related statistics at the same time, such as average cites per year/paper, the number of papers/citations, h-index, etc. In this work, we develop a method that employs information visualization technology, and examine its applicability for the assessment of researchers\u2019 RPI. Specifically, our prototype, a visualizing research productivity and impact (VisualRPI) system, is introduced, which is composed of clustering and visualization components. The clustering component hierarchically clusters similar research statistics into the same groups, and the visualization component is used to display the RPI in a clear manner. A case example using information for 85 information systems researchers is used to demonstrate the usefulness of VisualRPI. The results show that this method easily measures the RPI for various performance indicators, such as cites/paper and h-index.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2071-1050/14/13/7679/pdf?version=1655989148",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/su14137679?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/su14137679, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while [0] generates contextualized descriptions of recommended papers based on a user's own collected papers, the proposed system uniquely focuses on generating descriptions that explain how sections of a given paper have been cited and built upon in subsequent work. This specific application of contextualization for understanding a paper's research impact through its follow-on citations is not addressed by the related papers. The proposed user study to evaluate comprehension and efficiency against traditional methods further distinguishes this work."
+}

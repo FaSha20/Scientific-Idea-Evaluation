@@ -1,0 +1,137 @@
+{
+  "idea": "Design a gamified crowdsourcing application that leverages hybrid game elements to engage adolescents in public health data collection and analysis. The application will use game mechanics to incentivize participation and ensure data accuracy, contributing to real-time public health monitoring.",
+  "papers": [
+    {
+      "corpusId": "267325061",
+      "paperId": "fefed03997e47b7fc872bb48f7dd2c0de9d78633",
+      "title": "Promoting Physical and Mental Health among Children and Adolescents via Gamification\u2014A Conceptual Systematic Review",
+      "abstract": "The rapid growth in digital technology usage among children and adolescents has highlighted the need for novel approaches to promote their physical and mental health. This paper investigates the viability of gamification\u2014the application of game mechanics to non-gaming contexts\u2014as a potent instrument for health promotion and mental health support. This conceptual systematic review seeks to examine the various published articles promoting children and adolescents\u2019 physical and mental health through gamified techniques. These interventions can provide an interactive and engaging platform for encouraging physical activity, promoting healthy nutrition, enhancing emotional regulation, and promoting mental health. The significance of this topic stems from the pervasive use of electronic games, beginning at a young age, which makes them popular educational tools. For the review to be systematic and reproducible, the PsycINFO, Scopus, PubMed, and Elsevier databases were searched and the PRISMA method was utilized for the analysis. After analyzing the research data, empirical studies assessing the use of gamification in promoting adolescents\u2019 physical and mental health are discussed. In conclusion, gamification has demonstrated promise for promoting children\u2019s and adolescents\u2019 physical and mental health. It improves motivation, commitment, and adherence to healthy behaviors. However, additional research is required to evaluate gamification interventions\u2019 long-term effectiveness and sustainability in promoting health behaviors among this population.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2076-328X/14/2/102/pdf?version=1706530592",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC10886329, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "272215837",
+      "paperId": "1478f6877308f88f992cfac8e0b5bf64b7bb1f06",
+      "title": "Evaluating the Effectiveness of Gamification to Increase Cybersecurity Awareness among Students",
+      "abstract": "Cybersecurity is a field that is in constant motion due to the nature of cyberthreats which are always finding ways to abuse vulnerable victims. The victims are not discriminated which means that even youths are being targeted \u2013 to take advantage of their lack of awareness in cybersecurity. To counter this, there are some efforts to increase awareness through gamification. This is because games are fun, interactive, and appealing to the youths, which can help motivate them to put in effort to learn. Therefore, this paper aims to create a solution that can evaluate the effectiveness of this gamification process. There will be target users that will be sampled with the proper method to choose the right respondents to get data from them through a data collection method. In the end, with this paper \u2013 the potential of gamification to meet educational objectives can be uncovered.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.69511/ijdsaa.v4i0.157?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.69511/ijdsaa.v4i0.157, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "210962763",
+      "paperId": "5e0ed4ee9897c9cf49be3cd9114184c0911ee283",
+      "title": "A Gamified Mobile-Based Approach with Web Monitoring for a Crowdsourcing Framework Designed for Urban Problems Related Smart Government: A Case Study of Chiang Mai, Thailand",
+      "abstract": "Crowdsourcing in smart cities has rapidly grown with the buildup of the internet of things which has enabled citizens who are similarity thinking in the society to become increasingly connected with one another delivering information to the government in order to plan the city. This article proposes a gamified crowdsourcing framework for smart governments to solve urban problems. It could help government officers to organize the deliveries regarding the city\u2019s characteristics. We applied game elements from the Gamification Concept in a mobile application in order to engage the citizens in our framework. We evaluated the framework for 2 months which had 548 citizens according to system data. According to our crowd sourcing project the most important issues that Chiang Mai is facing are pollution and traffic jams.",
+      "openAccessPdf": {
+        "url": "https://online-journals.org/index.php/i-jim/article/download/10989/6253",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3991/ijim.v13i12.10989?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3991/ijim.v13i12.10989, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "211521603",
+      "paperId": "8c8f5211a3188c78564a3d5793f9befa56b23ee6",
+      "title": "Fun with AEDs: Examining the Effects of a Gamified Mobile Crowdsourcing Application",
+      "abstract": "Crowdsourcing applications enable mass collaboration on problem solving by distributing tasks to individual users. However, the success of crowdsourcing relies on active participation of the users and hence requires an effective incentive mechanism. This study presents an application prototype which utilises mobile crowdsourcing for a nationwide automated external defibrillator (AED) database and explores gamification as the sole incentive strategy on it. Based on motivational needs identified in selfdetermination theory (SDT), we conducted a survey study of 160 participants by examining the effects of the gamified mobile crowdsourcing application against a non-gamified version. Results of regression analyses reveal that the gamification influenced how motivational factors, including perceived value, competence and relatedness, drove users' usage intention of the application.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3365921.3365947?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3365921.3365947, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "233755858",
+      "paperId": "7001d986aab9f62494af6bef0f4a8ffb906a8116",
+      "title": "Playing to Adapt: Crowdsourcing Historical Climate Data with Gamification to Improve Farmer's Risk Management Instruments",
+      "abstract": "Ground-truthed community-based information over time and space can improve the design of climate risk instruments, reducing the mismatch between farmers\u2019 reported events and remote sensing datasets. However, increasing constraints on direct interaction and a lack of incentives for rural communities\u2019 participation can compromise crowdsourced verification. To address these issues, we designed a game, KON, that uses \u201cgamified\u201d incentives and behavioral elements to gather accurate historical climate data by priming memory through the pairwise comparisons of years and incentivizing accuracy through a points-reward matching system. Our preliminary results suggest that pairwise comparison can facilitate historical bad years recalling, and there is a high correspondence between farmers reporting and satellite sources. Moreover, farmers\u2019 reporting clarifies the story when satellite sources disagree. In addition, the number of responses to the online prototype of the game and the level of participant engagement demonstrated that our game can be easily adapted to different types of weather events and facilitate the collection of a large amount of data in a short amount of time. To adapt and generalize the impact of gamification in diverse agricultural settings, future stages in this project include improve and expand game versions and interphases (i.e., smartphone, SMS), and perform an RCT evaluation for additional hypothesis testing.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.3639580?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.3639580, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "232094225",
+      "paperId": "02d17c849a6afa22155977f5e867ca6c5e1ef457",
+      "title": "Building Information Monitoring via Gamification",
+      "abstract": "For efficient facility management it is of high importance to monitor building information, such as energy consumption, indoor temperature, occupancy as well as changes in building structure. In this paper we present a novel methodology for monitoring information about building via gamification. In our approach, the employees of a facility record the states of building elements by playing a competitive mobile game. Traditionally, external sensors are used to automatically collect information about the building usage. In contrast to that, our methodology utilizes personal mobile phones of employees as sensors to identify objects of interest and report their state. Moreover, we propose to use crowdsourcing as a tool for data collection. This way the users of the mobile game are collecting points and compete with each other. At the end of the game the winning team gets the reward. We utilized various gamification strategies to increase motivation of users to collect building data. We extended the traditional 3D BIM model with temporal domain to enable tracking of building changes over time. Finally, we run an experiment with real use case building in which the employees used our system for the duration of three months. We studied our approach and our motivation strategies in a post-experiment study. Our results suggest that gamification can be a viable tool for building information monitoring. Additionally, we note that motivation plays a critical role in the data acquisition by gamification.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.5220/0010288902610270",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.5220/0010288902610270?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.5220/0010288902610270, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "276598655",
+      "paperId": "523891c66a02606a84127912622fe8f03b63f35e",
+      "title": "Gamified Engagement for Data Crowdsourcing and AI Literacy: An Investigation in Affective Communication Through Speech Emotion Recognition",
+      "abstract": "This research investigates the utilization of entertainment approaches, such as serious games and gamification technologies, to address various challenges and implement targeted tasks. Specifically, it details the design and development of an innovative gamified application named \u201cJ-Plus\u201d, aimed at both professionals and non-professionals in journalism. This application facilitates the enjoyable, efficient, and high-quality collection of emotionally tagged speech samples, enhancing the performance and robustness of speech emotion recognition (SER) systems. Additionally, these approaches offer significant educational benefits, providing users with knowledge about emotional speech and artificial intelligence (AI) mechanisms while promoting digital skills. This project was evaluated by 48 participants, with 44 engaging in quantitative assessments and 4 forming an expert group for qualitative methodologies. This evaluation validated the research questions and hypotheses, demonstrating the application\u2019s diverse benefits. Key findings indicate that gamified features can effectively support learning and attract users, with approximately 70% of participants agreeing that serious games and gamification could enhance their motivation to practice and improve their emotional speech. Additionally, 50% of participants identified social interaction features, such as collaboration, as most beneficial for fostering motivation and commitment. The integration of these elements supports reliable and extensive data collection and the advancement of AI algorithms while concurrently developing various skills, such as emotional speech articulation and digital literacy. This paper advocates for the creation of collaborative environments and digital communities through crowdsourcing, balancing technological innovation in the SER sector.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/soc15030054?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/soc15030054, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "259213190",
+      "paperId": "9d47442ec1d25e65d1db8852529c2db9530e8850",
+      "title": "Qrowdsmith: Enhancing Paid Microtask Crowdsourcing with Gamification and Furtherance Incentives",
+      "abstract": "Microtask crowdsourcing platforms are social intelligence systems in which volunteers, called crowdworkers, complete small, repetitive tasks in return for a small fee. Beyond payments, task requesters are considering non-monetary incentives such as points, badges, and other gamified elements to increase performance and improve crowdworker experience. In this article, we present Qrowdsmith, a platform for gamifying microtask crowdsourcing. To design the system, we explore empirically a range of gamified and financial incentives and analyse their impact on how efficient, effective, and reliable the results are. To maintain participation over time and save costs, we propose furtherance incentives, which are offered to crowdworkers to encourage additional contributions in addition to the fee agreed upfront. In a series of controlled experiments, we find that while gamification can work as furtherance incentives, it impacts negatively on crowdworkers\u2019 performance, both in terms of the quantity and quality of work, as compared to a baseline where they can continue to contribute voluntarily. Gamified incentives are also less effective than paid bonus equivalents. Our results contribute to the understanding of how best to encourage engagement in microtask crowdsourcing activities and design better crowd intelligence systems.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3604940",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3604940?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3604940, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "213437113",
+      "paperId": "f2d2c5aa1653967c2bd9dc5737c70cc1bcc46190",
+      "title": "The Role of Narrative Elements in Gamification Towards Value Co-Creation",
+      "abstract": "This article discusses the role of narrative element in gamification towards value co-creation in a crowdsourcing application system. The discourse addresses the gap of knowledge to understand the user motivation and experience to co-create value in a gamified system. Value co-creation is an interactive engagement process that refers to the act of collaborating with a group of intended consumers through a crowdsourcing approach. As the decentralisation of the web enables participation of people to shape the future based on their contributions, understanding Internet users\u2019 motivation and experience to co-create value is crucial in ensuring that the initiatives are reciprocated by the intended parties. As gamification has been widely utilised in numerous contexts in order to encourage users to contribute their resources of knowledge and skills, the effectiveness of its elements, namely narrative, remains questionable.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.4018/978-1-7998-1566-2.ch011?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.4018/978-1-7998-1566-2.ch011, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "281881037",
+      "paperId": "40159f45d050763dbf1afb8d249111f21c517c57",
+      "title": "Crowdsourcing Environment Data with Gamified Augmented Reality Mini-Games",
+      "abstract": "Remote sensing for observing and recording our surroundings is becoming mainstream. Technologies, such as light, detection, and ranging (LiDAR), are now part of consumer mobile devices and provide a variety of novel interaction opportunities with the environment. Mobile remote sensing also provides affordances for crowdsourcing through location-based applications such as games and gamified systems. While such use cases today are technologically feasible, there is a lack of understanding of how and what kinds of interactions and applications would be both (1) engaging and motivating for users and also (2) maximize the volume and quality of the data being gathered. In this study, we investigate these challenges by developing and testing four gamified augmented reality prototypes that use LiDAR for collecting point cloud data during location-based gaming. Through field testing, interviews, and surveys with 21 participants, followed by reflexive thematic analysis, we identified five themes of dynamics, which exemplify tensions and challenges to designing gamified AR crowdsourcing. The findings primarily point to hazards in design that may undermine user motivation as well as constraints of the environments themselves in facilitating and affording meaningful and rich (gameful) interaction.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3748604?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3748604, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while [0] and [2] discuss gamification for health and urban crowdsourcing respectively, and [4] applies gamification to crowdsource climate data, the specific combination of targeting adolescents for public health data collection and analysis using hybrid game mechanics is not directly addressed in the provided papers. This unique application domain and demographic focus, combined with the goal of real-time public health monitoring, distinguishes it from existing work."
+}

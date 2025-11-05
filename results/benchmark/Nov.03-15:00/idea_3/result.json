@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a tool that integrates **<b style=\"background-color:#FFFACD;\">personalized visual augmentations</b>** to **<b style=\"background-color:#F0FFF0;\">enhance citation data retrieval</b>** during literature reviews. The tool would automatically scrape and display citation data relevant to the user's research interests and historical activities. Conduct a **<b style=\"background-color:#E6E6FA;\">feasibility study</b>** to determine the effectiveness of this approach in improving researchers' ability to quickly and accurately gather citation information related to their work.",
+  "papers": [
+    {
+      "corpusId": "256868353",
+      "paperId": "81f7eb73883a559e39a5ab7754c77371488c4c7e",
+      "title": "CiteSee: Augmenting Citations in Scientific Papers with Persistent and Personalized Historical Context",
+      "abstract": "When reading a scholarly article, inline citations help researchers contextualize the current article and discover relevant prior work. However, it can be challenging to prioritize and make sense of the hundreds of citations encountered during literature reviews. This paper introduces CiteSee, a paper reading tool that leverages a user\u2019s publishing, reading, and saving activities to provide personalized visual augmentations and context around citations. First, CiteSee connects the current paper to familiar contexts by surfacing known citations a user had cited or opened. Second, CiteSee helps users prioritize their exploration by highlighting relevant but unknown citations based on saving and reading history. We conducted a lab study that suggests CiteSee is significantly more effective for paper discovery than three baselines. A field deployment study shows CiteSee helps participants keep track of their explorations and leads to better situational awareness and increased paper discovery via inline citation when conducting real-world literature reviews.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2302.07302",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.07302, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "265010690",
+      "paperId": "fbd04a9b23c1843b8d13168de94df4af05e4b991",
+      "title": "Cited by: automating citation counts for monographs using Google Scholar",
+      "abstract": "\nPurpose\nThe purpose of this paper is to investigate the feasibility of automating Google Scholar searching to harvest citation data of monographs for collection analysis.\n\n\nDesign/methodology/approach\nThis study discusses the creation and refinement of a Scraper application programming interface query structure created to match library collection inventories to their Google Scholar listings to retrieve citation counts.\n\n\nFindings\nThis paper indicates that Google Scholar is a feasible and usable tool for retrieving monograph citation data.\n\n\nOriginality/value\nThis study shows that Google Scholar citation data can be harvested for monographs in an automated fashion to serve as a source of bibliographic data, something not typically done outside of individual academics and writers tracking their personal academic impact factors.\n",
+      "openAccessPdf": {
+        "url": "https://scholarsphere.psu.edu/resources/1edd8297-a5e2-448e-bf83-a914c03ee938/downloads/32280",
+        "status": "GREEN",
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1108/lhtn-10-2023-0188?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1108/lhtn-10-2023-0188, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "282068275",
+      "paperId": "a8c90a53b80dad4a6106bafdf5a2d54ed40182dd",
+      "title": "A method of ranking scientific publications according to their degree of importance",
+      "abstract": "Scientific publications play a crucial role in the exchange of information among scientists. Due to ongoing technological progress and digitalization in all fields, the already large volume of scientific information, both in the form of publications and research data, continues to grow exponentially and demands advanced tools and methods for its efficient and reliable selection, analysis, and structuring. At the same time, new approaches are needed to assess the importance of scientific publications. In this article, in order to obtain a deeper and more objective understanding of the relationships between different publications and to assess their impact within a selected field of study, an innovative approach to ranking scientific publications based on analysis of citation networks was proposed. The approach was successfully applied to analyze the publications of researchers from the Institute of Information Technology and Intelligent Systems of Kazan Federal University, thereby confirming its feasibility and prospects for broader use. All citation metrics were retrieved from the OpenAlex database of scientific literature (https://openalex.org/).",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.26907/2541-7746.2025.3.468-490?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.26907/2541-7746.2025.3.468-490, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "280153865",
+      "paperId": "483d28aa4ac94826ba54dd0599e59e0f7bbc805f",
+      "title": "Metadata Extraction From Scholarly Document Using Deep Learning",
+      "abstract": "The research investigates deep learning algorithm applications to extract scholarly document metadata where code snippets play a vital role in addition to relevant information retrieval. Research articles contain multiple layers of text elements together with mathematical expressions and tables alongside embedded code that make traditional detection methods ineffective in accurately identifying code and metadata. PyMuPDF (Fitz) represents a recent advancement in PDF file processing which allows users to extract both inline and blocklevel code from their documents thus creating new possibilities for content analysis. The data extraction process for metadata elements (including author information and abstracts and citations together with references) from online repositories through BeautifulSoup4 with Requests becomes much more efficient. Brilliant Metadata comes from NLP transformer models like BERT and GPT through their effective understanding of document context within the text. The models achieve maximum precision by detecting text that originates from natural language and programming syntax and program structures. The combination of these technologies enables systematic large-scale automatic processing of scholarly content which drives systems for code search and citation analysis and produces knowledge graphs and detects plagiarism. Researchers gain essential advantages through this approach because they receive vital programming-related information from academic documents which increases the potential for reproducibility and interdisciplinary connections. Deep learning integrated with specialized document processing alongside web-scraping techniques delivers an effective solution for large-scale aggregation of fundamental research metadata.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICICI65870.2025.11069873?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICICI65870.2025.11069873, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "9259479",
+      "paperId": "3fd9e39b8f0dc8839d9bf50f4826002d847c41b5",
+      "title": "Feasibility of common bibliometrics in evaluating translational science",
+      "abstract": "Introduction A pilot study by 6 Clinical and Translational Science Awards (CTSAs) explored how bibliometrics can be used to assess research influence. Methods Evaluators from 6 institutions shared data on publications (4202 total) they supported, and conducted a combined analysis with state-of-the-art tools. This paper presents selected results based on the tools from 2 widely used vendors for bibliometrics: Thomson Reuters and Elsevier. Results Both vendors located a high percentage of publications within their proprietary databases (>90%) and provided similar but not equivalent bibliometrics for estimating productivity (number of publications) and influence (citation rates, percentage of papers in the top 10% of citations, observed citations relative to expected citations). A recently available bibliometric from the National Institutes of Health Office of Portfolio Analysis, examined after the initial analysis, showed tremendous potential for use in the CTSA context. Conclusion Despite challenges in making cross-CTSA comparisons, bibliometrics can enhance our understanding of the value of CTSA-supported clinical and translational research.",
+      "openAccessPdf": {
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1B6C8A3A5ABACE5D9B89A01CA5EC622C/S205986611600008Xa.pdf/div-class-title-feasibility-of-common-bibliometrics-in-evaluating-translational-science-div.pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC5408837, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "264093732",
+      "paperId": "48c753bf1e471117c7e1df2eb9622a799a13fc2f",
+      "title": "Measuring the Uptake of Pharmacoepidemiologic Research Through Qualitative Analysis of Citations: A Case Study from a Canadian Network of Researchers",
+      "abstract": "ABSTRACT Health research, including drug safety research, is communicated, in part, by being cited; understanding these citations can help determine its reach and impact. We analyzed the uptake of a Canadian Network for Observational Drug Effect Studies study of the heart failure risk of incretin-based drugs using quantitative and qualitative bibliometric approaches. A Scopus\u00ae search (2016\u20132020) returned 127 citing articles, mostly single studies and review articles. Many were also high impact journals, with intended audiences of other researchers, policy makers, and practitioners. Using the Becker Model, 93% contributed to \u201cadvancing knowledge.\u201d Research impact can be difficult to establish. We have demonstrated one comprehensive approach that can be further adapted and automated; researchers and funders need to determine the best indicators, tools, and frameworks to use that are feasible and context relevant.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/0194262X.2023.2242430?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/0194262X.2023.2242430, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "280278330",
+      "paperId": "290acd12812cd670c5fb86bab7472a50e63b0e88",
+      "title": "How Does Empirical Research Facilitate Creation Tool Design? A Data Video Perspective",
+      "abstract": "Empirical research in creative design deepens our theoretical understanding of design principles and perceptual effects, offering valuable guidance for innovating creation tools. However, how these empirical insights currently influence the development of creation tools, and how their integration can be enhanced in the future, remains insufficiently understood. In this paper, we aim to unveil the gap through a case study on data videos, a prominent and wide-spread medium for effective data storytelling. To achieve the goal, we conducted a comprehensive analysis of 46 empirical research papers and 48 creation tool papers on data video, complemented by interviews with 11 experts. Building upon a systematic collection and structured characterization of empirical research by their methodologies (e.g., corpus analysis, comparative evaluations) and component focus (e.g., visuals, motions, narratives, audio), we conducted a context-aware citation analysis and revealed a taxonomy of recurring patterns in how empirical findings inform tool design across citation functions (e.g., problem framing, technical reference). Expert interviews further uncovered researchers'practice patterns in applying empirical findings (e.g., adaptation, synthesis, iteration, etc.) and identified key factors influencing applicability, such as contextual relevance, granularity matching, clarity, credibility, and feasibility. Finally, we derive suggestions and discuss future opportunities to foster closer mutual engagement between empirical and tool research, aiming to reinforce the theoretical grounding of creation tools and enhance the practical impact of empirical research.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.15244, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "276796330",
+      "paperId": "0b22d73a7ea0cd191b6869190263e094dec979bf",
+      "title": "A Bibliometric Analysis of the Application of Brain-Computer Interface in Rehabilitation Medicine Over the Past 20 Years",
+      "abstract": "Objective This study aims to conduct a bibliometric analysis of the application of brain- computer interface (BCI) in rehabilitation medicine, assessing the current state, developmental trends, and future potential of this field. By systematically analyzing relevant literature, we seek to identify key research themes and enhance understanding of BCI technology in rehabilitation. Methods We utilized bibliometric analysis tools such as VOSviewer and CiteSpace to screen and analyze 426 relevant articles from the Web of Science Core Collection (WoSCC) database. We quantitatively evaluated citation patterns, publication trends, and the collaboration networks of research institutions and authors to uncover research hotspots and frontier dynamics in the field. Results The findings indicate a continuous increase in research publications since 2003, with a notable peak occurring between 2019 and 2021. The analysis revealed that motor imagery, motor recovery, and signal processing are the predominant research themes. Furthermore, the United States and China are leading in the publication volume related to BCI and rehabilitation medicine. Key research institutions include the University of T\u00fcbingen and the New York State Department of Health, with significant contributions from scholars like Niels Birbaumer. Conclusion Although the current research on BCI in rehabilitation medicine shows significant potential and efficacy, further exploration of certain research directions is needed, along with the promotion of interdisciplinary collaboration to comprehensively address complex real-world issues such as motor function impairment. Future research should focus on optimizing training models, enhancing technical feasibility, and exploring home rehabilitation applications to facilitate the broader adoption of BCI technology in rehabilitation medicine.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11890000, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "234331212",
+      "paperId": "087f637a3d5cc52ecf2f10d79901de37c25c9a7a",
+      "title": "Human systems management: A retrospective of 40 years",
+      "abstract": "BACKGROUND: For augmentation and sustainability of Human Systems Management (HSM), it is significant to analyse and reposition journals, which is very well done by bibliometric analysis. OBJECTIVE: The study aims to provide the retrospective of HSM between 1980\u2013 2019. METHOD: Scopus database has been employed to bibliographic indicators for the representation of available data for forty years. By utilising the VOSviewer software, bibliographic materials being drawn from keywords, graphical visuals, bibliographic coupling & co-citation analysis have been done. RESULTS: Results enabled to establish that the average number of publications remained almost the same throughout forty years, tinting the journal has been as vital in 2019 for researchers as it was in 1980. Citations originated drastic mounting with recently published documents in comparison with earlier production. CONCLUSIONS: Authors and researchers are suggested to cover knowledge and knowledge management related articles. This study suggests management to ensure the inculcation of more related areas in the scope by announcing special issues to broaden the journals\u2019 scope as it remained the main reason for limiting HSM from gaining as much attention as it deserved.",
+      "openAccessPdf": {
+        "url": "https://content.iospress.com:443/download/human-systems-management/hsm200999?id=human-systems-management%2Fhsm200999",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3233/HSM-200999?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3233/HSM-200999, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "259754345",
+      "paperId": "db4e82de42e6b434cd25b1a8a9267e14cdd888b1",
+      "title": "The application of co-design in service design: a bibliometric analysis of 2018-2022",
+      "abstract": "In recent years, a substantial body of literature has emerged due to the widespread application of Co-design in Service Design Research (hereafter referred to as Co-SDR). However, there is currently no comprehensive literature review on Co-SDR. To further promote the development of service design and Co-design as a tool for innovation, it is crucial to comprehensively summarize and analyse the relevant research, particularly its current state over the past five years. Furthermore, the existing research literature in the field of Co-SDR is extensive, spanning across diverse disciplines and fields of knowledge, and the research content and perspectives are complex. As such, traditional methods of literature review may not be adequate in capturing the current research hotspots and development dynamics. The search strategy of using TS= ((co-design OR collaborative design) AND (service design)) in the Web of Science (WOS) core database was adopted in this study. The three major citation indexes commonly used in the WOS database, namely the Social Sciences Citation Index (SSCI), the Science Citation Index (SCI), and the Arts and Humanities Citation Index (A&HCI), were chosen as the search sources. The search spanned from 2018 to 2022 to examine the development dynamics and current status of research in the last five years. To avoid the loss of interdisciplinary literature, the sources were not streamlined. A total of 880 articles were selected and used for further quantitative analysis. To obtain more rigorous and comprehensive data indicators, the study employed VOSviewer, a bibliometric visualization software that uses a scientific bibliometric approach to empirically analyse the retrieved data. Bibliometrics refers to the quantitative analysis of various types of bibliographic data to identify potential patterns and information in the vast amount of bibliographic data available. This approach was first proposed by Pritchard in 1969. The analysis reveals that Co-SDR research output has increased significantly in the past two years. Few countries/regions, institutions, and scholars demonstrate high productivity, and research collaborations tend to be institutionally dominated and fragmented.The keyword clustering analysis shows that Co-SDR research is comprehensive and multidisciplinary, with four primary categories: #1 Healthcare Design, #2 Research Methodology, #3 Participatory Design of Public Services, and #4 Design Assessment. Together, these clusters form the hotspots of Co-SDR research, including service design methods and evaluation, user interaction, experience and co-design processes, reflecting a strong inclusive character and emphasising \"user-centredness.\"The reference co-citation network analysis reveals that Co-SDR research is relatively mature, and the field has produced a body of classic literature. The research methodology is primarily a user-centred participatory approach, using specific quantitative evaluation metrics for service design, with the aim of improving services through co-design. Research theories include value co-creation, experience-based co-design, technical co-design, and planning studies, which have played an essential role in driving the development of subsequent research on Co-SDR.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.54941/ahfe1003236?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.54941/ahfe1003236, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because it is directly and comprehensively implemented by [0] (CiteSee). [0] already introduces a tool that provides personalized visual augmentations for citations based on a user's reading and publishing history to enhance literature review. The proposed feasibility study is also a standard component of the evaluation performed in [0], which included both lab and field studies to measure effectiveness in paper discovery and situational awareness."
+}

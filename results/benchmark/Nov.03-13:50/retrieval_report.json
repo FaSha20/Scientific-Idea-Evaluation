@@ -1,0 +1,24 @@
+{
+  "total": 1,
+  "successful": 1,
+  "failed": 0,
+  "metrics": {
+    "recall_avg": 0.1,
+    "recall_min": 0.1,
+    "recall_max": 0.1,
+    "precision_avg": 0.1,
+    "precision_min": 0.1,
+    "precision_max": 0.1,
+    "total_matches": 1
+  },
+  "results": [
+    {
+      "status": "success",
+      "recall": 0.1,
+      "precision": 0.1,
+      "matches": 1,
+      "total_retrieved": 10,
+      "total_ground_truth": 10
+    }
+  ]
+}

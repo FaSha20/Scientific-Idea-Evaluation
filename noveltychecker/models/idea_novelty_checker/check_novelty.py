@@ -43,6 +43,8 @@ def get_prompt_and_parsing_rules(idea, most_relevant_papers, incontext_example):
 
 async def get_review(idea, most_relevant_papers, incontext_example_path=None):
 
+    print("[5/5] Evaluating novelty...")
+    
     model = os.getenv("NOVELTY_CHECK_MODEL")
     temperature = float(os.getenv("NOVELTY_CHECK_TEMPERATURE", 0))
 

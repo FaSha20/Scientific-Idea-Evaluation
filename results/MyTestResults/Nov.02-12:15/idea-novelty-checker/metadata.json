@@ -1,0 +1,12 @@
+{
+  "input": {
+    "idea": "Using reinforcement learning for optimizing neural network architectures.",
+    "input_papers_ids": [],
+    "use_retrieval": true
+  },
+  "output": {
+    "idea_keywords": [],
+    "title_keywords": [],
+    "idea_priority_facets": ""
+  }
+}

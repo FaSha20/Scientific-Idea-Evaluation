@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a hybrid gamification intervention that integrates AI-enhanced serious games and tabletop elements to improve rehabilitation engagement among adolescents recovering from sports injuries. This intervention will use AI to personalize game challenges based on individual recovery progress and physical capabilities.",
+  "papers": [
+    {
+      "corpusId": "278754849",
+      "paperId": "e49d7e0fe2bbcf7b1ee236187d4f029d5597dcce",
+      "title": "Gamified AI-Driven Video Monitoring for Enhanced Rehabilitation in Performance Sports",
+      "abstract": "The paper addresses a critical intersection of rehabilitation, performance optimization, and athlete engagement through an AI-supported technological pipeline. By leveraging gamification for engagement and AI pipelines for precision, it represents a paradigm shift in how injuries are managed in performance sports, ultimately leading to healthier athletes, more efficient recovery processes, and improved long-term outcomes in competitive environments. Designing a complex AI -supported gamification system in sport rehabilitation involves creating a comprehensive framework that incorporates user engagement, behavior modification, and continuous learning through AI-driven insights. The proposed solution accurately monitors and analyzes athletic performance, leading to individualized rehabilitation and strategy-hardening procedures.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICCC64928.2025.10999140?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICCC64928.2025.10999140, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "262130768",
+      "paperId": "cae56d12732b4c0b709f05086c30653ecc5676fd",
+      "title": "A Biofeedback-Enhanced Virtual Exergame for Upper Limb Motor-Cognitive Rehabilitation",
+      "abstract": "Multiple Sclerosis (MS) is a progressive disease of the central nervous system associated with long-term disability. Rehabilitation in both the cognitive and motor domains is key to comprehensive treatment of the impairments of MS patients. Since the effectiveness of rehabilitation is related to the levels of patients' motivation and engagement, there is an urgent need to develop strategies to keep patients engaged during rehabilitation. In recent years, several serious games in Virtual Reality (VR) have been developed for rehabilitation purposes, holding promise to enhance traditional approaches with gamified and entertaining environments. These technologies pave the way to increase motivation during rehabilitation sessions and thus promote training effectiveness. This paper presents an immersive video game that transfers traditional rehabilitation exercises into a playful and engaging context. The game combines Upper Limb (UL) motor activities with cognitive tasks and suggests different exercises targeting a variety of rehabilitation scopes. A biofeedback system based on heart rate data is integrated into the game to adapt the difficulty level of the game to the player's condition in real time. The aim of this preliminary study is to evaluate the usability of the developed game and to observe the effects of the biofeedback on the player's engagement during the game. The main finding of this study is that the biofeedback significantly increases mental focus on the game tasks and thus has a great potential to improve engagement in the rehabilitation session. The game is very well-accepted by healthy subjects and by one MS patient, suggesting its potential suitability for use in rehabilitation settings. Future studies will involve a larger cohort of MS patients to further evaluate its relevance and appropriateness in rehabilitation trainings.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/SeGAH57547.2023.10253757?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/SeGAH57547.2023.10253757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "252167368",
+      "paperId": "a5af13fb5dc37d3224faaaaf0d6e98670f0432e7",
+      "title": "Effectiveness of a Gamified and Home-Based Approach for Upper-limb Rehabilitation",
+      "abstract": "Rehabilitation treatments have been greatly en-hanced by health-enabling technologies, as these enable more objective and interactive interventions. Multiple studiesindi-cate that gamification is efficient in promoting treatment cus-tomization, adherence, motivation, and engagement, leading to increased patient satisfaction. In this work we study the effectiveness of a novel gamified telerehabilitation system. Pa-tients exercise within a digital game-like experience, with their motion tracked using an user-friendly \u201cinvisibles\u201d paradigm, i.e. without requiring sensor placed on the body. Pain, ad-herence and satisfaction data was collected and analysed. Our approach was particularly relevant during the acute stages of the pandemic, during severe restrictions in the access to in-person rehabilitation activities. A total of 62 patients participated in this study, during a 14-month period. Each patient completed an average of 16 sessions, and 85.5% of them were considered fully recovered after the protocol completion. All patients improved their pain level, with an overall 73.3% average pain reduction. Moreover, in the end of the treatment 79.4% of the patients reported their pain in the levels 0 or 1 (in a 0\u201310 scale). In terms of treatment satisfaction, 95% of the patients would reportedly recommend the proposed solution to a friend of family. Moreover, the main benefits reported were the convenience, time flexibility, and customization. Our results validate the clinical outcomes and the healthcare quality perceived by the patients in the use of the approach in telerehabilitation for shoulder-related conditions, and are encouraging for usage in further physical rehabilitation fields.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EMBC48229.2022.9871386?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EMBC48229.2022.9871386, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "274825006",
+      "paperId": "4379d615304f1b14399a84bb5d4a1106d4850593",
+      "title": "Integrating Mixed Reality and Body Weight Support Technology for Immersive Pediatric Rehabilitation",
+      "abstract": "Interventions involving the use of assistive technology have the potential to enhance motor outcomes for children with mobility challenges. Keeping up with the intervention, however, is challenging due to decreased engagement and motivation toward practicing the training tasks. To address these challenges, this work focuses on the development of a pediatric motor training environment that combines dynamic body weight support and mixed reality technology. Both components allow for personalized, variable motor practice in an environment enriched with gamified activities. This paper describes the system configuration alongside five game scenarios that were developed to target various motor skills, such as standing, walking, squatting, and reaching. Preliminary results on the mixed reality environment performance as well as next steps in this work are discussed.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EMBC53108.2024.10781535?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EMBC53108.2024.10781535, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "225049679",
+      "paperId": "2819d5a67b696dcc51c2d904e9041dff05e57080",
+      "title": "A Game-Based Rehabilitation Therapy for Post-Stroke Patients: An Approach for Improving Patient Motivation and Engagement",
+      "abstract": "A brain stroke could result in the loss of neuromotor and cognitive functions. Poststroke rehabilitation therapy is used to enable patients to regain some of their lost functionalities. However, traditional rehabilitation faces problems related to the availability of physiotherapists and specific equipment. In home therapy is more convenient for poststroke patients, but their motivation and adherence to their medical regime must be addressed properly. This article presents a game-based in-home rehabilitation system based on two different design approaches. The first design approach (A1) consists of selecting games or ludic activities and adapting them to meet the treatment object ives, the second design approach (A2) consists of selecting and virtualizing the physiotherapy exercises being used at the hospital. The results of the usability study showed that the system is usable. The game difficulty levels were similar for both approaches. The perception of fun was greater for A1 than for A2. Additionally, both approaches were considered motivating for the subjects. The usability study showed that the rehabilitation games reported in this research are usable and motivating. In future research, these games will be integrated into a neuromotor rehabilitation program for poststroke patients.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/MSMC.2020.3002519?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/MSMC.2020.3002519, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "279132742",
+      "paperId": "dfd2245e09bccb757c03892bf0e02bed319c1ea9",
+      "title": "Artificial Intelligence in Rehabilitation Targeting the Participation of Children and Youth with Disabilities",
+      "abstract": "1. Research Question:\n\nWill there be any effective change of Artificial Intelligence in childrens with disability?\n\n \n\n2. Introduction:\n\nArtificial intelligence (AI) is defined as area of science and engineering concerned with the computational understanding of what is often referred to as intelligent behaviour, as well as the design of artefacts that display such behaviour. The modern field of AI began at Dartmouth College in 1956. AI will have a huge impact on our society and experts say that now is the time to prepare for a rapidly-changing, AI-powered economy. These devices behave more like socially inter active beings than machines \u2013 communicating via spoken [1].Robots have been used in interventions on children at different levels of impairment in different ways including supporting therapeutic activities, being personal assistants, facilitating social integration, supporting school activities, and promoting exploration, learning, and engagement in play [2]. The use of robots to promote development in children with disabilities has been oriented to address the needs of children with motor, cognitive, and developmental disorders.AI has begun to impact the ways that many children live, learn, and play. Prior work has shown that young children perceive and respond in rich ways to the non-verbal cues of social robots including back-channeling, attentive behavior, and vocal expressivity and tend to ascribe emotional states, mental states, intentionality, and morality to intelligent social artifacts.Robotics are applied mainly on children with cerebral palsy (CP) as support during therapeutic activities to increase mobility, improve motor control [3,4], gait and as a aiding device.The AI devices used in medical field includes sensor devices, robotic devices, clinical decision support systems,3D motion analysis [5] SWORD health, KAIA health, PHYSITRACK [6]. There are two types of AI applications in medicine: virtual and physical. Machine Learning is a virtual component that is represented by mathematical algorithms that increase learning via experience. Unsupervised, supervised and reinforcement learning are the types of machine learning [7]. Physical items, medical devices, and more complex robots participating in the delivery of care represent the second type of AI application in medicine.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.55041/ijsrem49433?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.55041/ijsrem49433, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "234969113",
+      "paperId": "b1ed9566a50003d265df6b2e02213fb20dc9ab70",
+      "title": "Parents' Perspectives on a Computer Game\u2013Assisted Rehabilitation Program for Manual Dexterity in Children With Cerebral Palsy: Qualitative Analysis of Expectations, Child Engagement, and Benefits",
+      "abstract": "Background Children with motor impairments affecting the upper extremity benefit from task-specific therapy, such as constraint-induced movement therapy. However, there is a need to improve engagement and compliance with task-specific exercise programs that target manual dexterity for children with cerebral palsy (CP). A computer game\u2013based rehabilitation (GRP) platform was developed that combines fine manipulation and gross movement exercises with engaging game activities appropriate for young children with CP. Objective The objectives of this qualitative analysis were to compare parents\u2019 perspectives and opinions about expectations, challenges, and benefits between 2 interventions. Methods A mixed methods, randomized controlled trial (RCT) was conducted to examine the feasibility and estimate the effect size of 2 exercise programs for rehabilitation of manual dexterity of children with CP using either GRP or conventional therapy. Parents of 26 of the children who completed the GRP program (n=33) and parents of 15 of the children who completed the conventional therapy program (n=27) participated in the interviews. A general conductive approach was used to analyze the data recorded during the parents\u2019 interviews. Results Five themes captured the range of the parent\u2019s experiences, viewpoints, and ideas: (1) parents\u2019 expectations, (2) child\u2019s engagement with therapy, (3) positive effects of the interventions, (4) challenges, and (5) improving the protocol. Conclusions Parents from both groups recognized that their expectations related to improving children\u2019s object handling and manipulation skills including participation in activities of daily life were addressed during the 16-week therapy program. Parents perceived a change in the children\u2019s level of independence in their daily tasks at home, school, and leisure activities. Trial Registration ClinicalTrials.gov NCT02728375; https://clinicaltrials.gov/ct2/show/NCT02728375",
+      "openAccessPdf": {
+        "url": "https://jmir.org/api/download?alt_name=rehab_v8i2e24337_app1.pdf&filename=3850eb9eb63659276fc6858c99a7baad.pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8204242, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "225638502",
+      "paperId": "2faa0a41fbc4b8b211b16d22b9c372b4abc84d33",
+      "title": "Sana: A Gamified Rehabilitation Management System for Anterior Cruciate Ligament Reconstruction Recovery",
+      "abstract": "The anterior cruciate ligament (ACL) provides stabilization support for the back and forth motion of the knee joint. ACL ruptures account for 50% of all sports-related knee injuries with approximately 76.6% of them requiring reconstructive surgery, necessitating long-term patient rehabilitation. Compliance with rehabilitation management programs, following ACL reconstruction, is fundamental for the successful restoration of the knee\u2019s kinematics and reducing the risk of secondary osteoarthritis. Existing recovery programs are often paper-based and require patients to perform exercises at home, unsupervised, resulting in a low level of self-efficacy; by promoting self-efficacy in home-based settings, rehabilitation outcomes can improve. This paper reports the design development of the Sana system, a mobile and wearable application that adopts behavioral design principles and gamification theory to improve long-term post-operative outcomes for ACL reconstruction recovery. A feasibility study was conducted from 15 October 2019\u201313 May 2020, employing the double diamond framework and a human-centered design approach (BS EN ISO 9241-210: 2019). Eighteen participants were recruited, including eight domain experts (in fields such as user experience design, human factors, and physiotherapy), and ten representative users who had undergone long-term rehabilitation for musculoskeletal injuries.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2076-3417/10/14/4868/pdf?version=1594877650",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/app10144868?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/app10144868, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "257901691",
+      "paperId": "dbf800f2f59db20768472eee899be391ea8651eb",
+      "title": "Setting goals in rehabilitation: Children usually know what they want to achieve",
+      "abstract": "Within the biopsychosocial model of the International Classification of Functioning, Disability and Health (ICF), the goals of rehabilitation can be aimed at improving or restoring body structures and function, enhancing performance of activities, and increasing participation. Accordingly, the concept of rehabilitation of children with different developmental problems has undergone a shift from the desire to normalize functioning to the optimization and expansion of existing functional abilities, activities, and participation. The ICF model of participation includes a dynamic interaction between individual characteristics (child, family, and environment) and dimensions (physical, social, and personality). Several factors influence the participation of children with physical disabilities, such as their functional abilities and family engagement in social and recreational activities; while family cohesion and an unsupportive environment have only an indirect influence. In children with cerebral palsy, communication skills, ability to move, hand skills, enjoyment in activities, adaptive skills, age, and family preferences are related to the intensity of participation (average time spent in different types of activities). To support such a concept of rehabilitation, goal setting is an essential step. Goals should be \u2018SMART\u2019: that is, specific, measurable, attainable, relevant, and timebased. As such, they can motivate the user (child and family) by stretching their abilities and pushing past their comfort zone. Setting \u2018Smarter goals for better future\u2019 is also the main theme of the European Academy of Childhood Disability (EACD) 35th Annual Meeting to be held in Ljubljana in May 2023. A goaloriented approach to practical tasks in the home environment has long been reported to be more effective than approaches that focus on impairment itself. Children are usually able to set their own goals, in a way that is highly correlated to their gross motor function and hand function. In addition to being motivated to engage in therapy, in training, and learning new skills, children describe the feeling of being heard and valued. Parents recognize several advantages in setting goals: movement is a means of improving functional abilities; physical health and fitness are important therapeutic goals; the meaning of joy, fulfilment, and acceptance in the social network; balance between therapy for the child and the demands of everyday life; shift in roles and responsibilities. But on the other hand, parent\u2013 child goal matching has been reported to be weak. Parents and clinicians only recently recognized they had previously underestimated the capacity of children to identify their own goals. How do we find balance? Effective listening and communication to establish common goals are strategies that are considered fundamental components of successful rehabilitation. But what is the best way to achieve this? Should we do targeted, specific training to better support the childoriented goal setting? Would it help to have a joint introductory meeting of team members with the child and parents? And joint followup team meetings? All that and more. Slowly, we should move in the direction of transdisciplinary teamwork, with members that have developed sufficient trust and accord, to engage in goal setting, teaching, and learning across disciplines. Such work offers the opportunity to increase the practical experience and knowledge of both patients and team members.",
+      "openAccessPdf": {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/dmcn.15552",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1111/dmcn.15552?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/dmcn.15552, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "246871658",
+      "paperId": "6ee1298b9a5902e5d58457980bb135d6b9d7ea0c",
+      "title": "Serious Games Strategies With Cable-Driven Robots for Bimanual Rehabilitation: A Randomized Controlled Trial With Post-Stroke Patients",
+      "abstract": "Cable-driven robots can be an ideal fit for performing post-stroke rehabilitation due to their specific features. For example, they have small and lightweight moving parts and a relatively large workspace. They also allow safe human-robot interactions and can be easily adapted to different patients and training protocols. However, the existing cable-driven robots are mostly unilateral devices that can allow only the rehabilitation of the most affected limb. This leaves unaddressed the rehabilitation of bimanual activities, which are predominant within the common Activities of Daily Living (ADL). Serious games can be integrated with cable-driven robots to further enhance their features by providing an interactive experience and by generating a high level of engagement in patients, while they can turn monotonous and repetitive therapy exercises into entertainment tasks. Additionally, serious game interfaces can collect detailed quantitative treatment information such as exercise time, velocities, and force, which can be very useful to monitor a patient\u2019s progress and adjust the treatment protocols. Given the above-mentioned strong advantages of both cable driven robots, bimanual rehabilitation and serious games, this paper proposes and discusses a combination of them, in particular, for performing bilateral/bimanual rehabilitation tasks. The main design characteristics are analyzed for implementing the design of both the hardware and software components. The hardware design consists of a specifically developed cable-driven robot. The software design consists of a specifically developed serious game for performing bimanual rehabilitation exercises. The developed software also includes BiEval. This specific software allows to quantitatively measure and assess the rehabilitation therapy effects. An experimental validation is reported with 15 healthy subjects and a RCT (Randomized Controlled Trial) has been performed with 10 post-stroke patients at the Physiotherapy\u2019s Clinic of the Federal University of Uberl\u00e2ndia (Minas Gerais, Brazil). The RCT results demonstrate the engineering feasibility and effectiveness of the proposed cable-driven robot in combination with the proposed BiEval software as a valuable tool to augment the conventional physiotherapy protocols and for providing reliable measurements of the patient\u2019s rehabilitation performance and progress. The clinical trial was approved by the Research Ethics Committee of the UFU (Brazil) under the CAAE N\u00b0 00914818.5.0000.5152 on plataformabrasil@saude.gov.br.",
+      "openAccessPdf": {
+        "url": "https://www.frontiersin.org/articles/10.3389/frobt.2022.739088/pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC8892256, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while papers like [0] and [1] explore AI-driven gamification for rehabilitation, the specific integration of AI-personalized serious games with physical tabletop elements for an adolescent sports injury population is a unique combination not found in the provided literature. [7] addresses ACL recovery but does not incorporate a hybrid digital-physical approach or AI personalization. This synthesis of concepts for a targeted demographic and context represents a distinct contribution."
+}

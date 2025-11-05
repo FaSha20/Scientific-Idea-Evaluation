@@ -1,0 +1,137 @@
+{
+  "idea": "Using reinforcement learning for optimizing neural network architectures.",
+  "papers": [
+    {
+      "corpusId": "52052393",
+      "paperId": "745973ed5acb6b4612fdbbad1c15d039b920cba5",
+      "title": "Self-Optimization in Continuous-Time Recurrent Neural Networks",
+      "abstract": "A recent advance in complex adaptive systems has revealed a new unsupervised learning technique called self-modeling or self-optimization. Basically, a complex network that can form an associative memory of the state configurations of the attractors on which it converges will optimize its structure: it will spontaneously generalize over these typically suboptimal attractors and thereby also reinforce more optimal attractors\u2014even if these better solutions are normally so hard to find that they have never been previously visited. Ideally, after sufficient self-optimization the most optimal attractor dominates the state space, and the network will converge on it from any initial condition. This technique has been applied to social networks, gene regulatory networks, and neural networks, but its application to less restricted neural controllers, as typically used in evolutionary robotics, has not yet been attempted. Here we show for the first time that the self-optimization process can be implemented in a continuous-time recurrent neural network with asymmetrical connections. We discuss several open challenges that must still be addressed before this technique could be applied in actual robotic scenarios.",
+      "openAccessPdf": {
+        "url": "https://www.frontiersin.org/articles/10.3389/frobt.2018.00096/pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC7805835, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "55746828",
+      "paperId": "476cf8bb62de158ad54a9e2cf06abcdd5a6fe328",
+      "title": "The Effect of Pre-Processing Techniques and Optimal Parameters selection on Back Propagation Neural Networks",
+      "abstract": "The architecture of Artificial Neural Network laid the foundation as a powerful technique in handling problems such as pattern recognition and data analysis. Its data driven, self-adaptive, and non-linear capabilities channel it for use in processing at high speed and ability to learn the solution to a problem from a set of examples. Neural network training has been a dynamic area of research, with the Multi-Layer Perceptron (MLP) trained with Back Propagation (BP) mostly worked on by various researchers. In this study, a performance analysis based on BP training algorithms; gradient descent and gradient descent with momentum, both using the sigmoidal and hyperbolic tangent activation functions, coupled with pre-processing techniques are executed. The Min-Max, Z-Score, and Decimal Scaling pre-processing techniques are analyzed. Results generated from the simulations reveal that pre-processing the data greatly increase the ANN convergence, with Z-Score producing the overall best performance on all datasets",
+      "openAccessPdf": {
+        "url": "http://www.insightsociety.org/ojaseit/index.php/ijaseit/article/download/2074/1072",
+        "status": "HYBRID",
+        "license": "CCBYSA",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18517/IJASEIT.7.3.2074?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18517/IJASEIT.7.3.2074, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "251529649",
+      "paperId": "89245260fe7028cde87c218ae6f04a9fd31c46fc",
+      "title": "Accelerating Traffic Engineering in Segment Routing Networks: A Data-driven Approach",
+      "abstract": "Segment routing (SR) is an emerging architecture that can benefit traffic engineering (TE). To solve TE in SR networks (we call it SR-TE), linear programming (LP) is often used. But LP methods proposed so far for SR-TE are computationally expensive thus do not scale well in practice. To achieve trade-off between performance and time, we can select a set of nodes as candidates for intermediate nodes to route all traffic instead of considering all the nodes. However, existing node selection methods are all rule-based and only pay attention to the structure of network topology without considering flows, so they are not flexible and may lead to poor performance. In this paper, we for the first time formulate node selection for SR-TE as a reinforcement learning (RL) task. When performing node selection, we consider the impact of both topology and traffic matrix. Also, a customized training algorithm for our task is proposed because existing RL algorithms can not be used directly. Performance evaluations on various real-world topologies and traffic matrices show that our method can achieve good TE performance with much less running time.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICC45855.2022.9839109?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICC45855.2022.9839109, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "252080183",
+      "paperId": "5bc9bbc7ff40de2f44b760cf860fac9c0737c872",
+      "title": "Machine-learning-driven Architectural Selection of Adders and Multipliers in Logic Synthesis",
+      "abstract": "Designing high-performance adders and multiplier components for diverse specifications and constraints is of practical concern. However, selecting the best architecture for adder or multiplier, which largely affects the performance of synthesized circuits, is difficult. To tackle this difficulty, a machine-learning-driven approach is proposed for automatic architectural selection of adders and multipliers. It trains a machine learning model for classification through learning a number of existing design schemes and their performance data. Experimental results show that the proposed approach based on a multi-perception neural network achieves as high as 94% prediction accuracy with negligible inference time. On a CPU server, the proposed approach runs about 4\u00d7 faster than a brute-force approach trying four candidate architectures and consumes 10%~20% less runtime than the DesignWare datapath generator for obtaining the optimal adder/multiplier circuit. The adder (multiplier) generated with the proposed approach achieves performance metrics close to the optimal and has 1.6% (5.2%) less area and 2.2% (7.1%) more worst negative slack averagely than that generated with the DesignWare datapath generator. Our experiment also shows that the proposed approach is not sensitive to the size of training subset.",
+      "openAccessPdf": {
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3560712",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3560712?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3560712, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "219183452",
+      "paperId": "e3d5a730163eb5f08777e9ba4eed37528fbfb861",
+      "title": "Deep Convolutional Neural Network Assisted Reinforcement Learning Based Mobile Network Power Saving",
+      "abstract": "This paper addresses the power saving problem in mobile networks. Base station (BS) power and network traffic volume (NTV) models are first established. The BS power is modeled based on in-house equipment measurement by sampling different BS load configurations. The NTV model is built based on traffic data in the literature. Then, a threshold-based adaptive power saving method is discussed, serving as the benchmark. Next, a BS power control framework is created using Q-learning. The action-state function of the Q-learning is approximated via a deep convolutional neural network (DCNN). The DCNN-Q agent is designed to control the loads of cells in order to adapt to NTV variations and reduce power consumption. The DCNN-Q power saving framework is trained and simulated in a heterogeneous network including macrocells and microcells. It can be concluded that with the proposed DCNN-Q method, the power saving outperforms the threshold-based method.",
+      "openAccessPdf": {
+        "url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09094184.pdf",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2020.2995057?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2020.2995057, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "280393906",
+      "paperId": "7fcc2a1620c51ae3adacf214996f08fd1adf3d0d",
+      "title": "R-tree Optimization Strategy Driven by MADDPG-PPER: A Deep Reinforcement Learning Approach",
+      "abstract": "Existing R-tree index structures encounter significant efficiency limitations in subtree selection and node splitting when handling high-dimensional spatial data. This research introduces an optimization framework leveraging Multi-Agent Deep Deterministic Policy Gradient and Parallel Prioritized Experience Replay (MADDPG-PPER), framing the index construction as a cooperative multi-agent Markov decision process. The proposed methodology employs a dual-agent architecture to independently optimize subtree selection and node splitting strategies, augmented by the PPER mechanism for enhanced training efficiency. Validation conducted on the OpenStreetMap China road network dataset, a Remote Sensing Feature dataset (D=64), and a large-scale 3D Point Cloud dataset demonstrates that our approach substantially surpasses traditional algorithms across critical performance metrics, including query response time, memory utilization, and leaf node occupancy rate. The key contributions of this study are: (1) a decision optimization-structure preservation strategy ensuring compatibility with current database systems; (2) a multi-agent collaborative decision-making mechanism addressing local optimality in coupled tasks; and (3) a parallel prioritized training mechanism mitigating computational bottlenecks in conventional experience replay. This research provides a high-dimensional spatial index construction solution that effectively balances performance and compatibility, offering significant theoretical and practical value to the field of database index optimization.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSP65755.2025.11087132?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSP65755.2025.11087132, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "252900704",
+      "paperId": "dcbbe1aeac03abd480aa6c63c23166f3e89b916a",
+      "title": "AdaDrone: Quality of Navigation Based Neural Adaptive Scheduling for Edge-Assisted Drones",
+      "abstract": "Accurate navigation is of paramount importance to ensure flight safety and efficiency for autonomous drones. Recent research starts to use Deep Neural Networks (DNN) to enhance drone navigation given their remarkable predictive capability for visual perception. However, existing solutions either run DNN inference tasks on drones in-situ, impeded by the limited onboard resource, or offload the computation to external servers which may incur large network latency. Few works consider jointly optimizing the offloading decisions along with image transmission configurations and adapting them on the fly. In this paper, we propose AdaDrone, an edge computing assisted drone navigation framework that can dynamically adjust task execution location, input resolution, and image compression ratio in order to achieve low inference latency, high prediction accuracy, and long flight distances. Specifically, we first augment state-of-the-art convolutional neural networks for drone navigation and define a novel metric called Quality of Navigation as our optimization objective which can effectively capture the above goals. We then design a deep reinforcement learning (DRL) based neural scheduler for which an information encoder is devised to reshape the state features and thus improve its learning ability. We finally implement a prototype of our framework wherein a drone board for navigation and scheduling control interacts with edge servers for task offloading and a simulator for performance evaluation. Extensive experimental results show that AdaDrone can reduce end-to-end latency by 28.06% and extend the flight distance by up to 27.28% compared with non-adaptive solutions.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICDCS54860.2022.00059?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICDCS54860.2022.00059, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "281094684",
+      "paperId": "b244a00e000bda810517038e0bff6edfe3dd85bf",
+      "title": "Applications and Lessons Learned from AI/ML-Driven SDN Control and Management in Optical Transport Networks",
+      "abstract": "Effective autonomous Software-Defined Networking (SDN) control and management functions are crucial to effectively manage the lifecycle of optical connectivity services, including the creation, restoration, updates, and termination, while continuously meeting stringent requirements such as bandwidth, latency tolerance, and reliability. These autonomous functions aim to optimize network performance objectives, such as efficient resource utilization (e.g., optical spectrum and transceivers) and minimizing power consumption. This work introduces a comprehensive architecture, encompassing building blocks, APIs, and workflows, that fully integrates AI/ML models (such as Deep Reinforcement Learning, DRL) to support automated SDN control decisions, including dynamic routing and resource selection. We then explore how this architecture addresses key challenges in traditional optical transport networks, such as latency-aware service provisioning, online restoration of connectivity services, energy-efficient resource management, and joint cloud and network resource allocation. Through the exploration of various applications, we present selected results demonstrating how AI/ML-driven solutions can enhance network operations in these areas. Additionally, we share key lessons learned from these applications, providing insights into the benefits and limitations of adopting AI/ML models for autonomous SDN operations in optical transport networks. These lessons focus on practical considerations, challenges in adapting DRL solutions to specific networking problems, and recommendations for optimizing their integration into real-world optical network infrastructures.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICMLCN64995.2025.11140388?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICMLCN64995.2025.11140388, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "270068317",
+      "paperId": "2066054a39a7bc053c3f1e09f47e33000922f131",
+      "title": "NASPrecision: Neural Architecture Search-Driven Multi-Stage Learning for Surface Roughness Prediction in Ultra-Precision Machining",
+      "abstract": "Accurate surface roughness prediction is critical for ensuring high product quality, especially in areas like manufacturing and aerospace, where the smallest imperfections can compromise performance or safety. However, this is challenging due to complex, non-linear interactions among variables, which is further exacerbated with limited and imbalanced datasets. Existing methods using traditional machine learning algorithms require extensive domain knowledge for feature engineering and substantial human intervention for model selection. To address these issues, we propose NASPrecision, a Neural Architecture Search (NAS)-Driven Multi-Stage Learning Framework. This innovative approach autonomously identifies the most suitable features and models for various surface roughness prediction tasks and significantly enhances the performance by multi-stage learning. Our framework operates in three stages: 1) architecture search stage, employing NAS to automatically identify the most effective model architecture; 2) initial training stage, where we train the neural network for initial predictions; 3) refinement stage, where a subsequent model is appended to refine and capture subtle variations overlooked by the initial training stage. In light of limited and imbalanced datasets, we adopt a generative data augmentation technique to balance and generate new data by learning the underlying data distribution. We conducted experiments on three distinct real-world datasets linked to different machining techniques. Results show improvements in Mean Absolute Percentage Error (MAPE), Root Mean Square Error (RMSE), and Standard Deviation (STD) by 18%, 31%, and 22%, respectively. This establishes it as a robust and general solution for precise surface roughness prediction, potentially boosting production efficiency and product quality in key industries while minimizing domain expertise and human intervention.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2405.17757, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "219179904",
+      "paperId": "489c539c31aa2666fe5fd37056045a42a83cb1f4",
+      "title": "Committee neural network potentials control generalization errors and enable active learning",
+      "abstract": "It is well known in the field of machine learning that committee models improve accuracy, provide generalization error estimates, and enable active learning strategies. In this work, we adapt these concepts to interatomic potentials based on artificial neural networks. Instead of a single model, multiple models that share the same atomic environment descriptors yield an average that outperforms its individual members as well as a measure of the generalization error in the form of the committee disagreement. We not only use this disagreement to identify the most relevant configurations to build up the model's training set in an active learning procedure but also monitor and bias it during simulations to control the generalization error. This facilitates the adaptive development of committee neural network potentials and their training sets while keeping the number of ab initio calculations to a minimum. To illustrate the benefits of this methodology, we apply it to the development of a committee model for water in the condensed phase. Starting from a single reference ab initio simulation, we use active learning to expand into new state points and to describe the quantum nature of the nuclei. The final model, trained on 814 reference calculations, yields excellent results under a range of conditions, from liquid water at ambient and elevated temperatures and pressures to different phases of ice, and the air-water interface-all including nuclear quantum effects. This approach to committee models will enable the systematic development of robust machine learning models for a broad range of systems.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2006.01541",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2006.01541, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while several papers use reinforcement learning (RL) for optimization tasks such as node selection in networks [2], power control [4], or index construction [5], none apply RL specifically to the problem of optimizing neural network architectures themselves. Paper [8] uses Neural Architecture Search (NAS), which is a related concept, but it does not specify the use of RL as the search methodology. Therefore, using RL for this core machine learning problem represents a distinct application and approach not replicated in the provided literature."
+}

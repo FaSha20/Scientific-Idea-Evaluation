@@ -1,0 +1,124 @@
+{
+  "idea": "Develop a literature review tool that uses **personalized visual augmentations** to highlight and suggest relevant but obscure citations specifically to **assist with difficult queries**. By analyzing the user's reading history and citation patterns, the tool can identify and emphasize lesser-known works that are highly pertinent to the researcher's current focus. This would make the discovery process less cumbersome for challenging topics. **Large-scale experiments** would be conducted to assess the tool's effectiveness in improving the comprehensiveness and efficiency of literature reviews.",
+  "papers": [
+    {
+      "corpusId": "256868353",
+      "paperId": "81f7eb73883a559e39a5ab7754c77371488c4c7e",
+      "title": "CiteSee: Augmenting Citations in Scientific Papers with Persistent and Personalized Historical Context",
+      "abstract": "When reading a scholarly article, inline citations help researchers contextualize the current article and discover relevant prior work. However, it can be challenging to prioritize and make sense of the hundreds of citations encountered during literature reviews. This paper introduces CiteSee, a paper reading tool that leverages a user\u2019s publishing, reading, and saving activities to provide personalized visual augmentations and context around citations. First, CiteSee connects the current paper to familiar contexts by surfacing known citations a user had cited or opened. Second, CiteSee helps users prioritize their exploration by highlighting relevant but unknown citations based on saving and reading history. We conducted a lab study that suggests CiteSee is significantly more effective for paper discovery than three baselines. A field deployment study shows CiteSee helps participants keep track of their explorations and leads to better situational awareness and increased paper discovery via inline citation when conducting real-world literature reviews.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2302.07302",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.07302, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "271710489",
+      "paperId": "813fccf0b9f37dfc7bb6df0690502d72468b76c7",
+      "title": "PUREsuggest: Citation-Based Literature Search and Visual Exploration with Keyword-Controlled Rankings",
+      "abstract": "Citations allow quickly identifying related research. If multiple publications are selected as seeds, specific suggestions for related literature can be made based on the number of incoming and outgoing citation links to this selection. Interactively adding recommended publications to the selection refines the next suggestion and incrementally builds a relevant collection of publications. Following this approach, the paper presents a search and foraging approach, PUREsuggest, which combines citation-based suggestions with augmented visualizations of the citation network. The focus and novelty of the approach is, first, the transparency of how the rankings are explained visually and, second, that the process can be steered through user-defined keywords, which reflect topics of interests. The system can be used to build new literature collections, to update and assess existing ones, as well as to use the collected literature for identifying relevant experts in the field. We evaluated the recommendation approach through simulated sessions and performed a user study investigating search strategies and usage patterns supported by the interface.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2408.02508, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "16417904",
+      "paperId": "25cbbf3e2aa9fd41795a2cba6fb83b25c792fc69",
+      "title": "Highlighting Impact and the Impact of Highlighting: PRB Editors' Suggestions",
+      "abstract": "Associate Editor Manolis Antonoyiannakis discusses the highlighting, as Editors' Suggestions, of a small percentage of the papers published each week. We highlight papers primarily for their importance and impact in their respective fields, or because we find them particularly interesting or elegant. It turns out that the additional layer of scrutiny involved in the selection of papers as Editors' Suggestions is associated with a significantly elevated and sustained citation impact.",
+      "openAccessPdf": {
+        "url": "http://link.aps.org/pdf/10.1103/PhysRevB.92.210001",
+        "status": "BRONZE",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1601.01582, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "256627169",
+      "paperId": "d91bd7bdea31775302a8a0b997b6d67bf20ac297",
+      "title": "Can ChatGPT Write a Good Boolean Query for Systematic Review Literature Search?",
+      "abstract": "Systematic reviews are comprehensive literature reviews for a highly focused research question. These reviews are considered the highest form of evidence in medicine. Complex Boolean queries are developed as part of the systematic review creation process to retrieve literature, as they permit reproducibility and understandability. However, it is difficult and time-consuming to develop high-quality Boolean queries, often requiring the expertise of expert searchers like librarians. Recent advances in transformer-based generative models have shown their ability to effectively follow user instructions and generate answers based on these instructions. In this paper, we investigate ChatGPT as a means for automatically formulating and refining complex Boolean queries for systematic review literature search. Overall, our research finds that ChatGPT has the potential to generate effective Boolean queries. The ability of ChatGPT to follow complex instructions and generate highly precise queries makes it a tool of potential value for researchers conducting systematic reviews, particularly for rapid reviews where time is a constraint and where one can trade off higher precision for lower recall. We also identify several caveats in using ChatGPT for this task, highlighting that this technology needs further validation before it is suitable for widespread uptake.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/2302.03495",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2302.03495, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "264487178",
+      "paperId": "65a2218735e1e3691febe9c02b0aa42132ed3637",
+      "title": "Hidden citations obscure true impact in science",
+      "abstract": "Abstract References, the mechanism scientists rely on to signal previous knowledge, lately have turned into widely used and misused measures of scientific impact. Yet, when a discovery becomes common knowledge, citations suffer from obliteration by incorporation. This leads to the concept of hidden citation, representing a clear textual credit to a discovery without a reference to the publication embodying it. Here, we rely on unsupervised interpretable machine learning applied to the full text of each paper to systematically identify hidden citations. We find that for influential discoveries hidden citations outnumber citation counts, emerging regardless of publishing venue and discipline. We show that the prevalence of hidden citations is not driven by citation counts, but rather by the degree of the discourse on the topic within the text of the manuscripts, indicating that the more discussed is a discovery, the less visible it is to standard bibliometric analysis. Hidden citations indicate that bibliometric measures offer a limited perspective on quantifying the true impact of a discovery, raising the need to extract knowledge from the full text of the scientific corpus.",
+      "openAccessPdf": {
+        "url": "https://academic.oup.com/pnasnexus/article-pdf/3/5/pgae155/57416412/pgae155.pdf",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2310.16181, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "225411169",
+      "paperId": "e9892c83b2ce6044d51879b32c3cef6f9332fbc2",
+      "title": "Factors affecting the frequency of citation of an article",
+      "abstract": "The relevance of citations is clear since they constitute a substantial part of most bibliometric indicators. The aims of the present paper are to identify several factors associated with obtaining citations to explain these and, finally, to offer authors a number of useful suggestions. Those studies that have had the greatest influence on science are also those that are most frequently cited. The essential factor leading to a study being cited is that it should make a significant contribution to the advance of science; that is, the relevance of the research. But other essential dimensions exist: Accessibility; Dissemination; Scientific authority. Other predictive factors allow us to predict the number of citations a document may receive: Prior production by the authors; Structural context of the work; Scientific trends; Validity/Obsolescence (expiry) of results; Quality of formal aspects; Theoretical context of the study; Types of work. Finally, some ways are suggested to improve the citations of their works and thus contribute to a wider dissemination and development of science.",
+      "openAccessPdf": {
+        "url": "https://pub.colnes.org/index.php/ijsmc/article/download/8/6",
+        "status": "HYBRID",
+        "license": "CCBYNC",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.47909/ijsmc.08?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.47909/ijsmc.08, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "3860089",
+      "paperId": "879514a71fc6336ca1b254c44fc2fa92cdbe7929",
+      "title": "Avoiding obscure topics and generalising findings produces higher impact research",
+      "abstract": "Much academic research is never cited and may be rarely read, indicating wasted effort from the authors, referees and publishers. One reason that an article could be ignored is that its topic is, or appears to be, too obscure to be of wide interest, even if excellent scholarship produced it. This paper reports a word frequency analysis of 874,411 English article titles from 18 different Scopus natural, formal, life and health sciences categories 2009\u20132015 to assess the likelihood that research on obscure (rarely researched) topics is less cited. In all categories examined, unusual words in article titles associate with below average citation impact research. Thus, researchers considering obscure topics may wish to reconsider, generalise their study, or to choose a title that reflects the wider lessons that can be drawn. Authors should also consider including multiple concepts and purposes within their titles in order to attract a wider audience.",
+      "openAccessPdf": {
+        "url": "https://wlv.openrepository.com/bitstream/2436/620209/1/AvoidingObscureTopicsPreprint.pdf",
+        "status": "GREEN",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s11192-016-2159-z?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s11192-016-2159-z, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "24618383",
+      "paperId": "c4aec27d131f1c363667c22604ee81591dc7233d",
+      "title": "Citation-Based Journal Rankings: Key Questions, Metrics, and Data Sources",
+      "abstract": "This guide presents nine key questions that can help researchers make good use of citation-based journal rankings (metrics) in the natural and social sciences. The nine questions address the characteristics that distinguish one metric from another: the source documents, the citation-counting window, the document types counted, the cited-document window, the impact of highly cited documents, the treatment of self-citations, the distinction between size-dependent and size-independent metrics, the use of normalization to account for disciplinary differences in impact, and the use of weighting to account for the impact or centrality of each citing journal. Next, the guide reviews 19 standard citation metrics, including the <inline-formula> <tex-math notation=\"LaTeX\">$h$ </tex-math></inline-formula> index, <inline-formula> <tex-math notation=\"LaTeX\">$g$ </tex-math></inline-formula> index, impact factor, source normalized impact per paper, eigenfactor, article influence score, and SCImago journal rank. Three underlying data sources (Web of Science, Scopus, and Google Scholar) are described, along with six major data download sites: Journal Citation Reports, Eigenfactor, CWTS Journal Indicators, SCImago, Scopus Journal Metrics, Cabell\u2019s International, and Google Scholar Metrics. The paper summarizes the main criticisms of citation metrics and concludes with suggestions for their further development, dissemination, and use.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1109/access.2017.2761400",
+        "status": "GOLD",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ACCESS.2017.2761400?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ACCESS.2017.2761400, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "1640428",
+      "paperId": "929637a15906baa4012307438cfd1b9a6675283c",
+      "title": "The Challenge and Promise of Software Citation for Credit, Identification, Discovery, and Reuse",
+      "abstract": "In this article, we present the challenge of software citation as a method to ensure credit for and identification, discovery, and reuse of software in scientific and engineering research. We discuss related work and key challenges/research directions, including suggestions for metadata necessary for software citation.",
+      "openAccessPdf": {
+        "url": "https://arxiv.org/pdf/1601.04734",
+        "status": "GREEN",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/1601.04734, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    }
+  ],
+  "category": "not novel",
+  "review": "The idea is not novel because it is directly and comprehensively implemented by [0] (CiteSee). [0] is a paper reading tool that uses personalized visual augmentations based on a user's reading and saving history to highlight and prioritize citations, including surfacing relevant but unknown papers. The proposed idea's core components\u2014personalized visual augmentations for discovering obscure, relevant citations to assist with literature reviews\u2014are the exact contributions and functionalities demonstrated by the existing work in [0]."
+}

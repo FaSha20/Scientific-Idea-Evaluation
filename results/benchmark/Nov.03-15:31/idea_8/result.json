@@ -1,0 +1,137 @@
+{
+  "idea": "Develop a **hybrid interface for process control** that combines **ai explanations generated with different techniques** with **auto-adaptive multimedia interface** elements to support operators in managing complex real-time processes. The AI explanations will be tailored to the operators' tasks and presented through adaptive multimedia formats, enhancing usability and decision-making efficiency. **Industrial field-test applications** will be conducted to evaluate the effectiveness of this hybrid interface in real-world scenarios, focusing on improvements in task performance, user satisfaction, and decision accuracy.",
+  "papers": [
+    {
+      "corpusId": "263810608",
+      "paperId": "ea7b88cb40bd4fb6135c9e01097fc1906bdb6687",
+      "title": "Virtual Reality Interface Evaluation for Earthwork Teleoperation",
+      "abstract": "Automation and robotics are destined to play a critical role in the Industry 4.0 revolution, as illustrated by the emergence of autonomous machinery in earthwork operations. Despite rapid progress, autonomous agents will always require human supervision to instruct their mission and to guaranty safety when unexpected problems arise. Traditional human supervision requires an operator to physically enter each machine at risk and manually take control. This approach is time-consuming and requires highly qualified personnel capable of operating various machines. This process can be hastened and simplified by means of teleoperated supervision, which itself requires the appropriate interface. In this paper we evaluate a virtual reality (VR)-based interface using hybrid interactions and an immersive digital-twin compared to a real-life control. We compare these interfaces through control tasks performed by expert and non-expert operators, analyzing time and precision, as well as user feedback. The preliminary results show that the VR interface brings equivalent and satisfactory performances for experts and improves the efficiency of apprentices. Therefore, not only does everyone performs well in the virtual environment, but also the training time can be shortened significantly as non-experts can perform similarly under the same conditions.",
+      "openAccessPdf": {
+        "url": "https://www.mdpi.com/2079-9292/12/19/4151/pdf?version=1696584927",
+        "status": "GOLD",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3390/electronics12194151?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3390/electronics12194151, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 0
+    },
+    {
+      "corpusId": "278411132",
+      "paperId": "01662a439b6f955cc6250a8984c142234c4e3ab8",
+      "title": "Interactive Learning Redefined: How Multimedia Scenario Editors Enhance Immersive Education and Feedback",
+      "abstract": "The Multimedia Scenario Editor developed by e-REAL Labs represents a major advancement in experiential learning and simulation-based education. This innovative tool enhances traditional simulation methods by integrating interactive multimedia elements, creating highly immersive and multisensory learning environments. Educators can incorporate visual, auditory, and, in some cases, kinesthetic and olfactory stimuli, significantly enhancing engagement and realism. Its flexible and adaptive design allows for real-time customization, enabling educators to tailor learning experiences to meet individual learner needs. This paper examines the capabilities of the Multimedia Scenario Editor, highlighting its practical applications in simulation-based education and its role in enhancing the debriefing process. Additionally, implementation strategies are discussed, providing educators with actionable insights to maximize the technology\u2019s impact. By enriching educational experiences and fostering deeper learner engagement, the Multimedia Scenario Editor is a comprehensive and scalable solution for modern training environments.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.3991/ijac.v18i3.52591",
+        "status": "GOLD",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.3991/ijac.v18i3.52591?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.3991/ijac.v18i3.52591, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 1
+    },
+    {
+      "corpusId": "279323236",
+      "paperId": "2ed0c63cd829a87f79d53f09d1075994049cd80b",
+      "title": "Investigating Speech and Multimedia Integration in Assistive Robots",
+      "abstract": "This doctoral research investigates the integration of speech and multimedia elements in Human-Robot Interaction to enhance communication between humans and assistive robots. The study aims to define, design, implement, and validate adaptive interaction models that can facilitate social engagement, cognitive stimulation, and emotional support through personalized and dynamic interactions. A key objective is to improve natural language dialogue by adapting robot communication to users\u2019 preferences and emotions, dynamically extracted during interaction. This personalization seeks to make the \u201csocial moment\u201d more effective, tailoring dialogue strategies to the unique characteristics of individuals.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3699682.3727568?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3699682.3727568, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 2
+    },
+    {
+      "corpusId": "266908598",
+      "paperId": "38f8eb33f15b9b07cf0422a059bd7d81b8cec9d1",
+      "title": "Exploring Evaluation Methodologies for Explainable AI: Guidelines for Objective and Subjective Assessment",
+      "abstract": "This article explores the landscape of evaluation methodologies for Explainable Artificial Intelligence (XAI), focusing on both objective and subjective assessment paradigms. Objective evaluation methods provide structured and measurable assessments, offering insights into the system\u2019s performance, technical robustness, and functional effectiveness through quantitative metrics. These metrics are practical in benchmarking, verifying, and estimating functional effectiveness against predefined standards and existing explanation methods. Subjective assessments explore user-centric dimensions, elucidating perceptions, preferences, and interactions with AI-generated explanations. These assessment techniques unravel the human factors, capturing the user\u2019s experience of quality, satisfaction, trust, and performance. This work presents a list of evaluation metrics concerning objective and subjective properties of explanations. Additionally, concerning subjective measurements, an example of a user satisfaction questionnaire along with open-ended questions is provided. These can be tailored based on the context of the explanations and the user group being surveyed. Taken together, the outlined assessment methods provide a framework that caters to the diverse facets of XAI explainability to facilitate a deeper understanding of XAI systems\u2019 capabilities and enhance trust in AI-driven technologies.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.2139/ssrn.4667052?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.2139/ssrn.4667052, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 3
+    },
+    {
+      "corpusId": "158205464",
+      "paperId": "ed4b579d0cd4d324e270ed82ba553d6cb02729c9",
+      "title": "Foreword to the Special Issue on supporting and explaining decision processes by means of argumentation",
+      "abstract": "The Call for Papers of this Special Issue was based on the observation that while systems based on complex decision-making techniques are developed and widely used in various industrial settings, there is still a pressing demand for methods that humans can understand. Transparency alone is rarely sufficient: to let users inspect their rationale, recommandations must often be at least accompanied with explanations, or even integrated in a dialectical process allowing the discussion and revision of the recommendation, of the options at stake, sometimes even of the model used. Since this Call for Papers, this issue has generated a lot of discussion and has become a central concern, both in research and industry. Artificial intelligence (AI), in connection with argumentation theory, has developed various techniques to handle these issues, where the purpose can be to generate qualitative explanations of decisions based on existing quantitative models, but also to use computational models of argument to generate the options to be considered in the decision process, to reason on the basis of pieces of evidence either supporting or contradicting a decision, or to design interactive decision-aiding process with argumentative features, to cite but a few.",
+      "openAccessPdf": {
+        "url": "https://doi.org/10.1007/s40070-018-0088-1",
+        "status": "HYBRID",
+        "license": "CCBYNCND",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1007/S40070-018-0088-1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/S40070-018-0088-1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 4
+    },
+    {
+      "corpusId": "227063907",
+      "paperId": "88c4ab7164c62e81c6571c1ed6a68203d44663f4",
+      "title": "Supporting Skill-based Flexible Manufacturing with Symbolic AI Methods",
+      "abstract": "Many manufacturing processes ask for greater flexibility and transparency, which represent key features for constructing robust industrial cyber-physical systems. In the Industry 4.0 scenario, where factories are equipped with \u2019smart\u2019 machines, it is crucial to have robust AI methods that allow to completely automate assembly by quickly adapting to various production requests. This is complemented by making the system transparent, which gives understanding how the manufacturing process is carried out and helps build trust in such systems. To this end, we exploit semantic technologies to represent machines\u2019 capabilities and match them to production requests, to address the question of flexibility, as well as AI planning techniques to generate production sequences. We utilize OWL justifications, as a well established explanations technique in OWL ontologies, to explain the matching of machines\u2019 skills to product requests and the generated production sequences. We illustrate results from our methods for an experimental production facility.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/IECON43393.2020.9254797?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/IECON43393.2020.9254797, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 5
+    },
+    {
+      "corpusId": "269149593",
+      "paperId": "3ad3e240cabb3f3471770d25a7414a81175aa0db",
+      "title": "Explainable Generative AI (GenXAI): A Survey, Conceptualization, and Research Agenda",
+      "abstract": "Generative AI (GenAI) represents a shift from AI\u2019s ability to \u201crecognize\u201d to its ability to \u201cgenerate\u201d solutions for a wide range of tasks. As generated solutions and applications grow more complex and multi-faceted, new needs, objectives, and possibilities for explainability (XAI) have emerged. This work elaborates on why XAI has gained importance with the rise of GenAI and the challenges it poses for explainability research. We also highlight new and emerging criteria that explanations should meet, such as verifiability, interactivity, security, and cost considerations. To achieve this, we focus on surveying existing literature. Additionally, we provide a taxonomy of relevant dimensions to better characterize existing XAI mechanisms and methods for GenAI. We explore various approaches to ensure XAI, ranging from training data to prompting. Our paper provides a concise technical background of GenAI for non-technical readers, focusing on text and images to help them understand new or adapted XAI techniques for GenAI. However, due to the extensive body of work on GenAI, we chose not to delve into detailed aspects of XAI related to the evaluation and usage of explanations. Consequently, the manuscript appeals to both technical experts and professionals from other fields, such as social scientists and information systems researchers. Our research roadmap outlines over ten directions for future investigation.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2404.09554, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 6
+    },
+    {
+      "corpusId": "278686523",
+      "paperId": "988cf1fbbd825f4a9122889d3e4dde5e04245f9b",
+      "title": "Multimedia Cerdas Untuk Generasi Masa Depan: Tren dan Teknologi Terbaru",
+      "abstract": "The development of intelligent multimedia technology has had a significant impact on various sectors, especially in education, social, and cultural fields. This article discusses the latest trends in the use of intelligent multimedia and related technologies such as Artificial Intelligence (AI), Internet of Things (IoT), and Virtual Reality (VR), which have transformed the way we learn and interact with the world around us. In the context of education, intelligent multimedia enables a more personalized and adaptive approach to students' needs, enhancing educational accessibility, and reducing the educational gap between urban and rural areas. This technology also contributes greatly to creating a more interactive and engaging learning environment. On the other hand, the use of intelligent multimedia in social and cultural fields opens up opportunities to enrich local identities in the face of globalization, by incorporating traditional cultural elements into technology-based product designs. However, despite its many benefits, the implementation of intelligent multimedia technologies faces various challenges, such as infrastructure issues, limited budgets, and resistance from some educators who are not yet familiar with new technologies. Therefore, it is essential to ensure adequate digital literacy so that future generations can fully utilize this technology responsibly. In conclusion, intelligent multimedia has great potential to improve the quality of life, but its application must be carried out wisely, taking into account long-term impacts on society and culture.",
+      "openAccessPdf": {
+        "url": "",
+        "status": null,
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.62951/router.v2i4.291?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.62951/router.v2i4.291, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 7
+    },
+    {
+      "corpusId": "273736067",
+      "paperId": "4f4f8cff8ce9b2ade65b5b7f2f4bad0e8a1a6451",
+      "title": "Enhancing Digital Agriculture with XAI: Case Studies on Tabular Data and Future Directions",
+      "abstract": "Given the pivotal role of agriculture in ensuring food security, fostering economic stability, and addressing environmental sustainability, the sector has increasingly embraced smart farming solutions to respond to recent climate and societal challenges, such as rising water and food demands. These solutions provide actionable insights crucial for decision-making, enabling farm stakeholders to optimize resources, improve yields, and mitigate risks. However, the complexity of the predictive models often associated with this type of solutions results in a lack of transparency, hindering trust and adoption. To respond to such challenges, this paper explores the application of explainable AI (XAI) techniques to agriculture tabular data. Specifically, we focus on two case studies: wheat yield prediction and grapes produced for wine purposes yield prediction. Through these case studies, we propose initial contributions on how XAI techniques can be applied in the context of agriculture and how generated explanations can be adapted to the users\u2019 level of expertise. Finally, as part of ongoing and future research directions, we introduce AgriUXE (Agricultural eXperience Enhanced through eXplainability), a novel user-centered digital platform designed to augment the explainability of multimodal data and machine learning model predictions for sustainable smart farming solutions. By providing transparent, data-driven decisions and generating user-adaptive explanations, AgriUXE aims to support the optimization of the user experience within these solutions.",
+      "openAccessPdf": {
+        "url": "",
+        "status": "CLOSED",
+        "license": null,
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3686215.3689201?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3686215.3689201, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 8
+    },
+    {
+      "corpusId": "254100039",
+      "paperId": "45a1a5269eecf911b437bd8df029244cd7f9063c",
+      "title": "HRI30: An Action Recognition Dataset for Industrial Human-Robot Interaction",
+      "abstract": "Over the past years, action recognition techniques have gained significant attention in computer vision and robotics research. Nevertheless, their performances in realistic applications, despite dedicated efforts to collect and annotate medium/large datasets, remain far from satisfactory, especially when it comes to applications in the field of human-robot collaboration. In response to this shortfall, we create a dataset not dispersive in its classes but sectoral, i.e., dedicated exclusively to the industrial environment and human-robot collaboration. Specifically, we describe our ongoing collection of the \u2019HRI30\u2019 database for industrial action recognition from videos, containing 30 categories of industrial-like actions and 2940 manually annotated clips. We test our dataset on multiple action detection approaches and compare it with the HMDB51 and UCF101 public datasets using the best-performing approach. We define a baseline of 86.55% Top-1 accuracy and 99.76% Top-5 accuracy, hoping that this dataset will encourage research towards understanding actions in collaborative industrial scenarios. The dataset can be downloaded at the following link: 10.5281/zenodo.5833411",
+      "openAccessPdf": {
+        "url": "https://zenodo.org/record/6573228/files/ICPR_IEEE_Conferences__final_version___Iodice.pdf",
+        "status": "GREEN",
+        "license": "CCBY",
+        "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICPR56361.2022.9956300?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICPR56361.2022.9956300, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+      },
+      "ranking_score": 9
+    }
+  ],
+  "category": "novel",
+  "review": "The idea is novel because, while [3] and [6] survey XAI techniques and [1] and [2] discuss adaptive multimedia, no single paper proposes their integration into a single hybrid interface for process control. The proposed combination of multiple AI explanation techniques with an auto-adaptive multimedia interface tailored to operator tasks represents a unique synthesis. Furthermore, the emphasis on industrial field-test applications to evaluate real-world effectiveness in task performance and decision accuracy goes beyond the theoretical or component-level focus found in the related papers."
+}
